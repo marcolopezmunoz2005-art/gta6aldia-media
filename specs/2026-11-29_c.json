@@ -1,0 +1,56 @@
+{
+ "id": "2026-11-29_c",
+ "hook": "EL SECRETO ZEN\nDE GTA 6",
+ "lines": [
+  {
+   "text": "En GTA 6 puedes meditar, y no es de adorno.",
+   "caption": "",
+   "tags": [
+    "nature",
+    "beach",
+    "sunset"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Meditar te sube el Focus y te ayuda a apuntar.",
+   "caption": "+ FOCUS\n+ PUNTERÍA",
+   "tags": [
+    "action",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Hay dieciocho meditaciones repartidas por Leonida.",
+   "caption": "18 MEDITACIONES\nPOR TODO LEONIDA",
+   "tags": [
+    "map",
+    "heights",
+    "water"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Y si las haces todas, te llevas un trofeo.",
+   "caption": "TODAS = TROFEO",
+   "tags": [
+    "chars",
+    "beach"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Meditas o vas directo al tiroteo?",
+   "caption": "¿MEDITAS O TIROTEO?",
+   "tags": [
+    "action",
+    "police",
+    "nature"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "SÍGUENOS\nHASTA MAÑANA",
+ "outro": true
+}

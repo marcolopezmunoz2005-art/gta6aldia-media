@@ -1,0 +1,56 @@
+{
+ "id": "2026-11-29_b",
+ "hook": "CÓMO QUEDARTE UN\nCOCHE ROBADO",
+ "lines": [
+  {
+   "text": "Un coche robado no es tuyo hasta que lo registras.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Llévalo al garaje de Moses, en Port Gellhorn.",
+   "caption": "→ GARAJE DE MOSES\nPORT GELLHORN",
+   "tags": [
+    "street",
+    "buildings",
+    "shop"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Sin rastreador, y el primero es gratis.",
+   "caption": "SIN RASTREADOR\n1.º GRATIS",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Luego lo pides con la app Scooter Bros.",
+   "caption": "APP SCOOTER BROS\n→ TE LO TRAEN",
+   "tags": [
+    "phone",
+    "chars",
+    "cars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Registras o robas uno nuevo cada vez?",
+   "caption": "¿REGISTRAS O ROBAS?",
+   "tags": [
+    "police",
+    "chars",
+    "robbery"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

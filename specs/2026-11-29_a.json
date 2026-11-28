@@ -1,0 +1,56 @@
+{
+ "id": "2026-11-29_a",
+ "hook": "GTA 6 SÍ TIENE\nTRUCOS",
+ "lines": [
+  {
+   "text": "GTA 6 sí tiene trucos, pero hay que ganárselos.",
+   "caption": "",
+   "tags": [
+    "phone",
+    "money",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Son sesenta y uno y salen al acabar la historia.",
+   "caption": "61 TRUCOS\n→ TRAS LA HISTORIA",
+   "tags": [
+    "map",
+    "city",
+    "sunset"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Cada uno pide su reto, como cien entrenamientos.",
+   "caption": "CADA UNO, SU RETO\n100 ENTRENOS",
+   "tags": [
+    "gym",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Con uno activo no guardas ni sacas trofeos.",
+   "caption": "OJO: NO GUARDAS\nNI SACAS TROFEOS",
+   "tags": [
+    "action",
+    "explosion",
+    "alarm"
+   ],
+   "color": "#FF5A5A"
+  },
+  {
+   "text": "¿Trucos o lo juegas limpio?",
+   "caption": "¿TRUCOS O LIMPIO?",
+   "tags": [
+    "chars",
+    "nightlife"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "SÍGUENOS\nHASTA MAÑANA",
+ "outro": true
+}

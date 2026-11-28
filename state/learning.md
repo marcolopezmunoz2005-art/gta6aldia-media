@@ -65,3 +65,16 @@
 - Sin noticia oficial nueva en 24–48 h (solo rumores de un parche 01.002.003 y estimaciones de terceros) → 4 trucos de pilares distintos.
 - Variable: el FORMATO del truco con horas fijas. Lista "3 cosas" (poli) vs "CÓMO" de 1 truco (Focus, armas, auriculares). La lista "3 cosas" fue la que más vistas hizo en TikTok (23/11).
 - Candidatos (orden): Focus en la galería de tiro · 3 cosas que te delatan ante la poli · no pierdas tus armas al morir · radio a pie con auriculares.
+
+
+## Lectura del 28/11 23:20 (IG gratis por vidIQ; vidIQ: 5 créditos → YouTube no se lee; TikTok/YouTube: no hay carpeta metricas/ en el repo privado)
+- Tanda del 27/11 a ~27–35 h: Take-Two 175 (43,9 % visto) · comida 149 (39,9 %) · viaje rápido 139 (39,1 %). Todo en el techo de 130–175. La noticia oficial vuelve a ser la mejor de su tanda en IG, pero sin despegar.
+- Tanda del 28/11 (prueba de formato), aún < 12 h: lista "3 cosas" poli 154 vistas (35,5 % visto, skip 42 %) · CÓMO armas 131 (42 %, 1 guardado) · radio 130 a ~4 h (30 %, skip 57 %, el peor arranque). La lista tiene más vistas pero menos % visto; esperar a las 24 h.
+- Llevamos 9 posts seguidos en 125–175 vistas en IG. Solo el parche (útil + oficial) y el gimnasio rompieron el techo. Sin datos de TikTok desde el 23/11: es lo que más falta (pedir capturas a Marco).
+- 0 comentarios también en la tanda del 28/11 (solo el gimnasio tiene 1).
+
+## Prueba de hoy (29/11, horas fijas 13:00 · 17:00 · 21:00)
+- Variable: el CIERRE. 2 candidatos con cierre "SÍGUENOS" de 3 s (trucos/cheats y meditar) y 2 sin cierre, acabando en la pregunta (coche robado e intermitentes). El editor ya lo permite ("outro": false en el spec).
+- Medir a las 24 h: % visto y skip con y sin cierre (el cierre cuenta como duración y suele bajar el % visto).
+- Sin noticia oficial nueva (solo ports de PC no oficiales, jailbreak y estimaciones de terceros) → temas útiles con 2+ fuentes.
+- Candidatos (orden): trucos (cheats) que hay que ganarse · quedarte un coche robado (Moses) · meditar = Focus · intermitentes (pregunta).

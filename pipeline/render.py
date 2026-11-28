@@ -316,15 +316,19 @@ def main():
         last_motion = motion
         render_shot(src[s["src"]], s["crop"], st, d, dest, motion)
         clips.append(dest)
-    outro_norm = work / "clips" / "zz_outro.mp4"
-    run(["ffmpeg", "-y", "-i", str(outro), "-vf", f"scale={W}:{H},setsar=1,fps={FPS}", "-an",
-         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", str(outro_norm)])
-    clips.append(outro_norm)
+    use_outro = spec.get("outro", True)       # "outro": false = sin cierre (final en bucle; prueba del 29/11)
+    if use_outro:
+        outro_norm = work / "clips" / "zz_outro.mp4"
+        run(["ffmpeg", "-y", "-i", str(outro), "-vf", f"scale={W}:{H},setsar=1,fps={FPS}", "-an",
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", str(outro_norm)])
+        clips.append(outro_norm)
+    else:
+        spec["outro_caption"] = ""
     (work / "concat.txt").write_text("".join(f"file '{c.resolve()}'\n" for c in clips))
     base = work / "base.mp4"
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(work / "concat.txt"), "-c", "copy", str(base)])
     total = probe_duration(base)
-    outro_start = total - probe_duration(outro_norm)
+    outro_start = total - probe_duration(outro_norm) if use_outro else total
 
     # 3) subtítulos
     ass = work / "subs.ass"

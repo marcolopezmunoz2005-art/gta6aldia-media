@@ -1,0 +1,47 @@
+{
+ "id": "2026-11-29_d",
+ "hook": "GTA 6 TIENE\nINTERMITENTES",
+ "lines": [
+  {
+   "text": "GTA 6 tiene intermitentes, y casi nadie lo sabe.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "driving"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Mientras conduces, toca la cruceta a izquierda o derecha.",
+   "caption": "TOCA LA CRUCETA\n← O →",
+   "tags": [
+    "driving",
+    "highway",
+    "cars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Funciona igual en PS5 y en Xbox.",
+   "caption": "PS5 Y XBOX",
+   "tags": [
+    "city",
+    "nightlife",
+    "street"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Pones el intermitente o conduces a lo GTA?",
+   "caption": "¿INTERMITENTE\nO A LO GTA?",
+   "tags": [
+    "police",
+    "cars",
+    "night"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
