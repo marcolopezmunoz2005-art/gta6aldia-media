@@ -93,3 +93,13 @@ TikTok e IG programados en vidIQ el 28/11 a las 12:12; YouTube subido a la vez c
 Borradores creados el 28/11 a las 23:5x. Voz: 213 + 211 + 215 + 180 = 819 caracteres. Prueba del día: con o sin cierre "SÍGUENOS".
 YouTube: 3/3 subidas gastadas el 28/11 → se reinicia el 29/11 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.
 OJO: YouTube rechaza "<" y ">" también en la descripción (el borrador 1 se corrigió).
+
+Elegidos por Marco el 28/11 a las 23:3x: "1, 2, 3" a las 13:00 · 17:00 · 21:00 (las horas del borrador). Se le repitieron por nombre antes de publicar.
+No elegido (queda como borrador sin hora): 2026-11-29_d · GTA 6 tiene intermitentes · 65ffdf47-f095-4bf2-8666-3861d6c1673b.
+TikTok e IG programados en vidIQ el 28/11 a las 23:34. YouTube: límite gastado hasta las 09:00 → se publica a las 09:02 con una tarea programada (trig_01V5PEmUtkEQVXA6mTgQW8AF). vidIQ volvió a borrar el publishAt de YouTube al publicar TikTok/IG: la tarea lo vuelve a poner.
+
+| Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
+|---|---|---|---|---|---|---|
+| 2026-11-29 | 13:00 | GTA 6 SÍ tiene trucos… pero hay que ganárselos | 61 trucos al acabar la historia; con uno activo no guardas ni sacas trofeos (con cierre) | TikTok, IG, YT | (TikTok/IG a su hora; YouTube a las 09:02) | c334057d-2e32-4de3-80f9-1e955b865d1f |
+| 2026-11-29 | 17:00 | Cómo QUEDARTE un coche robado | garaje de Moses, 1.º gratis, Scooter Bros (sin cierre) | TikTok, IG, YT | (TikTok/IG a su hora; YouTube a las 09:02) | 45757507-a3ce-4132-9c11-e8e58a92e24f |
+| 2026-11-29 | 21:00 | El secreto ZEN de GTA 6 | meditar = más Focus y puntería; 18 = trofeo (con cierre) | TikTok, IG, YT | (TikTok/IG a su hora; YouTube a las 09:02) | 49bf304d-de03-4964-bb75-b047dba51309 |
