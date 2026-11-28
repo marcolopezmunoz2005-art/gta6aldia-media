@@ -81,3 +81,15 @@ TikTok e IG programados en vidIQ el 28/11 a las 12:12; YouTube subido a la vez c
 | 2026-11-28 | 12:30 | 3 cosas que te delatan ante la poli | ropa, coche y arma a la vista | TikTok, IG, YT | https://www.youtube.com/watch?v=f6_GNLfC-H4 (TikTok/IG a su hora) | 62b7ac84-5f3a-4f84-abef-295f32f7d72f |
 | 2026-11-28 | 16:00 | No pierdas tus armas al morir | solo son tuyas las compradas; Ammu-Nation o maletero | TikTok, IG, YT | https://www.youtube.com/watch?v=4YmmPbNf1Ik (TikTok/IG a su hora) | 29252098-83df-4fb8-8849-ac49a9f56b71 |
 | 2026-11-28 | 20:00 | La radio SIN coche | auriculares en Zeke's Gadgets | TikTok, IG, YT | https://www.youtube.com/watch?v=VO-8erl5nKg (TikTok/IG a su hora) | bd665d5d-4e11-44a8-b4b4-55d3c721e535 |
+
+### Candidatos del 29/11 (horas fijas 13:00 · 17:00 · 21:00; pendientes de que Marco elija)
+| # | Vídeo | Tema | Hora en borrador | Cierre | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-11-29_a | secreto: GTA 6 sí tiene trucos (61), pero se ganan al acabar la historia; con uno activo no guardas ni sacas trofeos | 13:00 | con SÍGUENOS | c334057d-2e32-4de3-80f9-1e955b865d1f |
+| 2 | 2026-11-29_b | CÓMO: quedarte un coche robado (garaje de Moses, 1.º gratis, Scooter Bros) | 17:00 | sin cierre | 45757507-a3ce-4132-9c11-e8e58a92e24f |
+| 3 | 2026-11-29_c | secreto: meditar = más Focus y puntería; 18 meditaciones = trofeo | 21:00 | con SÍGUENOS | 49bf304d-de03-4964-bb75-b047dba51309 |
+| 4 | 2026-11-29_d | pregunta: GTA 6 tiene intermitentes (cruceta izq./der.) | sin hora | sin cierre | 65ffdf47-f095-4bf2-8666-3861d6c1673b |
+
+Borradores creados el 28/11 a las 23:5x. Voz: 213 + 211 + 215 + 180 = 819 caracteres. Prueba del día: con o sin cierre "SÍGUENOS".
+YouTube: 3/3 subidas gastadas el 28/11 → se reinicia el 29/11 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.
+OJO: YouTube rechaza "<" y ">" también en la descripción (el borrador 1 se corrigió).
