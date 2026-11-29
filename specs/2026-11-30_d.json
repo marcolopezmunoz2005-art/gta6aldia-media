@@ -1,0 +1,56 @@
+{
+ "id": "2026-11-30_d",
+ "hook": "CÓMO CARGAR\nMÁS BOTÍN",
+ "lines": [
+  {
+   "text": "Cada personaje solo carga dos bolsas de botín.",
+   "caption": "",
+   "tags": [
+    "robbery",
+    "money"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Mantén la cruceta derecha y pásale una a tu compañero.",
+   "caption": "MANTÉN → CRUCETA\nPÁSALE UNA BOLSA",
+   "tags": [
+    "chars",
+    "robbery"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Luego, al maletero: en moto no caben.",
+   "caption": "→ AL MALETERO\nEN MOTO, NO",
+   "tags": [
+    "cars",
+    "driving",
+    "bike"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Y véndelo en el almacén de Brian.",
+   "caption": "→ ALMACÉN DE BRIAN",
+   "tags": [
+    "interior",
+    "doors",
+    "money"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Lo vendes ya o lo guardas en el coche?",
+   "caption": "¿VENDES O GUARDAS?",
+   "tags": [
+    "cars",
+    "chars",
+    "police"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "SÍGUENOS\nHASTA MAÑANA",
+ "outro": true
+}

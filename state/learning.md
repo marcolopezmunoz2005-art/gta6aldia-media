@@ -78,3 +78,15 @@
 - Medir a las 24 h: % visto y skip con y sin cierre (el cierre cuenta como duración y suele bajar el % visto).
 - Sin noticia oficial nueva (solo ports de PC no oficiales, jailbreak y estimaciones de terceros) → temas útiles con 2+ fuentes.
 - Candidatos (orden): trucos (cheats) que hay que ganarse · quedarte un coche robado (Moses) · meditar = Focus · intermitentes (pregunta).
+
+## Lectura del 29/11 23:15 (IG gratis por vidIQ; vidIQ: 5 créditos → YouTube no se lee; TikTok/YouTube: no hay carpeta metricas/ en el repo privado)
+- Tanda del 28/11 a ~28–36 h: poli (lista 3) 159 vistas, 35,2 % visto · armas (CÓMO) 134, 41,8 %, 1 guardado · radio (secreto) 136, 29,2 % y skip 58 % (el peor de la semana). **Formato: la lista saca algo más de vistas pero retiene peor; el CÓMO de 1 truco retiene mejor. Ninguno rompe el techo.**
+- Tanda del 29/11 (prueba del cierre), aún < 12 h: trucos (con cierre) 145 / 45 % visto · coche robado (sin cierre, 14 s) 189 / 40,7 % en solo ~7 h (el mejor arranque de la tanda) · meditar (con cierre) 166 / 32,8 % a ~3 h. Sin conclusión hasta las 24 h (mañana).
+- 15 posts seguidos en IG entre 130 y 190 vistas. Los dos que rompieron el techo (parche y gimnasio) eran "útil + lo estás haciendo/teniendo ya". Los "secretos" de curiosidad (radio, meditar) retienen peor que los "CÓMO" con un beneficio claro.
+- 0 comentarios en la tanda del 29/11.
+
+## Prueba de hoy (30/11, horas fijas 13:00 · 17:00 · 21:00)
+- Variable: el TIPO DE GANCHO (el cierre se queda fijo "con SÍGUENOS" hasta leer la prueba del 29/11). Ganchos: beneficio ("Dinero fácil bajo el mar"), contraste GTA 5 vs GTA 6 ("En GTA 5 sacabas una escopeta de la nada"), CÓMO ("Cómo cargar más botín") y noticia oficial ("Lo que te da GTA+").
+- Sin noticia oficial nueva en 48 h (ports no oficiales, filtraciones y estimaciones) → la página oficial de GTA+ como "noticia útil".
+- Descartado: límite de 20.000 $ en efectivo (repetía el vídeo del dinero del 25/11). Se renderizó y se rehízo como GTA+ (más corto para no pasar de 1.000 caracteres en el día).
+- Candidatos (orden): tesoros hundidos · armas GTA 5 vs GTA 6 · bolsas de botín y compañero · GTA+.

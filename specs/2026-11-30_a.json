@@ -1,0 +1,58 @@
+{
+ "id": "2026-11-30_a",
+ "hook": "DINERO FÁCIL\nBAJO EL MAR",
+ "lines": [
+  {
+   "text": "El dinero fácil del principio está bajo el mar.",
+   "caption": "",
+   "tags": [
+    "water",
+    "money",
+    "boat"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Muy pronto desbloqueas los barcos hundidos.",
+   "caption": "BARCOS HUNDIDOS\n→ MUY PRONTO",
+   "tags": [
+    "boat",
+    "water",
+    "beach"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Están en los Cayos, cerca de Key Lento.",
+   "caption": "LOS CAYOS\nCERCA DE KEY LENTO",
+   "tags": [
+    "beach",
+    "map",
+    "nature"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Lo que sacas se lo vendes a Kenton.",
+   "caption": "VÉNDESELO\nA KENTON",
+   "tags": [
+    "shop",
+    "money",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Buceas a por el tesoro o atracas una tienda?",
+   "caption": "¿TESORO O ATRACO?",
+   "tags": [
+    "robbery",
+    "water",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "SÍGUENOS\nHASTA MAÑANA",
+ "outro": true
+}

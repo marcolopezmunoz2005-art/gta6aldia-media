@@ -1,0 +1,54 @@
+{
+ "id": "2026-11-30_c",
+ "hook": "GTA 5 VS GTA 6\nLAS ARMAS",
+ "lines": [
+  {
+   "text": "En GTA 5 sacabas una escopeta de la nada.",
+   "caption": "",
+   "tags": [
+    "action",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "En GTA 6, no: Rockstar dice que ya no funciona.",
+   "caption": "GTA 6: SE ACABÓ",
+   "tags": [
+    "street",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Encima llevas dos pistolas escondidas.",
+   "caption": "2 PISTOLAS\nESCONDIDAS",
+   "tags": [
+    "chars",
+    "nightlife"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Y dos armas largas, que se ven: una en la espalda.",
+   "caption": "2 ARMAS LARGAS\nA LA VISTA",
+   "tags": [
+    "action",
+    "police"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Pistola escondida o rifle a la vista?",
+   "caption": "¿PISTOLA O RIFLE?",
+   "tags": [
+    "police",
+    "chars",
+    "action"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "SÍGUENOS\nHASTA MAÑANA",
+ "outro": true
+}

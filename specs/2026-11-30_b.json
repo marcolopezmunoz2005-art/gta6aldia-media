@@ -1,0 +1,47 @@
+{
+ "id": "2026-11-30_b",
+ "hook": "LO QUE TE DA\nGTA+ EN GTA 6",
+ "lines": [
+  {
+   "text": "Esto te da GTA+ en GTA 6, según Rockstar.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "money",
+    "city"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Un Elegy y un garaje, desde el capítulo tres.",
+   "caption": "ELEGY + GARAJE\nDESDE EL CAP. 3",
+   "tags": [
+    "cars",
+    "driving",
+    "highway"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Diez por ciento más al vender y menos en tiendas.",
+   "caption": "+10 % AL VENDER\n−10 % EN TIENDAS",
+   "tags": [
+    "shop",
+    "money",
+    "nightlife"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Lo pagas o pasas?",
+   "caption": "¿LO PAGAS O PASAS?",
+   "tags": [
+    "chars",
+    "bar"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "SÍGUENOS\nHASTA MAÑANA",
+ "outro": true
+}
