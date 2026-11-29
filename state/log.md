@@ -116,3 +116,13 @@ TikTok e IG programados en vidIQ el 28/11 a las 23:34. YouTube: límite gastado 
 
 Borradores creados el 29/11 a las 23:4x. Todos con cierre "SÍGUENOS". Voz: 209 + 214 + 209 + 153 = 785 caracteres (+ 212 de un primer 30/11_b descartado por repetir el tema del dinero del 25/11 → 997 en el día).
 YouTube: 3/3 subidas gastadas el 29/11 → se reinicia el 30/11 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.
+
+Elegidos por Marco el 30/11 a las 00:3x: "1, 2 y 3" a las 13:00 · 17:00 · 21:00 (las horas del borrador). Se le repitieron por nombre al publicar.
+No elegido (queda como borrador sin hora): 2026-11-30_b · Lo que te da GTA+ en GTA 6 · b73b47c2-594f-442a-a35b-041148327f15.
+TikTok e IG programados en vidIQ el 30/11 a las 00:33. YouTube: límite gastado hasta las 09:00 → se publica a las 09:02 con una tarea programada (trig_01Rncp2v4fCffWFFo4GJ1WRZ).
+
+| Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
+|---|---|---|---|---|---|---|
+| 2026-11-30 | 13:00 | El dinero FÁCIL de GTA 6 está bajo el mar | tesoros en barcos hundidos; se venden a Kenton (gancho beneficio) | TikTok, IG, YT | YouTube a las 09:02 (TikTok/IG a su hora) | b939821f-94e7-45b1-88b5-7653f42cdb55 |
+| 2026-11-30 | 17:00 | GTA 5 vs GTA 6: se acabó sacar armas de la NADA | Rob Nelson; 2 pistolas ocultas + 2 armas largas a la vista (gancho contraste) | TikTok, IG, YT | YouTube a las 09:02 (TikTok/IG a su hora) | 22051458-eaee-437f-b71e-a6a910bc3c6f |
+| 2026-11-30 | 21:00 | Cómo cargar MÁS botín en GTA 6 | 2 bolsas, pásale una al compañero, maletero, almacén de Brian (gancho CÓMO) | TikTok, IG, YT | YouTube a las 09:02 (TikTok/IG a su hora) | 2d36d6ad-23ae-44df-b1a4-44cbfad81308 |
