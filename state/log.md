@@ -105,3 +105,14 @@ TikTok e IG programados en vidIQ el 28/11 a las 23:34. YouTube: límite gastado 
 | 2026-11-29 | 21:00 | El secreto ZEN de GTA 6 | meditar = más Focus y puntería; 18 = trofeo (con cierre) | TikTok, IG, YT | https://www.youtube.com/watch?v=Eq250zxhTv8 (TikTok/IG a su hora) | 49bf304d-de03-4964-bb75-b047dba51309 |
 
 29/11 09:03: YouTube subido con publishAt (13:00 · 17:00 · 21:00), privado hasta su hora. Otra vez vidIQ había borrado el publishAt de YouTube al publicar TikTok/IG: se volvió a poner antes de publicar. Límite de YouTube: 3/3 gastadas el 29/11; se reinicia el 30/11 a las 09:00.
+
+### Candidatos del 30/11 (horas fijas 13:00 · 17:00 · 21:00; pendientes de que Marco elija)
+| # | Vídeo | Tema | Hora en borrador | Gancho | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-11-30_a | secreto/dinero: tesoros en barcos hundidos (Cayos, Key Lento; se vende a Kenton) | 13:00 | beneficio | b939821f-94e7-45b1-88b5-7653f42cdb55 |
+| 2 | 2026-11-30_c | comparativa: armas GTA 5 vs GTA 6 (Rob Nelson; 2 pistolas ocultas + 2 armas largas a la vista) | 17:00 | contraste | 22051458-eaee-437f-b71e-a6a910bc3c6f |
+| 3 | 2026-11-30_d | CÓMO: 2 bolsas de botín por personaje, pásale una al compañero (mantener cruceta derecha), maletero, almacén de Brian | 21:00 | CÓMO | 2d36d6ad-23ae-44df-b1a4-44cbfad81308 |
+| 4 | 2026-11-30_b | noticia útil: lo que da GTA+ en GTA 6 (web oficial de Rockstar) | sin hora | noticia | b73b47c2-594f-442a-a35b-041148327f15 |
+
+Borradores creados el 29/11 a las 23:4x. Todos con cierre "SÍGUENOS". Voz: 209 + 214 + 209 + 153 = 785 caracteres (+ 212 de un primer 30/11_b descartado por repetir el tema del dinero del 25/11 → 997 en el día).
+YouTube: 3/3 subidas gastadas el 29/11 → se reinicia el 30/11 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.
