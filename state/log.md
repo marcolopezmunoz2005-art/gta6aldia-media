@@ -123,6 +123,8 @@ TikTok e IG programados en vidIQ el 30/11 a las 00:33. YouTube: límite gastado 
 
 | Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
 |---|---|---|---|---|---|---|
-| 2026-11-30 | 13:00 | El dinero FÁCIL de GTA 6 está bajo el mar | tesoros en barcos hundidos; se venden a Kenton (gancho beneficio) | TikTok, IG, YT | YouTube a las 09:02 (TikTok/IG a su hora) | b939821f-94e7-45b1-88b5-7653f42cdb55 |
-| 2026-11-30 | 17:00 | GTA 5 vs GTA 6: se acabó sacar armas de la NADA | Rob Nelson; 2 pistolas ocultas + 2 armas largas a la vista (gancho contraste) | TikTok, IG, YT | YouTube a las 09:02 (TikTok/IG a su hora) | 22051458-eaee-437f-b71e-a6a910bc3c6f |
-| 2026-11-30 | 21:00 | Cómo cargar MÁS botín en GTA 6 | 2 bolsas, pásale una al compañero, maletero, almacén de Brian (gancho CÓMO) | TikTok, IG, YT | YouTube a las 09:02 (TikTok/IG a su hora) | 2d36d6ad-23ae-44df-b1a4-44cbfad81308 |
+| 2026-11-30 | 13:00 | El dinero FÁCIL de GTA 6 está bajo el mar | tesoros en barcos hundidos; se venden a Kenton (gancho beneficio) | TikTok, IG, YT | https://www.youtube.com/watch?v=0fWPVnRAYj0 (TikTok/IG a su hora) | b939821f-94e7-45b1-88b5-7653f42cdb55 |
+| 2026-11-30 | 17:00 | GTA 5 vs GTA 6: se acabó sacar armas de la NADA | Rob Nelson; 2 pistolas ocultas + 2 armas largas a la vista (gancho contraste) | TikTok, IG, YT | https://www.youtube.com/watch?v=BNTO0KXp9oA (TikTok/IG a su hora) | 22051458-eaee-437f-b71e-a6a910bc3c6f |
+| 2026-11-30 | 21:00 | Cómo cargar MÁS botín en GTA 6 | 2 bolsas, pásale una al compañero, maletero, almacén de Brian (gancho CÓMO) | TikTok, IG, YT | https://www.youtube.com/watch?v=deSZS_ghoZw (TikTok/IG a su hora) | 2d36d6ad-23ae-44df-b1a4-44cbfad81308 |
+
+30/11 09:03: YouTube subido con publishAt (13:00 · 17:00 · 21:00), privado hasta su hora. Otra vez vidIQ había borrado el publishAt de YouTube al publicar TikTok/IG: se volvió a poner antes de publicar. Límite de YouTube: 3/3 gastadas el 30/11; se reinicia el 01/12 a las 09:00.
