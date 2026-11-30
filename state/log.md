@@ -128,3 +128,15 @@ TikTok e IG programados en vidIQ el 30/11 a las 00:33. YouTube: límite gastado 
 | 2026-11-30 | 21:00 | Cómo cargar MÁS botín en GTA 6 | 2 bolsas, pásale una al compañero, maletero, almacén de Brian (gancho CÓMO) | TikTok, IG, YT | https://www.youtube.com/watch?v=deSZS_ghoZw (TikTok/IG a su hora) | 2d36d6ad-23ae-44df-b1a4-44cbfad81308 |
 
 30/11 09:03: YouTube subido con publishAt (13:00 · 17:00 · 21:00), privado hasta su hora. Otra vez vidIQ había borrado el publishAt de YouTube al publicar TikTok/IG: se volvió a poner antes de publicar. Límite de YouTube: 3/3 gastadas el 30/11; se reinicia el 01/12 a las 09:00.
+
+### Candidatos del 01/12 (horas fijas 13:00 · 17:00 · 21:00; pendientes de que Marco elija)
+| # | Vídeo | Tema | Hora en borrador | postId |
+|---|---|---|---|---|
+| 1 | 2026-12-01_a | noticia útil: parche del 30/11 (Title Update 930.087.001): misiones, cuelgues, clima, estrellas sin testigos; misión doble → reinicia | 13:00 | e408adb0-069c-493a-9618-525103a1b79f |
+| 2 | 2026-12-01_b | secreto/dinero: perro en moto de agua (Gambit Bay) → su isla → cartera de ~1.200 $ | 17:00 | ee9ac54d-318c-4ebd-a715-14b0790e68e2 |
+| 3 | 2026-12-01_c | easter egg: el deportivo verde de Fast & Furious (Paul Walker) en un garaje de Vespucci Island | 21:00 | 78583a13-f19d-4938-894e-8a7f0d3815d5 |
+| 4 | 2026-12-01_d | comparativa: saltos acrobáticos GTA 5 (50) vs GTA 6 (130), mapa > lupa, el parche arregla el contador | sin hora | 36bc440b-7850-43f1-b9a0-94e9032a9048 |
+
+Borradores creados el 30/11 a las 23:5x. Todos con cierre "SÍGUENOS". Voz: 218 + 216 + 214 + 217 = 865 caracteres.
+Las URLs firmadas de los tráileres caducaron el 30/11 a las 18:37 (config decía 30/12, era un error): renovadas con vidiq_video_upload por uploadId (gratis); caducan el 07/12 a las 23:20.
+YouTube: 3/3 subidas gastadas el 30/11 → se reinicia el 01/12 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.

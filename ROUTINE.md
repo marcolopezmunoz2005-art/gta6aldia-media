@@ -10,9 +10,10 @@ archivo elevenlabs_key.txt (no copiarla nunca a ningún otro sitio, ni al repo p
 
 ## 1. Medir (gratis primero)
 - vidiq_social_post_list (últimos 7 días, completed) para tener las publicaciones.
-- Instagram: vidiq_instagram_owner_insights (platformAccountId 29026053427037843, mode reels) → vistas, alcance, guardados, compartidos, % visto.
+- Instagram: desde el 30/11 ya NO es gratis (vidiq_instagram_owner_insights ya no existe; vidiq_instagram_my_post_analytics cuesta 5). Solo si Marco lo autoriza o hay créditos de sobra (> 20). Una llamada sin ids con limit 10 lee los 10 últimos reels.
 - YouTube: vidiq_channel_analytics (dimensions video) solo si vidiq_balance > 20; si no, omitir.
-- TikTok: no hay lectura gratis; omitir salvo que haya créditos de sobra.
+- TikTok: no hay lectura gratis; vidiq_tiktok_my_post_analytics (5 créditos) lee hasta 50 posts de una vez → es la mejor lectura de pago si Marco da permiso.
+- Antes de renderizar, comprobar que las URLs de pipeline/config.json no han caducado (sources_expire). Si caducan: vidiq_video_upload con el uploadId de cada tráiler (gratis) y pegar las URLs nuevas.
 - Métricas que pasa Marco a mano (TikTok y YouTube): mirar la carpeta metricas/ del repo PRIVADO (/home/claude/gta6aldia-privado/metricas/).
   Acepta capturas (png/jpg: abrirlas con Read), CSV exportados de TikTok Studio / YouTube Studio o un metricas.md con números.
   Pasar los números a state/scoreboard.csv (nota "dato de Marco, captura del DD/MM HH:MM") y apuntar en state/learning.md qué archivos se han leído.

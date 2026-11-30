@@ -90,3 +90,13 @@
 - Sin noticia oficial nueva en 48 h (ports no oficiales, filtraciones y estimaciones) → la página oficial de GTA+ como "noticia útil".
 - Descartado: límite de 20.000 $ en efectivo (repetía el vídeo del dinero del 25/11). Se renderizó y se rehízo como GTA+ (más corto para no pasar de 1.000 caracteres en el día).
 - Candidatos (orden): tesoros hundidos · armas GTA 5 vs GTA 6 · bolsas de botín y compañero · GTA+.
+
+## Lectura del 30/11 23:15 (SIN métricas nuevas)
+- vidIQ ya no tiene la lectura gratis de Instagram (vidiq_instagram_owner_insights ha desaparecido): ahora vidiq_instagram_my_post_analytics cuesta 5 créditos y quedan 5 (se renuevan el 18/12). Playbook: no gastar → no se lee. TikTok (vidiq_tiktok_my_post_analytics, 5 créditos, hasta 50 posts de una vez) tampoco. Sin carpeta metricas/ en el repo privado.
+- Por tanto NO se puede cerrar la prueba del cierre (29/11) ni la del tipo de gancho (30/11). Quedan pendientes hasta tener datos (capturas de Marco o su permiso para gastar los 5 créditos; propuesta: TikTok, que lee los 24 posts de una vez).
+
+## Prueba de hoy (01/12, horas fijas 13:00 · 17:00 · 21:00)
+- Sin prueba nueva: sin métricas no se puede leer la anterior. Formato fijo: 5 frases, 17,5–20 s con cierre "SÍGUENOS", pregunta de elegir entre dos.
+- Hay noticia oficial útil (parche del 30/11, Rockstar Support) → va primero, como dice la regla del 25/11.
+- Candidatos (orden): parche del 30/11 (noticia útil) · perro del jet ski que te da ~1.200 $ (secreto + dinero) · coche de Paul Walker (easter egg) · saltos GTA 5 (50) vs GTA 6 (130) (comparativa).
+- Editor: plano L_19 vetado ("skip": true en catalog.json; render.py ya lo respeta) por ser un primer plano de cuerpo que no pega.
