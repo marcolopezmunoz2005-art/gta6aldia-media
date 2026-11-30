@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-01_b",
+ "hook": "EL PERRO QUE\nTE RESCATA",
+ "lines": [
+  {
+   "text": "Tirado en el mar, te puede rescatar un perro en moto de agua.",
+   "caption": "",
+   "tags": [
+    "water",
+    "boat",
+    "beach"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Sale en Gambit Bay, lejos de la costa.",
+   "caption": "GAMBIT BAY\nLEJOS DE LA COSTA",
+   "tags": [
+    "water",
+    "nature",
+    "boat"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "No te bajes: te lleva a su isla.",
+   "caption": "NO TE BAJES\n→ SU ISLA",
+   "tags": [
+    "beach",
+    "nature"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Tírale la pelota y desentierra una cartera: 1.200 dólares.",
+   "caption": "CARTERA\nDE 1.200 $",
+   "tags": [
+    "money",
+    "beach",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Te subes o sigues nadando?",
+   "caption": "¿TE SUBES\nO NADAS?",
+   "tags": [
+    "water",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "SÍGUENOS\nHASTA MAÑANA",
+ "outro": true
+}

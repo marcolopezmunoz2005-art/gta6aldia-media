@@ -175,7 +175,9 @@
   "crop": "1920:960:0:60",
   "tags": [
    "nightlife"
-  ]
+  ],
+  "skip": true,
+  "skip_reason": "primer plano de cuerpo (30/11): no pega en la página"
  },
  {
   "id": "L_20",

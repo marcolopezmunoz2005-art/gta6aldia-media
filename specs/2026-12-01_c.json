@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-01_c",
+ "hook": "EL COCHE DE\nFAST & FURIOUS",
+ "lines": [
+  {
+   "text": "GTA 6 esconde un homenaje a Paul Walker.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "driving"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "El deportivo verde de la primera Fast and Furious.",
+   "caption": "EL DEPORTIVO VERDE\nDE FAST & FURIOUS",
+   "tags": [
+    "cars",
+    "street",
+    "night"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Está en un garaje de Vespucci Island.",
+   "caption": "GARAJE EN\nVESPUCCI ISLAND",
+   "tags": [
+    "buildings",
+    "doors",
+    "city"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Entras, le haces el puente y te lo llevas.",
+   "caption": "PUENTE\nY ES TUYO",
+   "tags": [
+    "cars",
+    "robbery",
+    "highway"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Lo guardas en el garaje o lo sacas a correr?",
+   "caption": "¿GARAJE O CARRERAS?",
+   "tags": [
+    "cars",
+    "driving",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "SÍGUENOS\nHASTA MAÑANA",
+ "outro": true
+}

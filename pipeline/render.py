@@ -94,7 +94,7 @@ def pick_shots(catalog, usage, tags, need, used_ids, rng):
         last = usage.get(s["id"], "2000-01-01")
         return (last >= today, -overlap, last, rng.random())   # primero, planos no usados hoy en otro vídeo
 
-    pool = [s for s in catalog if s["id"] not in used_ids]
+    pool = [s for s in catalog if s["id"] not in used_ids and not s.get("skip")]   # "skip": plano vetado (p. ej. primeros planos de cuerpo)
     pool.sort(key=score)
     picks, left = [], need
     for s in pool:

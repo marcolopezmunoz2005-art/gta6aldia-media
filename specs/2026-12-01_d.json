@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-01_d",
+ "hook": "GTA 5 VS GTA 6\nLOS SALTOS",
+ "lines": [
+  {
+   "text": "GTA 5 tenía cincuenta saltos acrobáticos.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "heights",
+    "action"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "GTA 6 tiene ciento treinta.",
+   "caption": "GTA 6:\n130 SALTOS",
+   "tags": [
+    "bike",
+    "heights",
+    "driving"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Los ves en el mapa, en la lupa de exploración.",
+   "caption": "MAPA → LUPA\nDE EXPLORACIÓN",
+   "tags": [
+    "map",
+    "city"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Y el parche nuevo arregla los que no se contaban bien.",
+   "caption": "EL PARCHE ARREGLA\nEL CONTADOR",
+   "tags": [
+    "cars",
+    "action",
+    "explosion"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Los haces todos o solo los que pillas de camino?",
+   "caption": "¿TODOS O DE CAMINO?",
+   "tags": [
+    "cars",
+    "highway",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "SÍGUENOS\nHASTA MAÑANA",
+ "outro": true
+}

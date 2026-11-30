@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-01_a",
+ "hook": "NUEVO PARCHE\nDE GTA 6",
+ "lines": [
+  {
+   "text": "Parche nuevo en GTA 6, y te interesa.",
+   "caption": "",
+   "tags": [
+    "arrival",
+    "city",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Arregla misiones que no te dejaban avanzar.",
+   "caption": "MISIONES QUE\nTE BLOQUEABAN",
+   "tags": [
+    "chars",
+    "interior"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Y cuelgues, el tiempo atascado y estrellas sin testigos.",
+   "caption": "CUELGUES, CLIMA\nY ESTRELLAS",
+   "tags": [
+    "police",
+    "street",
+    "alarm"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Si una misión te sale dos veces, reinicia el juego.",
+   "caption": "¿MISIÓN DOBLE?\nREINICIA",
+   "tags": [
+    "cars",
+    "driving",
+    "action"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Actualizas ya o esperas a ver?",
+   "caption": "¿YA O ESPERAS?",
+   "tags": [
+    "chars",
+    "street",
+    "cars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "SÍGUENOS\nHASTA MAÑANA",
+ "outro": true
+}
