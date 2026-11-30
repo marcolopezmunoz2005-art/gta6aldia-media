@@ -140,3 +140,14 @@ TikTok e IG programados en vidIQ el 30/11 a las 00:33. YouTube: límite gastado 
 Borradores creados el 30/11 a las 23:5x. Todos con cierre "SÍGUENOS". Voz: 218 + 216 + 214 + 217 = 865 caracteres.
 Las URLs firmadas de los tráileres caducaron el 30/11 a las 18:37 (config decía 30/12, era un error): renovadas con vidiq_video_upload por uploadId (gratis); caducan el 07/12 a las 23:20.
 YouTube: 3/3 subidas gastadas el 30/11 → se reinicia el 01/12 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.
+
+Elegidos por Marco el 30/11 a las 23:2x: "1, 2 y 3" a las 13:00 · 17:00 · 21:00 (las horas del borrador). Se le repitieron por nombre al publicar.
+No elegido (queda como borrador sin hora): 2026-12-01_d · GTA 5 vs GTA 6: los saltos · 36bc440b-7850-43f1-b9a0-94e9032a9048.
+TikTok e IG programados en vidIQ el 30/11 a las 23:29. YouTube: límite gastado hasta las 09:00 → se publica a las 09:02 con una tarea programada (trig_01TDWhn8XHBTgqSM29Jp8NBq).
+Marco pasará mañana capturas de todas las estadísticas desde el ordenador (→ metricas/ del repo privado).
+
+| Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
+|---|---|---|---|---|---|---|
+| 2026-12-01 | 13:00 | GTA 6 tiene PARCHE NUEVO: esto es lo que arregla | noticia útil: parche del 30/11 | TikTok, IG, YT | (TikTok/IG a su hora; YouTube a las 09:02) | e408adb0-069c-493a-9618-525103a1b79f |
+| 2026-12-01 | 17:00 | El PERRO que te rescata en GTA 6 (y te da dinero) | perro del jet ski, cartera de ~1.200 $ | TikTok, IG, YT | (TikTok/IG a su hora; YouTube a las 09:02) | ee9ac54d-318c-4ebd-a715-14b0790e68e2 |
+| 2026-12-01 | 21:00 | El homenaje a PAUL WALKER escondido en GTA 6 | easter egg: coche de Fast & Furious en Vespucci Island | TikTok, IG, YT | (TikTok/IG a su hora; YouTube a las 09:02) | 78583a13-f19d-4938-894e-8a7f0d3815d5 |
