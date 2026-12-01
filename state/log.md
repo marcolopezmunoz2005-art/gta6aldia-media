@@ -153,3 +153,15 @@ Marco pasará mañana capturas de todas las estadísticas desde el ordenador (�
 | 2026-12-01 | 21:00 | El homenaje a PAUL WALKER escondido en GTA 6 | easter egg: coche de Fast & Furious en Vespucci Island | TikTok, IG, YT | https://www.youtube.com/watch?v=0S5hZCADJBc (TikTok/IG a su hora) | 78583a13-f19d-4938-894e-8a7f0d3815d5 |
 
 01/12 09:03: YouTube subido con publishAt (13:00 · 17:00 · 21:00), privado hasta su hora. Otra vez vidIQ había borrado el publishAt de YouTube al publicar TikTok/IG: se volvió a poner antes de publicar. Límite de YouTube: 3/3 gastadas el 01/12; se reinicia el 02/12 a las 09:00.
+
+### Candidatos del 02/12 (horas fijas 13:00 · 17:00 · 21:00; pendientes de que Marco elija)
+| # | Vídeo | Tema | Hora en borrador | postId |
+|---|---|---|---|---|
+| 1 | 2026-12-02_a | CÓMO: conducción automática (destino + cruceta abajo + Options/Menú + mantener Círculo/B; respeta semáforos) | 13:00 | 68486d34-23d4-4d2f-9831-f6eeede28cde |
+| 2 | 2026-12-02_b | secreto/dinero: el loro del Three Sheets Liquor (Key Lento) → rejilla junto al generador, + de 1.000 $ | 17:00 | 48226a00-d491-4c7e-816a-940aeb7c6c3a |
+| 3 | 2026-12-02_c | mecánica: perfil criminal, 5 niveles; Irredimible es para siempre | 21:00 | f28472e5-0186-4328-bf44-89fe3a99568d |
+| 4 | 2026-12-02_d | easter egg: ovni del Starlet Motel (pasadas las 2:00) → trofeo The Truth Is Out There | sin hora | 615f6d17-3359-49df-8885-469c37249ebe |
+
+Borradores creados el 01/12 a las 23:4x. Todos con cierre "SÍGUENOS". Voz: 218 + 211 + 214 + 206 = 849 caracteres (re-renders con la voz en caché, sin gasto).
+Render con --seed 202612; planos T_35 y T_42 vetados. URLs de los tráileres válidas hasta el 07/12.
+YouTube: 3/3 subidas gastadas el 01/12 → se reinicia el 02/12 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.
