@@ -148,6 +148,8 @@ Marco pasará mañana capturas de todas las estadísticas desde el ordenador (�
 
 | Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
 |---|---|---|---|---|---|---|
-| 2026-12-01 | 13:00 | GTA 6 tiene PARCHE NUEVO: esto es lo que arregla | noticia útil: parche del 30/11 | TikTok, IG, YT | (TikTok/IG a su hora; YouTube a las 09:02) | e408adb0-069c-493a-9618-525103a1b79f |
-| 2026-12-01 | 17:00 | El PERRO que te rescata en GTA 6 (y te da dinero) | perro del jet ski, cartera de ~1.200 $ | TikTok, IG, YT | (TikTok/IG a su hora; YouTube a las 09:02) | ee9ac54d-318c-4ebd-a715-14b0790e68e2 |
-| 2026-12-01 | 21:00 | El homenaje a PAUL WALKER escondido en GTA 6 | easter egg: coche de Fast & Furious en Vespucci Island | TikTok, IG, YT | (TikTok/IG a su hora; YouTube a las 09:02) | 78583a13-f19d-4938-894e-8a7f0d3815d5 |
+| 2026-12-01 | 13:00 | GTA 6 tiene PARCHE NUEVO: esto es lo que arregla | noticia útil: parche del 30/11 | TikTok, IG, YT | https://www.youtube.com/watch?v=qKyt3meTLTI (TikTok/IG a su hora) | e408adb0-069c-493a-9618-525103a1b79f |
+| 2026-12-01 | 17:00 | El PERRO que te rescata en GTA 6 (y te da dinero) | perro del jet ski, cartera de ~1.200 $ | TikTok, IG, YT | https://www.youtube.com/watch?v=5F_trJnlW6I (TikTok/IG a su hora) | ee9ac54d-318c-4ebd-a715-14b0790e68e2 |
+| 2026-12-01 | 21:00 | El homenaje a PAUL WALKER escondido en GTA 6 | easter egg: coche de Fast & Furious en Vespucci Island | TikTok, IG, YT | https://www.youtube.com/watch?v=0S5hZCADJBc (TikTok/IG a su hora) | 78583a13-f19d-4938-894e-8a7f0d3815d5 |
+
+01/12 09:03: YouTube subido con publishAt (13:00 · 17:00 · 21:00), privado hasta su hora. Otra vez vidIQ había borrado el publishAt de YouTube al publicar TikTok/IG: se volvió a poner antes de publicar. Límite de YouTube: 3/3 gastadas el 01/12; se reinicia el 02/12 a las 09:00.
