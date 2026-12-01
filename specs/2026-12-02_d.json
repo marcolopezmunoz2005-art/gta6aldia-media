@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-02_d",
+ "hook": "EL OVNI\nDE GTA 6",
+ "lines": [
+  {
+   "text": "GTA 6 tiene un ovni, y solo sale de madrugada.",
+   "caption": "",
+   "tags": [
+    "night",
+    "dark",
+    "sky"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Pasadas las dos, ve cerca del Starlet Motel.",
+   "caption": "STARLET MOTEL\nPASADAS LAS 2:00",
+   "tags": [
+    "night",
+    "street",
+    "highway"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Busca un coche abandonado y sigue el rastro.",
+   "caption": "COCHE ABANDONADO\n→ SIGUE EL RASTRO",
+   "tags": [
+    "cars",
+    "nature",
+    "dark"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Te llevas el trofeo The Truth Is Out There.",
+   "caption": "TROFEO\nTHE TRUTH IS OUT THERE",
+   "tags": [
+    "night",
+    "heights",
+    "plane"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Lo sigues o sales corriendo?",
+   "caption": "¿LO SIGUES\nO CORRES?",
+   "tags": [
+    "chars",
+    "night"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "SÍGUENOS\nHASTA MAÑANA",
+ "outro": true
+}

@@ -100,3 +100,13 @@
 - Hay noticia oficial útil (parche del 30/11, Rockstar Support) → va primero, como dice la regla del 25/11.
 - Candidatos (orden): parche del 30/11 (noticia útil) · perro del jet ski que te da ~1.200 $ (secreto + dinero) · coche de Paul Walker (easter egg) · saltos GTA 5 (50) vs GTA 6 (130) (comparativa).
 - Editor: plano L_19 vetado ("skip": true en catalog.json; render.py ya lo respeta) por ser un primer plano de cuerpo que no pega.
+
+## Lectura del 01/12 23:15 (SIN métricas nuevas, 4.º día seguido)
+- vidIQ: 5 créditos (se renuevan el 18/12) → playbook: no se leen IG, TikTok ni YouTube. Carpeta metricas/ del repo privado: sigue sin existir (Marco dijo el 30/11 que pasaría capturas desde el ordenador; aún no hay).
+- Siguen abiertas las pruebas del cierre (29/11) y del tipo de gancho (30/11). Sin datos desde el 29/11 no se cambia nada.
+
+## Prueba de hoy (02/12, horas fijas 13:00 · 17:00 · 21:00)
+- Sin prueba nueva (sin métricas). Formato fijo: 5 frases, 17–19 s con cierre "SÍGUENOS", pregunta de elegir entre dos.
+- Sin noticia oficial nueva (solo cambios "ocultos" del parche vistos en Reddit, banda sonora filtrada y rumores de PC) → 4 pilares distintos sin noticia.
+- Candidatos (orden, "útil + beneficio claro" primero): conducción automática (CÓMO) · loro de Three Sheets Liquor (secreto + dinero) · perfil criminal hasta Irredimible (mecánica, pregunta fuerte) · ovni del Starlet Motel (easter egg + trofeo).
+- Editor: planos T_35 y T_42 vetados ("skip": true en catalog.json): salían primeros planos de cuerpo. Render con --seed 202612 (el hash del id cambia en cada ejecución; con semilla se puede repetir el mismo montaje).

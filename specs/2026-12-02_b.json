@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-02_b",
+ "hook": "EL LORO QUE\nTE DA DINERO",
+ "lines": [
+  {
+   "text": "Un loro de GTA 6 te chiva dónde hay dinero.",
+   "caption": "",
+   "tags": [
+    "money",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Está detrás del Three Sheets Liquor de Key Lento.",
+   "caption": "THREE SHEETS LIQUOR\nKEY LENTO",
+   "tags": [
+    "shop",
+    "street",
+    "beach"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Ojo: el patio está lleno de matones.",
+   "caption": "OJO: MATONES\nARMADOS",
+   "tags": [
+    "action",
+    "robbery"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Habla con él: más de mil dólares junto al generador.",
+   "caption": "+1.000 $ JUNTO\nAL GENERADOR",
+   "tags": [
+    "money",
+    "robbery",
+    "interior"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Le haces caso al loro o pasas?",
+   "caption": "¿CASO AL LORO\nO PASAS?",
+   "tags": [
+    "chars",
+    "nature"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "SÍGUENOS\nHASTA MAÑANA",
+ "outro": true
+}

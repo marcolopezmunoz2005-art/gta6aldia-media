@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-02_c",
+ "hook": "GTA 6 TE\nETIQUETA",
+ "lines": [
+  {
+   "text": "GTA 6 te pone una etiqueta según cómo juegas.",
+   "caption": "",
+   "tags": [
+    "chars",
+    "action"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Cinco niveles, de Profesional a Irredimible.",
+   "caption": "DE PROFESIONAL\nA IRREDIMIBLE",
+   "tags": [
+    "chars",
+    "interior"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Matar civiles o polis te hunde.",
+   "caption": "CIVILES O POLIS\n= TE HUNDES",
+   "tags": [
+    "police",
+    "action",
+    "street"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Si sigues mucho en Psicópata, pasas a Irredimible, y es para siempre.",
+   "caption": "IRREDIMIBLE\nPARA SIEMPRE",
+   "tags": [
+    "dark",
+    "night",
+    "alarm"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Profesional o psicópata?",
+   "caption": "¿PROFESIONAL\nO PSICÓPATA?",
+   "tags": [
+    "chars",
+    "police"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "SÍGUENOS\nHASTA MAÑANA",
+ "outro": true
+}

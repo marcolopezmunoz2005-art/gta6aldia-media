@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-02_a",
+ "hook": "GTA 6 CONDUCE\nSOLO",
+ "lines": [
+  {
+   "text": "En GTA 6 el coche puede conducir solo.",
+   "caption": "",
+   "tags": [
+    "driving",
+    "cars",
+    "highway"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Marca un destino y súbete al coche.",
+   "caption": "MARCA UN\nDESTINO",
+   "tags": [
+    "map",
+    "cars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Mantén la cruceta abajo, pulsa Options y mantén círculo.",
+   "caption": "↓ + OPTIONS/MENÚ\nMANTÉN ○ / B",
+   "tags": [
+    "driving",
+    "street"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Para en los semáforos y los gatillos cambian la velocidad.",
+   "caption": "RESPETA\nSEMÁFOROS",
+   "tags": [
+    "street",
+    "city",
+    "cars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Conduces tú o dejas al piloto?",
+   "caption": "¿TÚ O EL\nPILOTO?",
+   "tags": [
+    "driving",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "SÍGUENOS\nHASTA MAÑANA",
+ "outro": true
+}

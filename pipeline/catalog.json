@@ -640,7 +640,8 @@
   "tags": [
    "nightlife",
    "night"
-  ]
+  ],
+  "skip": true
  },
  {
   "id": "T_36",
@@ -718,6 +719,7 @@
   "tags": [
    "interior",
    "chars"
-  ]
+  ],
+  "skip": true
  }
 ]
