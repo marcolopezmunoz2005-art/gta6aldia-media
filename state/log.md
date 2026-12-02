@@ -165,3 +165,13 @@ Marco pasará mañana capturas de todas las estadísticas desde el ordenador (�
 Borradores creados el 01/12 a las 23:4x. Todos con cierre "SÍGUENOS". Voz: 218 + 211 + 214 + 206 = 849 caracteres (re-renders con la voz en caché, sin gasto).
 Render con --seed 202612; planos T_35 y T_42 vetados. URLs de los tráileres válidas hasta el 07/12.
 YouTube: 3/3 subidas gastadas el 01/12 → se reinicia el 02/12 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.
+
+Elegidos por Marco el 02/12 a las 11:4x: "1, 2 y 4" a las 13:00 · 17:00 · 21:00 (las horas del borrador; el 4 recibe la de las 21:00). Se le repitieron por nombre al publicar.
+No elegido (queda como borrador con hora 21:00 sin publicar): 2026-12-02_c · GTA 6 te ETIQUETA según cómo juegas · f28472e5-0186-4328-bf44-89fe3a99568d.
+Publicado en vidIQ el 02/12 a las 11:5x: TikTok e IG programados; YouTube subido a la vez con publishAt (límite ya reiniciado a las 09:00). vidIQ había vuelto a borrar el publishAt de YouTube en los borradores: se volvió a poner justo antes de publicar. Aviso "too_close" en el de las 21:00; se mantiene la hora de Marco. Límite de YouTube: 3/3 gastadas el 02/12; se reinicia el 03/12 a las 09:00.
+
+| Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
+|---|---|---|---|---|---|---|
+| 2026-12-02 | 13:00 | GTA 6 conduce SOLO: así se activa el piloto automático | CÓMO: conducción automática | TikTok, IG, YT | https://www.youtube.com/watch?v=EsLybAr59Gw (TikTok/IG a su hora) | 68486d34-23d4-4d2f-9831-f6eeede28cde |
+| 2026-12-02 | 17:00 | El LORO de GTA 6 que te chiva dónde hay dinero | secreto/dinero: Three Sheets Liquor, + de 1.000 $ | TikTok, IG, YT | https://www.youtube.com/watch?v=qTGxTBeABPk (TikTok/IG a su hora) | 48226a00-d491-4c7e-816a-940aeb7c6c3a |
+| 2026-12-02 | 21:00 | El OVNI secreto de GTA 6 (y su trofeo) | easter egg: Starlet Motel, trofeo The Truth Is Out There | TikTok, IG, YT | https://www.youtube.com/watch?v=ohi66x24oQY (TikTok/IG a su hora) | 615f6d17-3359-49df-8885-469c37249ebe |
