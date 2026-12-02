@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-03_c",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "SI FRENAS,\nTE ENCUENTRAN",
+ "lines": [
+  {
+   "text": "Si robas un coche caro en GTA 6, no frenes.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "driving",
+    "police"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Los de gama alta llevan un rastreador avanzado.",
+   "caption": "RASTREADOR\nAVANZADO",
+   "tags": [
+    "cars",
+    "city"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Solo avisa a la policía si vas despacio o te paras.",
+   "caption": "DESPACIO = TE\nLOCALIZAN",
+   "tags": [
+    "police",
+    "cars",
+    "street"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "alert",
+    "pill": "⚠️ OJO",
+    "title": "Despacio o parado: la policía sabe dónde estás"
+   }
+  },
+  {
+   "text": "Toma la autopista y mantén la velocidad.",
+   "caption": "AUTOPISTA Y\nVELOCIDAD",
+   "tags": [
+    "highway",
+    "driving",
+    "cars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Pisas a fondo o lo dejas tirado?",
+   "caption": "¿A FONDO O\nLO DEJAS?",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

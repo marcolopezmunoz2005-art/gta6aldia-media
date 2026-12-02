@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-03_d",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "RESISTENCIA MÁXIMA\nPARA SIEMPRE",
+ "lines": [
+  {
+   "text": "Un baño de GTA 6 te sube la resistencia para siempre.",
+   "caption": "",
+   "tags": [
+    "interior",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Busca el QR del baño público de Corsair Key.",
+   "caption": "BAÑO PÚBLICO\nCORSAIR KEY",
+   "tags": [
+    "beach",
+    "street",
+    "buildings"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 UBICACIÓN",
+    "title": "El baño del código QR",
+    "place": "Baño público",
+    "area": "Corsair Key · Los Cayos",
+    "seed": 37
+   }
+  },
+  {
+   "text": "Escanéalo con WAiNK y responde TRUTH al mensaje.",
+   "caption": "ESCANEA Y\nRESPONDE TRUTH",
+   "tags": [
+    "phone",
+    "interior"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "🎮 CÓMO SE HACE",
+    "title": "The Final Flush",
+    "steps": [
+     "Escanea el QR con [WAiNK]",
+     "Responde [TRUTH]",
+     "Ve a Frank's Waffles",
+     "Sigue al Dr. Merle"
+    ]
+   }
+  },
+  {
+   "text": "Te citan en Frank's Waffles y empieza la misión.",
+   "caption": "FRANK'S\nWAFFLES",
+   "tags": [
+    "city",
+    "nightlife",
+    "bar"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Lo haces hoy o lo dejas?",
+   "caption": "¿HOY O\nLO DEJAS?",
+   "tags": [
+    "chars",
+    "action"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

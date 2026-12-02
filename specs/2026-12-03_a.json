@@ -1,0 +1,65 @@
+{
+ "id": "2026-12-03_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "DINERO FÁCIL #1\nVENDE COCHES",
+ "lines": [
+  {
+   "text": "Dinero fácil número uno: Moses te compra coches robados.",
+   "caption": "",
+   "tags": [
+    "money",
+    "cars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Tiene su taller en Port Gellhorn, desde el capítulo dos.",
+   "caption": "TALLER DE MOSES\nPORT GELLHORN",
+   "tags": [
+    "cars",
+    "street",
+    "city"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 UBICACIÓN",
+    "title": "El taller de Moses",
+    "place": "Taller de Moses",
+    "area": "Port Gellhorn · Capítulo 2",
+    "seed": 23
+   }
+  },
+  {
+   "text": "Llévalos sin rastreador y sin golpes: así pagan más.",
+   "caption": "SIN RASTREADOR\nY SIN GOLPES",
+   "tags": [
+    "cars",
+    "driving",
+    "highway"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "✅ CHECKLIST",
+    "title": "Para cobrar más",
+    "items": [
+     "Sin rastreador",
+     "Sin golpes",
+     "No lo robes junto al taller"
+    ]
+   }
+  },
+  {
+   "text": "¿Lo vendes o te lo quedas? Comenta PARTE 2.",
+   "caption": "¿VENDER O\nQUEDÁRTELO?",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

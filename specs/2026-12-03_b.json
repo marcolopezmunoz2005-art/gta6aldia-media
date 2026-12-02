@@ -1,0 +1,65 @@
+{
+ "id": "2026-12-03_b",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "3 COSAS PARA\nEL MALETERO",
+ "lines": [
+  {
+   "text": "Tres cosas que debes llevar en el maletero.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "robbery"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Ropa de recambio, tus armas y el botín.",
+   "caption": "ROPA, ARMAS\nY BOTÍN",
+   "tags": [
+    "cars",
+    "action"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "✅ EN EL MALETERO",
+    "title": "Lleva siempre",
+    "items": [
+     "Ropa de recambio",
+     "Tus armas compradas",
+     "Las bolsas de botín"
+    ]
+   }
+  },
+  {
+   "text": "Con otra ropa, la policía ya no te reconoce.",
+   "caption": "CAMBIA DE ROPA\n= NO TE RECONOCEN",
+   "tags": [
+    "police",
+    "street"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Si mueres, tus armas compradas y el botín siguen ahí.",
+   "caption": "SI MUERES,\nSIGUEN AHÍ",
+   "tags": [
+    "robbery",
+    "money",
+    "action"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Qué guardas primero: ropa o botín?",
+   "caption": "¿ROPA O\nBOTÍN?",
+   "tags": [
+    "chars",
+    "cars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

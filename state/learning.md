@@ -110,3 +110,14 @@
 - Sin noticia oficial nueva (solo cambios "ocultos" del parche vistos en Reddit, banda sonora filtrada y rumores de PC) → 4 pilares distintos sin noticia.
 - Candidatos (orden, "útil + beneficio claro" primero): conducción automática (CÓMO) · loro de Three Sheets Liquor (secreto + dinero) · perfil criminal hasta Irredimible (mecánica, pregunta fuerte) · ovni del Starlet Motel (easter egg + trofeo).
 - Editor: planos T_35 y T_42 vetados ("skip": true en catalog.json): salían primeros planos de cuerpo. Render con --seed 202612 (el hash del id cambia en cada ejecución; con semilla se puede repetir el mismo montaje).
+
+## Lectura del 02/12 23:2x (SIN métricas nuevas)
+- vidIQ: 0 créditos (se renuevan el 18/12) → no se leen IG, TikTok ni YouTube. Carpeta metricas/ del repo privado: no existe. Lo único con datos reales sigue siendo el resumen de Studio/TikTok del 02/12 (playbook, "Plan de crecimiento"): listas "3 cosas" y "CÓMO" con beneficio retienen 54–59 %; récords y curiosidades, 28–33 %.
+- Las pruebas del cierre (29/11) y del tipo de gancho (30/11) quedan sustituidas por las reglas del plan de crecimiento (sin cierre, gancho con beneficio).
+
+## Prueba de hoy (03/12, horas 19:00 · 22:00 · 00:30)
+- Variable: la VOZ (semana 03–09/12). Antonio (España) en 03/12_a y _c; Francisco (neutra) en _b y _d. Todo lo demás fijo: sin cierre, 15–16 s, 1–2 tarjetas animadas, pregunta de elegir entre dos.
+- CTA "Comenta PARTE 2" solo en 03/12_a (regla 8: 1 de cada 3) y arranca la serie "Dinero fácil #1".
+- Sin noticia oficial nueva (último parche: 30/11). Candidatos (orden): vender coches a Moses (dinero, serie #1) · 3 cosas para el maletero (lista) · rastreador avanzado: no frenes (coches/policía) · The Final Flush, resistencia para siempre (secreto con recompensa).
+- Descartados: policía fuera del minimapa (ya salió el 23/11), "operación ilegal" de Three Sheets Liquor (mismo sitio que el loro del 02/12), Scooter Bros (ya citado el 29/11).
+- Editor: en 03/12_c la frase de la tarjeta salía sobre un plano casi negro (etiqueta "alarm"); se cambió a police/cars/street y se re-renderizó con la voz en caché.
