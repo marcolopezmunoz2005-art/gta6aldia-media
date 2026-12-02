@@ -12,8 +12,8 @@ Página fan sin cara de GTA 6. Todo en **español de España**. Zona horaria **E
 TikTok (elegido por Marco): privacyLevel PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true. YouTube: público, categoryId 20 (Gaming).
 
 ## Ritmo
-- 3 vídeos al día, elegidos por Marco entre **4 candidatos**. Horas por defecto 13:00 · 17:00 · 21:00 (ver "Horarios" en ROUTINE.md).
-- Duración 12–18 s + cierre de 3 s. Gancho en el primer segundo.
+- 3 vídeos al día, elegidos por Marco entre **4 candidatos**. Horas por defecto **19:00 · 22:00 · 00:30** desde el 03/12 (ver "Horarios" en ROUTINE.md).
+- Duración 14–20 s, **sin cierre** (final en bucle). Gancho visual + promesa en el primer segundo.
 
 ## Voz y presupuesto
 - Voz: ElevenLabs, Antonio (castellano), voice_id 9iaRiYAiGlZImkI1Ruyh, modelo eleven_multilingual_v2. Plan Starter de Marco: 30.000 caracteres/mes.
@@ -21,7 +21,7 @@ TikTok (elegido por Marco): privacyLevel PUBLIC_TO_EVERYONE, allowComment true, 
 - vidIQ (plan gratis, 150 créditos/mes, se renuevan el 18): publicar e importar es gratis. No gastar créditos salvo para leer métricas de YouTube (5) cuando queden > 20.
 
 ## Estilo (lo que Marco pidió)
-- Profesional, no "IA barata": cortes cada 1,3–1,9 s, sin franjas negras, textos cortos en 1–2 líneas que no se corten, final con cierre "SÍGUENOS / HASTA MAÑANA".
+- Profesional, no "IA barata": cortes cada 1,3–1,9 s, sin franjas negras, textos cortos en 1–2 líneas que no se corten, sin cierre "SÍGUENOS" (el editor ya no lo pone salvo "outro": true).
 - No repetir los mismos planos: el editor elige por etiquetas y prioriza los menos usados (state/usage.json).
 - Pausas naturales entre frases (el editor ya mete 0,28 s).
 - Caption de cada frase: lo esencial en MAYÚSCULAS, ≤ 22 caracteres por línea, máximo 2 líneas.
@@ -46,3 +46,25 @@ TikTok (elegido por Marco): privacyLevel PUBLIC_TO_EVERYONE, allowComment true, 
 ## Textos
 - TikTok/IG: gancho + 1 frase de valor + pregunta corta + crédito + 3–4 hashtags (#gta6 #gtavi #gta6españa + 1 del tema).
 - YouTube: título ≤ 70 caracteres con gancho + " #shorts"; descripción con el dato y el crédito; 5 tags.
+
+## Plan de crecimiento (02/12, con métricas reales de YouTube Studio y TikTok)
+Datos (YouTube, 28 días): 25,5 K vistas, 54,8 h, +17 suscriptores, 99 % espectadores nuevos. Cada Short se queda en 1,0–1,4 K y no despega.
+Audiencia: EE. UU. 20 %, México 19 %, Argentina 8,5 %, España 6 %, Chile 5 % → **~2/3 en América**. 25–44 años, 67 % hombres. 30 % del tiempo en TV.
+Horas activas (Madrid): pico **22:00–02:00**, alto 19:00–03:00, muerto 06:00–13:00.
+Lo que mejor retiene ("Se quedaron viendo" en YouTube): edificios 59 %, 3 reglas del dinero 58 % (y 5 suscriptores, el que más), 3 cosas de la poli 58 %, trucos 54 %.
+Lo peor: noticias de récords/ventas y "come antes de salir" (28–33 %). TikTok: coche robado 1.827, 3 cosas 1.690, dinero bajo el mar 1.241.
+Sin cierre se ve más: coche robado (sin cierre) 87 % visto vs 66–72 % con cierre.
+
+### Reglas nuevas para cada vídeo
+1. **Mínimo 1 tarjeta animada ("gfx") por vídeo** (nunca en la frase 1): "map" para ubicaciones, "steps" para combinaciones de botones,
+   "reward" para dinero/recompensas, "versus" para comparativas, "list" para listas, "alert" para avisos. Es contenido original
+   (protege del "contenido reutilizado" de YouTube) y explica mejor. Formato en pipeline/gfx/card.html. Ver specs de ejemplo.
+2. Gancho: beneficio concreto o pérdida ("te hace perder dinero", "lo que nadie te dice") + imagen fuerte en el segundo 0. Objetivo:
+   **≥ 60 % "se quedaron viendo"** en YouTube. Nada de récords de ventas ni curiosidades sin beneficio.
+3. Prioridad de temas: dinero > coches > policía > listas "3 cosas que…" > secretos con recompensa > easter eggs. Noticias solo si son útiles (parches).
+4. Final en bucle: la última frase enlaza con la primera. Sin "SÍGUENOS".
+5. Series con número para crear hábito: "Secretos de GTA 6 #N", "Dinero fácil #N". Mismo gancho visual de la serie.
+6. Vocabulario neutro (la mayoría es de América): "auto/coche", "policía" (no "poli"), "dinero", evitar "mola", "chaval", "vale".
+7. Prueba de voz (03/12–09/12): alternar voz España (Antonio, 9iaRiYAiGlZImkI1Ruyh) y voz neutra latina (Francisco, EK54is7sa3aPFLD9BwCC)
+   con "voice_id" en el spec. Comparar "se quedaron viendo" y suscriptores por voz al final de la semana.
+8. Comentarios (0 en 28 posts): probar CTA concretos ("Comenta PARTE 2 y saco la siguiente") en 1 de cada 3 vídeos.

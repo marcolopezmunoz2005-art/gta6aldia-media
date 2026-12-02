@@ -199,7 +199,8 @@ def ass_color(hex_rgb, alpha="00"):
     return f"&H{alpha}{b}{g}{r}".upper()
 
 
-def build_ass(spec, timeline, total, outro_start, dest, words=None):
+def build_ass(spec, timeline, total, outro_start, dest, words=None, gfx_spans=()):
+    in_gfx = lambda t: any(a - 0.05 <= t < b for a, b in gfx_spans)
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -228,11 +229,12 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         # Subtítulos palabra a palabra (la que suena en amarillo) + etiqueta con lo esencial de cada frase
         for i, ((st, en), line) in enumerate(zip(timeline, spec["lines"])):
             cap = line.get("caption", "").replace("\n", "\\N")
-            if i == 0 or not cap:
+            if i == 0 or not cap or line.get("gfx"):
                 continue
             col = ass_color(line.get("color", "#FFFFFF"))
             ev.append(f"Dialogue: 1,{ass_time(st)},{ass_time(en + 0.2)},Label,,0,0,0,,{{\\fad(80,80)\\c{col}}}{cap}")
         chunks = chunk_words(words)
+        chunks = [ch for ch in chunks if not in_gfx(ch[0][2])]
         for ci, ch in enumerate(chunks):
             nxt = chunks[ci + 1][0][2] if ci + 1 < len(chunks) else outro_start
             for wi, (li, w, ws, we) in enumerate(ch):
@@ -296,7 +298,7 @@ def main():
 
     # 1) voz: una sola toma para todo el guion
     key = read_key(a.key_file)
-    spans = tts_full([l["text"] for l in spec["lines"]], key, cfg["voice_id"], cfg["tts_model"],
+    spans = tts_full([l["text"] for l in spec["lines"]], key, spec.get("voice_id", cfg["voice_id"]), cfg["tts_model"],
                      work / "voice.mp3", work / "voice_alignment.json")
     timeline = [(LEAD_IN + st, LEAD_IN + en) for st, en in spans]
     voice_files = [(work / "voice.mp3", LEAD_IN)]
@@ -316,7 +318,7 @@ def main():
         last_motion = motion
         render_shot(src[s["src"]], s["crop"], st, d, dest, motion)
         clips.append(dest)
-    use_outro = spec.get("outro", True)       # "outro": false = sin cierre (final en bucle; prueba del 29/11)
+    use_outro = spec.get("outro", False)      # por defecto SIN cierre: final en bucle (YouTube 02/12: 87 % visto sin cierre vs 66–72 % con él)
     if use_outro:
         outro_norm = work / "clips" / "zz_outro.mp4"
         run(["ffmpeg", "-y", "-i", str(outro), "-vf", f"scale={W}:{H},setsar=1,fps={FPS}", "-an",
@@ -330,13 +332,33 @@ def main():
     total = probe_duration(base)
     outro_start = total - probe_duration(outro_norm) if use_outro else total
 
+    # 2b) tarjetas animadas (mapa, pasos, recompensa, versus, lista, alerta): "gfx" en la frase
+    gfx_items = []
+    for i, ((st, en), line) in enumerate(zip(timeline, spec["lines"])):
+        if not line.get("gfx") or i == 0:          # nunca en la frase gancho
+            continue
+        g_end = timeline[i + 1][0] if i + 1 < len(timeline) else min(voice_end, total)
+        gfx_items.append((st, g_end, line["gfx"]))
+    gfx_files = []
+    if gfx_items:
+        from playwright.sync_api import sync_playwright
+        from gfx_render import render_gfx
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
+            for k, (g_st, g_en, g) in enumerate(gfx_items):
+                dest = work / f"gfx_{k}.mov"
+                render_gfx(g, round(g_en - g_st, 3), dest, browser)
+                gfx_files.append((g_st, g_en, dest))
+            browser.close()
+    gfx_spans = [(a_, b_) for a_, b_, _ in gfx_files]
+
     # 3) subtítulos
     ass = work / "subs.ass"
     words = None
     if spec.get("word_captions", True):
         al = json.loads((work / "voice_alignment.json").read_text())
         words = word_times([l["text"] for l in spec["lines"]], al, LEAD_IN)
-    build_ass(spec, timeline, total, outro_start, ass, words)
+    build_ass(spec, timeline, total, outro_start, ass, words, gfx_spans)
 
     # 4) audio: voz + música con ducking
     inputs, filt = [], []
@@ -362,7 +384,18 @@ def main():
     # 5) final
     out = Path(a.out) if a.out else work / f"{spec['id']}.mp4"
     subs = f"ass={ass.as_posix()}:fontsdir={FONTS.as_posix()}"
-    run(["ffmpeg", "-y", "-i", str(base), "-i", str(audio), "-vf", subs, "-map", "0:v", "-map", "1:a",
+    inputs = ["-i", str(base), "-i", str(audio)]
+    if gfx_files:
+        en_expr = "+".join(f"between(t,{a_:.2f},{b_:.2f})" for a_, b_, _ in gfx_files)
+        chain = [f"[0:v]gblur=sigma=22:enable='{en_expr}',eq=brightness=-0.10:saturation=0.85:enable='{en_expr}'[v0]"]
+        for k, (a_, b_, f) in enumerate(gfx_files):
+            inputs += ["-itsoffset", f"{a_:.3f}", "-i", str(f)]
+            chain.append(f"[v{k}][{k + 2}:v]overlay=0:0:eof_action=pass:enable='between(t,{a_:.2f},{b_:.2f})'[v{k + 1}]")
+        chain.append(f"[v{len(gfx_files)}]{subs}[vout]")
+        vf = ["-filter_complex", ";".join(chain), "-map", "[vout]"]
+    else:
+        vf = ["-vf", subs, "-map", "0:v"]
+    run(["ffmpeg", "-y", *inputs, *vf, "-map", "1:a",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
          "-c:a", "copy", "-movflags", "+faststart", "-t", f"{total:.2f}", str(out)])
 

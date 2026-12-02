@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "ID"; src: url("../../fonts/InterDisplay-Black.otf"); font-weight: 900; }
+  @font-face { font-family: "ID"; src: url("../../fonts/InterDisplay-ExtraBold.otf"); font-weight: 800; }
+  @font-face { font-family: "ID"; src: url("../../fonts/InterDisplay-Bold.otf"); font-weight: 700; }
+  :root { --pink:#FF2E88; --orange:#FF8A3D; --yellow:#FFD166; --teal:#2EE6D6; --night:#0E0A1F;
+          --green:#3DDC84; --red:#FF3B3B; --ink:#F4F0FF; }
+  html, body { margin:0; width:1080px; height:1920px; background:transparent; overflow:hidden;
+               font-family:"ID", sans-serif; color:var(--ink); }
+  #stage { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; }
+  .card { width:960px; border-radius:44px; padding:46px 50px 52px; box-sizing:border-box;
+          background:linear-gradient(160deg, rgba(30,14,52,.94), rgba(14,10,31,.96));
+          border:3px solid rgba(255,255,255,.10);
+          box-shadow:0 40px 120px rgba(0,0,0,.55), 0 0 0 2px rgba(255,46,136,.25) inset; }
+  .pill { display:inline-flex; align-items:center; gap:14px; padding:14px 30px; border-radius:999px;
+          background:var(--pink); color:#fff; font-weight:900; font-size:34px; letter-spacing:2px; }
+  .title { font-weight:900; font-size:70px; line-height:1.04; margin:26px 0 8px; }
+  .sub { font-weight:700; font-size:34px; opacity:.78; }
+  /* --- mapa --- */
+  .map { position:relative; height:620px; margin-top:30px; border-radius:30px; overflow:hidden;
+         background:radial-gradient(120% 90% at 70% 30%, #24133e 0%, #140b26 60%, #0d0819 100%); }
+  .map svg { position:absolute; inset:0; }
+  .pin { position:absolute; width:110px; height:110px; margin:-110px 0 0 -55px; }
+  .pulse { position:absolute; width:40px; height:40px; margin:-20px 0 0 -20px; border-radius:50%;
+           border:6px solid var(--pink); }
+  .you { position:absolute; width:34px; height:34px; margin:-17px 0 0 -17px; border-radius:50%;
+         background:var(--teal); box-shadow:0 0 0 10px rgba(46,230,214,.25); }
+  .label { position:absolute; left:50%; bottom:28px; transform:translateX(-50%); white-space:nowrap;
+           background:rgba(14,10,31,.92); border:3px solid var(--yellow); border-radius:22px;
+           padding:16px 30px; text-align:center; }
+  .label b { display:block; font-size:44px; font-weight:900; color:var(--yellow); }
+  .label span { font-size:28px; font-weight:700; opacity:.85; }
+  .compass { position:absolute; right:26px; top:22px; font-weight:900; font-size:30px; opacity:.7; }
+  /* --- pasos --- */
+  .row { display:flex; align-items:center; gap:22px; margin-top:30px; font-size:44px; font-weight:800; }
+  .num { flex:0 0 74px; height:74px; border-radius:50%; background:var(--yellow); color:var(--night);
+         display:flex; align-items:center; justify-content:center; font-weight:900; font-size:42px; }
+  .key { display:inline-flex; align-items:center; justify-content:center; min-width:68px; height:68px;
+         padding:0 18px; border-radius:18px; background:#fff; color:var(--night); font-weight:900;
+         font-size:34px; box-shadow:0 6px 0 rgba(0,0,0,.35); margin:0 4px; }
+  .key.round { border-radius:50%; padding:0; width:68px; }
+  /* --- recompensa / versus / lista / alerta --- */
+  .money { font-size:170px; font-weight:900; color:var(--green); text-shadow:0 0 40px rgba(61,220,132,.45);
+           line-height:1; margin:30px 0 10px; }
+  .vs { display:flex; gap:30px; margin-top:34px; }
+  .col { flex:1; text-align:center; }
+  .col .lab { font-size:40px; font-weight:900; margin-bottom:16px; }
+  .bar { height:300px; border-radius:22px; background:rgba(255,255,255,.08); position:relative; overflow:hidden; }
+  .fill { position:absolute; left:0; right:0; bottom:0; border-radius:22px; }
+  .val { font-size:64px; font-weight:900; margin-top:16px; }
+  .item { display:flex; align-items:center; gap:22px; margin-top:28px; font-size:46px; font-weight:800; }
+  .tick { flex:0 0 66px; height:66px; border-radius:18px; background:var(--green); color:var(--night);
+          display:flex; align-items:center; justify-content:center; font-size:44px; font-weight:900; }
+  .alert .pill { background:var(--red); }
+  .alert .title { color:#fff; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+// Uso: card.html#<json urlencoded>  con {type, D, ...}. window.render(t) dibuja el fotograma del instante t (s).
+const P = JSON.parse(decodeURIComponent(location.hash.slice(1) || "{}"));
+const D = P.D || 3;
+const stage = document.getElementById("stage");
+const clamp = (x, a=0, b=1) => Math.max(a, Math.min(b, x));
+const ease = x => 1 - Math.pow(1 - clamp(x), 3);
+const back = x => { x = clamp(x); const c = 1.70158; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+function rng(seed) { let s = seed; return () => (s = (s * 16807) % 2147483647) / 2147483647; }
+const esc = s => String(s).replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+function keys(txt) {           // "[L1] + [R1] + (○)" → teclas
+  return esc(txt).replace(/\(([^)]+)\)/g, '<span class="key round">$1</span>')
+                 .replace(/\[([^\]]+)\]/g, '<span class="key">$1</span>');
+}
+
+let card, parts = {};
+function build() {
+  const head = `<div class="pill">${esc(P.pill || "")}</div>` +
+               (P.title ? `<div class="title">${esc(P.title)}</div>` : "") +
+               (P.sub ? `<div class="sub">${esc(P.sub)}</div>` : "");
+  let body = "";
+  if (P.type === "map") {
+    const r = rng(P.seed || 7); let roads = "";
+    for (let i = 0; i < 22; i++) {                       // calles estilizadas
+      const horiz = r() > .5, p = 40 + r() * 720, w = 6 + r() * 10;
+      roads += horiz ? `<line x1="0" y1="${p}" x2="800" y2="${p + (r()-.5)*120}" stroke="rgba(255,255,255,.07)" stroke-width="${w}"/>`
+                     : `<line x1="${p}" y1="0" x2="${p + (r()-.5)*120}" y2="620" stroke="rgba(255,255,255,.07)" stroke-width="${w}"/>`;
+    }
+    const water = P.water !== false ? `<path d="M0,430 C180,380 260,520 420,470 S700,560 800,500 L800,620 L0,620 Z" fill="rgba(46,230,214,.16)"/>` : "";
+    const [px, py] = P.pin || [560, 230], [yx, yy] = P.you || [170, 470];
+    body = `<div class="map"><svg viewBox="0 0 800 620" width="800" height="620">${water}${roads}
+      <path id="route" d="M${yx},${yy} C${yx+120},${yy-40} ${px-160},${py+150} ${px},${py}" fill="none"
+            stroke="var(--yellow)" stroke-width="12" stroke-linecap="round" style="filter:drop-shadow(0 0 10px rgba(255,209,102,.8))"/></svg>
+      <div class="compass">N ↑</div>
+      <div class="you" style="left:${yx}px;top:${yy}px"></div>
+      <div class="pulse" style="left:${px}px;top:${py}px"></div>
+      <svg class="pin" style="left:${px}px;top:${py}px" viewBox="0 0 110 110"><path d="M55 104 C55 104 14 62 14 40 a41 41 0 0 1 82 0 C96 62 55 104 55 104Z" fill="var(--pink)" stroke="#fff" stroke-width="6"/><circle cx="55" cy="40" r="15" fill="#fff"/></svg>
+      <div class="label"><b>${esc(P.place || "")}</b><span>${esc(P.area || "")}</span></div></div>`;
+  } else if (P.type === "steps") {
+    body = (P.steps || []).map((s, i) => `<div class="row" data-i="${i}"><div class="num">${i + 1}</div><div>${keys(s)}</div></div>`).join("");
+  } else if (P.type === "reward") {
+    body = `<div class="money" id="money">${esc(P.prefix || "+")}0${esc(P.unit || " $")}</div>`;
+  } else if (P.type === "versus") {
+    const [a, b] = P.items || [];
+    const mx = Math.max(a.v, b.v);
+    body = `<div class="vs">` + [a, b].map((it, i) => `<div class="col"><div class="lab">${esc(it.label)}</div>
+      <div class="bar"><div class="fill" data-h="${it.v / mx}" style="background:${i ? "var(--pink)" : "rgba(255,255,255,.55)"}"></div></div>
+      <div class="val" data-v="${it.v}" data-u="${esc(it.unit || "")}">0</div></div>`).join("") + `</div>`;
+  } else if (P.type === "list") {
+    body = (P.items || []).map((s, i) => `<div class="item" data-i="${i}"><div class="tick">✓</div><div>${keys(s)}</div></div>`).join("");
+  } else if (P.type === "alert") {
+    body = "";
+  }
+  stage.innerHTML = `<div class="card ${P.type === "alert" ? "alert" : ""}">${head}${body}</div>`;
+  card = stage.querySelector(".card");
+}
+build();
+
+window.render = function (t) {
+  const out = clamp((t - (D - 0.25)) / 0.25);            // salida en el último 0,25 s
+  const inn = back(t / 0.35);
+  card.style.opacity = clamp(t / 0.15) * (1 - out);
+  card.style.transform = `translateY(${(1 - inn) * 80 + out * -40}px) scale(${0.92 + 0.08 * inn})`;
+  const span = Math.max(0.6, D - 0.9);
+  if (P.type === "map") {
+    const route = stage.querySelector("#route");
+    const k = ease((t - 0.25) / (span * 0.6));
+    route.setAttribute("pathLength", 1000);
+    route.style.strokeDasharray = `${k * 1000} 1000`;
+    const pinT = clamp((t - 0.25 - span * 0.55) / 0.35);
+    const pin = stage.querySelector(".pin");
+    pin.style.opacity = pinT > 0 ? 1 : 0;
+    pin.style.transform = `translateY(${(1 - back(pinT)) * -90}px)`;
+    const pu = stage.querySelector(".pulse"), ph = ((t * 1.4) % 1);
+    pu.style.opacity = pinT > 0 ? 1 - ph : 0; pu.style.transform = `scale(${1 + ph * 3})`;
+    const lab = stage.querySelector(".label"), lt = ease((t - 0.25 - span * 0.7) / 0.3);
+    lab.style.opacity = lt; lab.style.transform = `translateX(-50%) translateY(${(1 - lt) * 30}px)`;
+  } else if (P.type === "steps" || P.type === "list") {
+    const rows = stage.querySelectorAll("[data-i]"), n = rows.length;
+    rows.forEach((row, i) => {
+      const st = 0.3 + (span * 0.85) * i / n, k = ease((t - st) / 0.3);
+      row.style.opacity = k; row.style.transform = `translateX(${(1 - k) * 60}px)`;
+    });
+  } else if (P.type === "reward") {
+    const k = ease((t - 0.3) / (span * 0.7)), v = Math.round((P.value || 0) * k);
+    stage.querySelector("#money").textContent = `${P.prefix || "+"}${v.toLocaleString("de-DE")}${P.unit || " $"}`;
+  } else if (P.type === "versus") {
+    stage.querySelectorAll(".col").forEach((col, i) => {
+      const k = ease((t - 0.3 - i * 0.35) / (span * 0.55));
+      const f = col.querySelector(".fill"), v = col.querySelector(".val");
+      f.style.height = `${k * parseFloat(f.dataset.h) * 100}%`;
+      v.textContent = `${Math.round(parseFloat(v.dataset.v) * k).toLocaleString("de-DE")}${v.dataset.u}`;
+    });
+  }
+};
+window.render(0);
+window.READY = true;
+</script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+{
+ "id": "gfxtest_loro",
+ "hook": "EL LORO QUE\nTE DA DINERO",
+ "lines": [
+  {
+   "text": "Un loro de GTA 6 te chiva dónde hay dinero.",
+   "caption": "",
+   "tags": [
+    "money",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Está detrás del Three Sheets Liquor de Key Lento.",
+   "caption": "THREE SHEETS LIQUOR\nKEY LENTO",
+   "tags": [
+    "shop",
+    "street",
+    "beach"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 UBICACIÓN",
+    "title": "Detrás de la licorería",
+    "place": "Three Sheets Liquor",
+    "area": "Key Lento · Los Cayos",
+    "seed": 11
+   }
+  },
+  {
+   "text": "Ojo: el patio está lleno de matones.",
+   "caption": "OJO: MATONES\nARMADOS",
+   "tags": [
+    "action",
+    "robbery"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "alert",
+    "pill": "⚠️ OJO",
+    "title": "El patio está lleno de matones armados"
+   }
+  },
+  {
+   "text": "Habla con él: más de mil dólares junto al generador.",
+   "caption": "+1.000 $ JUNTO\nAL GENERADOR",
+   "tags": [
+    "money",
+    "robbery",
+    "interior"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "reward",
+    "pill": "💰 RECOMPENSA",
+    "title": "Junto al generador",
+    "value": 1000,
+    "prefix": "+",
+    "sub": "Habla primero con el loro"
+   }
+  },
+  {
+   "text": "¿Le haces caso al loro o pasas?",
+   "caption": "¿CASO AL LORO\nO PASAS?",
+   "tags": [
+    "chars",
+    "nature"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
