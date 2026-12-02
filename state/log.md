@@ -175,3 +175,15 @@ Publicado en vidIQ el 02/12 a las 11:5x: TikTok e IG programados; YouTube subido
 | 2026-12-02 | 13:00 | GTA 6 conduce SOLO: así se activa el piloto automático | CÓMO: conducción automática | TikTok, IG, YT | https://www.youtube.com/watch?v=EsLybAr59Gw (TikTok/IG a su hora) | 68486d34-23d4-4d2f-9831-f6eeede28cde |
 | 2026-12-02 | 17:00 | El LORO de GTA 6 que te chiva dónde hay dinero | secreto/dinero: Three Sheets Liquor, + de 1.000 $ | TikTok, IG, YT | https://www.youtube.com/watch?v=qTGxTBeABPk (TikTok/IG a su hora) | 48226a00-d491-4c7e-816a-940aeb7c6c3a |
 | 2026-12-02 | 21:00 | El OVNI secreto de GTA 6 (y su trofeo) | easter egg: Starlet Motel, trofeo The Truth Is Out There | TikTok, IG, YT | https://www.youtube.com/watch?v=ohi66x24oQY (TikTok/IG a su hora) | 615f6d17-3359-49df-8885-469c37249ebe |
+
+### Candidatos del 03/12 (horas 19:00 · 22:00 · 00:30; pendientes de que Marco elija)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-03_a | dinero (serie "Dinero fácil #1"): Moses te compra coches robados sin rastreador ni golpes (Port Gellhorn, cap. 2); CTA "Comenta PARTE 2" | Antonio | 19:00 | dca4b792-e2e4-437d-b932-4740b545a4d3 |
+| 2 | 2026-12-03_b | lista: 3 cosas para el maletero (ropa de recambio, armas compradas, botín) | Francisco | 22:00 | b02fc370-2bcc-4b1d-b513-c95fc292e89f |
+| 3 | 2026-12-03_c | coches/policía: el rastreador avanzado solo avisa si vas despacio o parado → no frenes | Antonio | 00:30 (04/12) | 5171dd2e-e781-407b-b9b3-131d1b584a1f |
+| 4 | 2026-12-03_d | secreto con recompensa: The Final Flush (QR del baño de Corsair Key → resistencia para siempre) | Francisco | sin hora | 04f1a66b-c5b3-49be-80bc-e24629389bdc |
+
+Borradores creados el 02/12 a las 23:5x. Sin cierre, 15–16 s, 1–2 tarjetas animadas por vídeo. Voz: 210 + 218 + 218 + 222 = 868 caracteres.
+Render con --seed 202612. URLs de los tráileres válidas hasta el 07/12. vidIQ: 0 créditos (se renuevan el 18/12).
+YouTube: 3/3 subidas gastadas el 02/12 → se reinicia el 03/12 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.
