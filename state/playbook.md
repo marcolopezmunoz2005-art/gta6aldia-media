@@ -16,7 +16,7 @@ TikTok (elegido por Marco): privacyLevel PUBLIC_TO_EVERYONE, allowComment true, 
 - Duración 14–20 s, **sin cierre** (final en bucle). Gancho visual + promesa en el primer segundo.
 
 ## Voz y presupuesto
-- Voz: ElevenLabs, Antonio (castellano), voice_id 9iaRiYAiGlZImkI1Ruyh, modelo eleven_multilingual_v2. Plan Starter de Marco: 30.000 caracteres/mes → reparto: 3 Shorts/día renderizados (~20.000) + recopilatorio semanal (~4.000) + margen.
+- Voz: ElevenLabs, Antonio (castellano), voice_id 9iaRiYAiGlZImkI1Ruyh, modelo eleven_multilingual_v2. Plan Starter de Marco: 30.000 caracteres/mes → 4 candidatos/día renderizados (~26.000) + margen.
 - **Máximo 225 caracteres de voz por vídeo (4 vídeos ≈ 900/día).** Nunca más de 1.000 al día (el 25/11 hay dos tandas: excepción puntual).
 - vidIQ (plan gratis, 150 créditos/mes, se renuevan el 18): publicar e importar es gratis. No gastar créditos salvo para leer métricas de YouTube (5) cuando queden > 20.
 
@@ -69,7 +69,7 @@ Sin cierre se ve más: coche robado (sin cierre) 87 % visto vs 66–72 % con cie
    con "voice_id" en el spec. Comparar "se quedaron viendo" y suscriptores por voz al final de la semana.
 8. Comentarios (0 en 28 posts): probar CTA concretos ("Comenta PARTE 2 y saco la siguiente") en 1 de cada 3 vídeos.
 
-### Vídeo largo semanal (decisión de Marco del 02/12)
+### Vídeo largo semanal — EN PAUSA (Marco, 02/12: "lo dejamos en la recámara"; no subir hasta que lo pida)
 Recopilatorio de los Shorts de la semana en horizontal (pipeline/longform.py), 6–7 min, domingo 20:00, solo YouTube. Suma horas de vídeo
 largo para el requisito de 4.000 h. Voz nueva mínima (intro + "Número N" + cierre). Ver ROUTINE.md sección 4b.
 ### Limpieza del canal (02/12)

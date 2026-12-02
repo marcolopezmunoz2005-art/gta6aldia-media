@@ -35,9 +35,8 @@ archivo elevenlabs_key.txt (no copiarla nunca a ningún otro sitio, ni al repo p
   "outro" no se pone (por defecto sin cierre), y la semana del 03/12 al 09/12 se alterna "voice_id" (2 con Antonio, 2 con Francisco).
   El render con tarjetas tarda ~1 min por vídeo (Chrome headless + Playwright, ya instalados).
 - Para cada vídeo, un spec en specs/AAAA-MM-DD_x.json (x = a, b, c, d; formato en pipeline/render.py): 4–5 frases,
-  **≤ 225 caracteres de voz por vídeo**. Desde el 03/12 solo se RENDERIZAN los candidatos 1–3; el 4 se queda en guion (spec escrito,
-  sin voz) y se renderiza solo si Marco lo elige. Así el mes cuadra con el plan Starter (30.000): ~20.000 de Shorts + ~4.000 del
-  recopilatorio semanal + margen para repetir voces. frase 1 = gancho; captions cortas; tags del catálogo (pipeline/catalog.json).
+  **≤ 225 caracteres de voz por vídeo (≈ 900 al día, ~26.000 al mes de 30.000)**. Se renderizan los 4 candidatos.
+  Si se reactiva el recopilatorio semanal (sección 4b), el candidato 4 pasa a ir solo como guion para que cuadre el plan. frase 1 = gancho; captions cortas; tags del catálogo (pipeline/catalog.json).
 - Última frase = pregunta de ELEGIR ENTRE DOS ("¿Tú escondes el coche o huyes?"), no "¿cuál no sabías?" (0 comentarios en 15 posts).
 - Clips propios de Marco: si hay vídeos en /home/claude/gta6aldia-privado/clips/, usarlos antes que el tráiler (ver playbook).
 - Renderizar: python3 pipeline/render.py specs/X.json --key-file /home/claude/gta6aldia-privado/elevenlabs_key.txt --work /home/claude/work --usage state/usage.json --out videos/X.mp4
@@ -58,7 +57,10 @@ archivo elevenlabs_key.txt (no copiarla nunca a ningún otro sitio, ni al repo p
   se publica a las 09:02 (send_later), cuando se reinicia el límite (ver sección 5).
 - Apuntar la hora de cada post en scoreboard.csv (vistas a 24 h por franja y por plataforma).
 
-## 4b. Recopilatorio semanal (vídeo largo, solo YouTube) — lo hace la rutina del SÁBADO por la noche
+## 4b. Recopilatorio semanal (vídeo largo, solo YouTube) — EN PAUSA
+**En pausa por decisión de Marco (02/12): "lo dejamos en la recámara". NO hacer ni subir recopilatorios hasta que él lo pida.**
+El sistema queda listo (pipeline/longform.py) y hay uno ya montado (videos/largo/largo_2026-12-06.mp4) sin publicar.
+Cuando Marco lo reactive, se hace así (rutina del SÁBADO por la noche):
 Motivo: para monetizar hacen falta 4.000 horas de vídeo largo (las de Shorts no cuentan). Decisión de Marco del 02/12: ~6–7 min, sin pasarse del plan de voz.
 - Elegir los 18–21 Shorts publicados en los últimos 7 días (state/log.md), quitando noticias que ya no valgan. Orden: cuenta atrás,
   del más flojo (#N) al mejor (#1) según scoreboard.csv (vistas y "se quedaron viendo").
