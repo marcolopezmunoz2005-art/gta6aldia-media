@@ -1,0 +1,133 @@
+{
+ "id": "largo_2026-12-06",
+ "title": "20 SECRETOS DE GTA 6",
+ "intro": "Veinte secretos de GTA 6 que casi nadie conoce. Del veinte al uno, y el último te ahorra mucho dinero.",
+ "items": [
+  {
+   "video": "videos/2026-11-27_b.mp4",
+   "label": "El viaje rápido escondido",
+   "say": "Número 20. El viaje rápido escondido.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-11-28_d.mp4",
+   "label": "La radio sin coche",
+   "say": "Número 19. La radio sin coche.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-11-29_c.mp4",
+   "label": "El secreto zen",
+   "say": "Número 18. El secreto zen.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-11-26_d.mp4",
+   "label": "El gimnasio no es de adorno",
+   "say": "Número 17. El gimnasio no es de adorno.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-11-25_b.mp4",
+   "label": "La serpiente de Jason",
+   "say": "Número 16. La serpiente de Jason.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-12-01_c.mp4",
+   "label": "El homenaje a Paul Walker",
+   "say": "Número 15. El homenaje a Paul Walker.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-12-02_d.mp4",
+   "label": "El ovni y su trofeo",
+   "say": "Número 14. El ovni y su trofeo.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-12-01_b.mp4",
+   "label": "El perro que te rescata",
+   "say": "Número 13. El perro que te rescata.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-11-28_c.mp4",
+   "label": "No pierdas tus armas al morir",
+   "say": "Número 12. No pierdas tus armas al morir.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-11-30_c.mp4",
+   "label": "GTA 5 vs GTA 6: las armas",
+   "say": "Número 11. GTA 5 vs GTA 6: las armas.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-11-25_d.mp4",
+   "label": "Coche destrozado: no vayas al taller",
+   "say": "Número 10. Coche destrozado: no vayas al taller.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-11-30_d.mp4",
+   "label": "Cómo cargar más botín",
+   "say": "Número 9. Cómo cargar más botín.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-12-02_b.mp4",
+   "label": "El loro que te chiva dinero",
+   "say": "Número 8. El loro que te chiva dinero.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-12-02_a.mp4",
+   "label": "El coche que conduce solo",
+   "say": "Número 7. El coche que conduce solo.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-11-29_a.mp4",
+   "label": "GTA 6 sí tiene trucos",
+   "say": "Número 6. GTA 6 sí tiene trucos.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-11-30_a.mp4",
+   "label": "Dinero fácil bajo el mar",
+   "say": "Número 5. Dinero fácil bajo el mar.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-11-26_c.mp4",
+   "label": "Que la policía tarde más",
+   "say": "Número 4. Que la policía tarde más.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-11-28_b.mp4",
+   "label": "3 cosas que te delatan",
+   "say": "Número 3. 3 cosas que te delatan.",
+   "trim_end": 3.05
+  },
+  {
+   "video": "videos/2026-11-29_b.mp4",
+   "label": "Cómo quedarte un coche robado",
+   "say": "Número 2. Cómo quedarte un coche robado.",
+   "trim_end": 0.0
+  },
+  {
+   "video": "videos/2026-11-25_a.mp4",
+   "label": "3 reglas para no perder dinero",
+   "say": "Y el número uno. 3 reglas para no perder dinero.",
+   "trim_end": 3.05
+  }
+ ],
+ "outro": "Si te ha servido, suscríbete. Cada semana subimos un recopilatorio nuevo con todo lo que vamos descubriendo.",
+ "thumb_text": "20 SECRETOS\nDE GTA 6",
+ "thumb_from": {
+  "source": "trailer2",
+  "t": 141
+ }
+}

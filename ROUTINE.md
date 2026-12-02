@@ -35,7 +35,9 @@ archivo elevenlabs_key.txt (no copiarla nunca a ningún otro sitio, ni al repo p
   "outro" no se pone (por defecto sin cierre), y la semana del 03/12 al 09/12 se alterna "voice_id" (2 con Antonio, 2 con Francisco).
   El render con tarjetas tarda ~1 min por vídeo (Chrome headless + Playwright, ya instalados).
 - Para cada vídeo, un spec en specs/AAAA-MM-DD_x.json (x = a, b, c, d; formato en pipeline/render.py): 4–5 frases,
-  **≤ 225 caracteres de voz por vídeo (≈ 900 al día)**; frase 1 = gancho; captions cortas; tags del catálogo (pipeline/catalog.json).
+  **≤ 225 caracteres de voz por vídeo**. Desde el 03/12 solo se RENDERIZAN los candidatos 1–3; el 4 se queda en guion (spec escrito,
+  sin voz) y se renderiza solo si Marco lo elige. Así el mes cuadra con el plan Starter (30.000): ~20.000 de Shorts + ~4.000 del
+  recopilatorio semanal + margen para repetir voces. frase 1 = gancho; captions cortas; tags del catálogo (pipeline/catalog.json).
 - Última frase = pregunta de ELEGIR ENTRE DOS ("¿Tú escondes el coche o huyes?"), no "¿cuál no sabías?" (0 comentarios en 15 posts).
 - Clips propios de Marco: si hay vídeos en /home/claude/gta6aldia-privado/clips/, usarlos antes que el tráiler (ver playbook).
 - Renderizar: python3 pipeline/render.py specs/X.json --key-file /home/claude/gta6aldia-privado/elevenlabs_key.txt --work /home/claude/work --usage state/usage.json --out videos/X.mp4
@@ -55,6 +57,21 @@ archivo elevenlabs_key.txt (no copiarla nunca a ningún otro sitio, ni al repo p
 - YouTube: como las 3 horas son después de las 09:00, si Marco elige de noche se programan TikTok e IG en el momento y YouTube
   se publica a las 09:02 (send_later), cuando se reinicia el límite (ver sección 5).
 - Apuntar la hora de cada post en scoreboard.csv (vistas a 24 h por franja y por plataforma).
+
+## 4b. Recopilatorio semanal (vídeo largo, solo YouTube) — lo hace la rutina del SÁBADO por la noche
+Motivo: para monetizar hacen falta 4.000 horas de vídeo largo (las de Shorts no cuentan). Decisión de Marco del 02/12: ~6–7 min, sin pasarse del plan de voz.
+- Elegir los 18–21 Shorts publicados en los últimos 7 días (state/log.md), quitando noticias que ya no valgan. Orden: cuenta atrás,
+  del más flojo (#N) al mejor (#1) según scoreboard.csv (vistas y "se quedaron viendo").
+- Spec en specs/largo/AAAA-MM-DD.json (fecha del domingo) con el formato de pipeline/longform.py: intro de 1–2 frases que prometa algo,
+  "say" = "Número N. <etiqueta>." (el último "Y el número uno. …"), outro pidiendo suscripción. ~700–950 caracteres en total.
+  trim_end = 3.05 solo en Shorts hechos antes del 03/12 con "outro" true o sin clave "outro"; en los nuevos 0.
+- python3 pipeline/longform.py --spec specs/largo/X.json --key-file /home/claude/gta6aldia-privado/elevenlabs_key.txt --work /home/claude/work_largo
+  (~6 min). Revisar 5 fotogramas. Sale videos/largo/<id>.mp4, <id>_miniatura.jpg y <id>_capitulos.txt.
+- Si ya existe el vídeo del domingo en videos/largo/ (el del 06/12 lo dejó hecho la sesión del 02/12), no rehacerlo: usarlo.
+- Borrador vidIQ SOLO YouTube, publishAt domingo 20:00 Madrid. Título tipo "20 SECRETOS de GTA 6 que casi nadie conoce",
+  descripción con los capítulos (_capitulos.txt) + crédito + 3–5 hashtags. Se ofrece a Marco junto a los candidatos y necesita su "sí".
+- Ese domingo YouTube tiene 3 subidas: el recopilatorio + 2 Shorts. El tercer Short del domingo va solo a TikTok e Instagram.
+- Intentar subir la miniatura (_miniatura.jpg) si vidIQ lo permite gratis; si no, decírselo a Marco con el enlace para que la suba él desde Studio.
 
 ## 5. Borradores y elección
 - vidiq_video_upload con https://raw.githubusercontent.com/marcolopezmunoz2005-art/gta6aldia-media/main/videos/X.mp4 (gratis).
