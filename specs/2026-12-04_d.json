@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-04_d",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "EL CUCHILLO\nMALDITO",
+ "lines": [
+  {
+   "text": "GTA 6 esconde un cuchillo maldito bajo el mar.",
+   "caption": "",
+   "tags": [
+    "water",
+    "boat",
+    "beach"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Ve de noche al faro de Little Hardin Island.",
+   "caption": "DE NOCHE\nAL FARO",
+   "tags": [
+    "tower",
+    "night",
+    "beach"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 UBICACIÓN",
+    "title": "El faro del cuchillo",
+    "place": "Faro de Little Hardin Island",
+    "area": "Leonard County · de noche",
+    "seed": 41
+   }
+  },
+  {
+   "text": "Lee el diario junto a la chimenea de las ruinas.",
+   "caption": "EL DIARIO DE\nLA CHIMENEA",
+   "tags": [
+    "buildings",
+    "nature",
+    "beach"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Bucea al este del faro con el detector de metales.",
+   "caption": "BUCEA AL ESTE\nDEL FARO",
+   "tags": [
+    "boat",
+    "water"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "🎮 CÓMO SE HACE",
+    "title": "El cuchillo maldito",
+    "steps": [
+     "De noche, sube al faro",
+     "Diario junto a la chimenea",
+     "Equipo de buceo y detector",
+     "Bucea al este del faro"
+    ]
+   }
+  },
+  {
+   "text": "¿Vas de noche o te da miedo?",
+   "caption": "¿VAS O TE\nDA MIEDO?",
+   "tags": [
+    "night",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

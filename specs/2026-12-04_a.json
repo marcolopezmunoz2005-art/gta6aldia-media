@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-04_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "DINERO FÁCIL #2\nROBA UN CAJERO",
+ "lines": [
+  {
+   "text": "Dinero fácil número dos: roba un cajero entero.",
+   "caption": "",
+   "tags": [
+    "money",
+    "robbery"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Engánchalo con una grúa dando marcha atrás.",
+   "caption": "ENGÁNCHALO\nCON UNA GRÚA",
+   "tags": [
+    "cars",
+    "street",
+    "driving"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "🎮 CÓMO SE HACE",
+    "title": "Robar un cajero",
+    "steps": [
+     "Vehículo con [CABRESTANTE]",
+     "Marcha atrás hasta engancharlo",
+     "Acelera y rómpelo contra algo",
+     "Recoge los billetes"
+    ]
+   }
+  },
+  {
+   "text": "Arranca, rómpelo contra algo y recoge los billetes.",
+   "caption": "RÓMPELO Y\nRECOGE EL DINERO",
+   "tags": [
+    "action",
+    "explosion",
+    "money"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Mejor en el capítulo tres. Ojo: viene la policía.",
+   "caption": "CAPÍTULO 3\nY CUIDADO",
+   "tags": [
+    "police",
+    "cars",
+    "street"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "alert",
+    "pill": "⚠️ OJO",
+    "title": "Llega la policía: sal del radar antes de abrirlo"
+   }
+  },
+  {
+   "text": "¿Cajero o tienda? Comenta PARTE 3.",
+   "caption": "¿CAJERO O\nTIENDA?",
+   "tags": [
+    "chars",
+    "robbery"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

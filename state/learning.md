@@ -121,3 +121,14 @@
 - Sin noticia oficial nueva (último parche: 30/11). Candidatos (orden): vender coches a Moses (dinero, serie #1) · 3 cosas para el maletero (lista) · rastreador avanzado: no frenes (coches/policía) · The Final Flush, resistencia para siempre (secreto con recompensa).
 - Descartados: policía fuera del minimapa (ya salió el 23/11), "operación ilegal" de Three Sheets Liquor (mismo sitio que el loro del 02/12), Scooter Bros (ya citado el 29/11).
 - Editor: en 03/12_c la frase de la tarjeta salía sobre un plano casi negro (etiqueta "alarm"); se cambió a police/cars/street y se re-renderizó con la voz en caché.
+
+## Lectura del 03/12 23:1x (SIN métricas nuevas)
+- vidIQ: 0 créditos (se renuevan el 18/12) → no se leen IG, TikTok ni YouTube. Repo privado: no hay carpeta metricas/ (solo la clave). Sin datos desde el resumen de Studio/TikTok del 02/12.
+- La prueba de voz (03–09/12) no se puede leer sin datos de "se quedaron viendo" por vídeo: hacen falta capturas de YouTube Studio (pestaña Shorts) del 03/12 en adelante.
+
+## Prueba de hoy (04/12, horas 19:00 · 22:00 · 00:30)
+- Variable: sigue la VOZ (2.º día). Antonio en 04/12_a y _c; Francisco en _b y _d. Fijo: sin cierre, 14–19 s, 1–2 tarjetas, pregunta de elegir entre dos.
+- Serie "Dinero fácil #2" (cajero con grúa) como respuesta al CTA "Comenta PARTE 2" del 03/12; CTA "Comenta PARTE 3" solo en _a.
+- Sin noticia oficial útil (mapa físico a 0,99 $ en la Rockstar Store, anuncios de radio de Acción de Gracias sin confirmar). Descartado el "bucle de dinero infinito" (exploit).
+- Candidatos (orden): Dinero fácil #2, robar un cajero · 3 cosas antes de atracar una tienda (lista) · escanear un coche con WAiNK antes de robarlo (CÓMO) · cuchillo maldito del faro (secreto con recompensa).
+- Editor: con usage.json reiniciado antes del re-render; tarjetas sobre planos oscuros en _a (alerta) siguen legibles. 04/12_c: primer plano cambiado a cars/city/highway (salía un tobillo casi negro).

@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-04_b",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "3 COSAS ANTES\nDE ATRACAR",
+ "lines": [
+  {
+   "text": "Tres cosas antes de atracar una tienda.",
+   "caption": "",
+   "tags": [
+    "robbery",
+    "shop"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Máscara puesta, Focus para el código y fuera las cámaras.",
+   "caption": "MÁSCARA, FOCUS\nY CÁMARAS",
+   "tags": [
+    "shop",
+    "chars",
+    "street"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "✅ ANTES DEL GOLPE",
+    "title": "Atraco limpio",
+    "items": [
+     "Ponte una máscara",
+     "Focus: quién sabe el código",
+     "Borra las cámaras al salir"
+    ]
+   }
+  },
+  {
+   "text": "Con Focus ves quién sabe el código de la caja.",
+   "caption": "FOCUS = CÓDIGO\nDE LA CAJA FUERTE",
+   "tags": [
+    "interior",
+    "chars",
+    "shop"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Antes de salir, borra la grabación de las cámaras.",
+   "caption": "BORRA LAS\nCÁMARAS",
+   "tags": [
+    "alarm",
+    "doors",
+    "police"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Máscara o a cara descubierta?",
+   "caption": "¿MÁSCARA O\nA CARA DESCUBIERTA?",
+   "tags": [
+    "chars",
+    "action"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04_c",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "¿TIENE RASTREADOR?\nESCANÉALO",
+ "lines": [
+  {
+   "text": "Antes de robar un coche en GTA 6, escanéalo.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "city",
+    "highway"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Mantén arriba en la cruceta y luego R1 para usar WAiNK.",
+   "caption": "ARRIBA + R1\n= WAiNK",
+   "tags": [
+    "phone",
+    "cars",
+    "city"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "🎮 CÓMO SE HACE",
+    "title": "Escanear un coche",
+    "steps": [
+     "Mantén [↑] en la cruceta",
+     "Pulsa (R1) · (RB) mirando al coche",
+     "Mira la seguridad del coche"
+    ]
+   }
+  },
+  {
+   "text": "Te dice si tiene alarma o rastreador.",
+   "caption": "¿ALARMA O\nRASTREADOR?",
+   "tags": [
+    "cars",
+    "police",
+    "driving"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Si no tiene rastreador, véndeselo a Moses.",
+   "caption": "SIN RASTREADOR\n= PARA MOSES",
+   "tags": [
+    "cars",
+    "money",
+    "driving"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "✅ SEGÚN EL ESCÁNER",
+    "title": "Qué hacer con el coche",
+    "items": [
+     "Sin rastreador: véndeselo a Moses",
+     "Rastreador estándar: regístralo",
+     "Rastreador avanzado: no frenes"
+    ]
+   }
+  },
+  {
+   "text": "¿Lo escaneas o lo robas a ciegas?",
+   "caption": "¿ESCANEAS O\nA CIEGAS?",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
