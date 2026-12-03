@@ -194,6 +194,8 @@ TikTok e IG programados en vidIQ el 03/12 a las 00:1x. Aviso "too_close" en el d
 
 | Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
 |---|---|---|---|---|---|---|
-| 2026-12-03 | 19:00 | Dinero fácil en GTA 6 #1: Moses te COMPRA coches robados | dinero: vender coches sin rastreador ni golpes; CTA "PARTE 2" (voz Antonio) | TikTok, IG, YT | (TikTok/IG a su hora; YT a las 09:02) | dca4b792-e2e4-437d-b932-4740b545a4d3 |
-| 2026-12-03 | 22:00 | GTA 6: si robas un coche caro, NO FRENES | rastreador avanzado: despacio o parado = te localizan (voz Antonio) | TikTok, IG, YT | (TikTok/IG a su hora; YT a las 09:02) | 5171dd2e-e781-407b-b9b3-131d1b584a1f |
-| 2026-12-04 | 00:30 | El BAÑO secreto de GTA 6 que te da resistencia para siempre | The Final Flush: QR de Corsair Key (voz Francisco) | TikTok, IG, YT | (TikTok/IG a su hora; YT a las 09:02) | 04f1a66b-c5b3-49be-80bc-e24629389bdc |
+| 2026-12-03 | 19:00 | Dinero fácil en GTA 6 #1: Moses te COMPRA coches robados | dinero: vender coches sin rastreador ni golpes; CTA "PARTE 2" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=hwh6N-iW02U (TikTok/IG a su hora) | dca4b792-e2e4-437d-b932-4740b545a4d3 |
+| 2026-12-03 | 22:00 | GTA 6: si robas un coche caro, NO FRENES | rastreador avanzado: despacio o parado = te localizan (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=a8iz8qzEHzU (TikTok/IG a su hora) | 5171dd2e-e781-407b-b9b3-131d1b584a1f |
+| 2026-12-04 | 00:30 | El BAÑO secreto de GTA 6 que te da resistencia para siempre | The Final Flush: QR de Corsair Key (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=8dS9JPV8_UE (TikTok/IG a su hora) | 04f1a66b-c5b3-49be-80bc-e24629389bdc |
+
+03/12 09:03: YouTube subido con publishAt (19:00 · 22:00 · 00:30), privado hasta su hora. Otra vez vidIQ había borrado el publishAt de YouTube al publicar TikTok/IG: se volvió a poner antes de publicar. Límite de YouTube: 3/3 gastadas el 03/12; se reinicia el 04/12 a las 09:00.
