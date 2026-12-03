@@ -199,3 +199,15 @@ TikTok e IG programados en vidIQ el 03/12 a las 00:1x. Aviso "too_close" en el d
 | 2026-12-04 | 00:30 | El BAÑO secreto de GTA 6 que te da resistencia para siempre | The Final Flush: QR de Corsair Key (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=8dS9JPV8_UE (TikTok/IG a su hora) | 04f1a66b-c5b3-49be-80bc-e24629389bdc |
 
 03/12 09:03: YouTube subido con publishAt (19:00 · 22:00 · 00:30), privado hasta su hora. Otra vez vidIQ había borrado el publishAt de YouTube al publicar TikTok/IG: se volvió a poner antes de publicar. Límite de YouTube: 3/3 gastadas el 03/12; se reinicia el 04/12 a las 09:00.
+
+### Candidatos del 04/12 (horas 19:00 · 22:00 · 00:30; pendientes de que Marco elija)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-04_a | dinero (serie "Dinero fácil #2"): robar un cajero con grúa/cabrestante; mejor desde cap. 3; CTA "Comenta PARTE 3" | Antonio | 19:00 | b8bbb561-5dec-4f42-9ff3-a39dd84afd65 |
+| 2 | 2026-12-04_b | lista: 3 cosas antes de atracar una tienda (máscara, Focus para el código, borrar cámaras) | Francisco | 22:00 | aa663176-473d-486b-91dc-732974954801 |
+| 3 | 2026-12-04_c | CÓMO coches: escanear con WAiNK (arriba + R1/RB) antes de robar; sin rastreador → Moses | Antonio | 00:30 (05/12) | f298df50-a62e-4202-a9dd-7688ef8fc335 |
+| 4 | 2026-12-04_d | secreto con recompensa: cuchillo maldito del faro de Little Hardin Island | Francisco | sin hora | 698ec328-6221-42ef-9d65-67eaf6752955 |
+
+Borradores creados el 03/12 a las 23:5x. Sin cierre, 14–19 s, 1–2 tarjetas por vídeo. Voz: 224 + 222 + 211 + 216 = 873 caracteres.
+Render con --seed 202612. URLs de los tráileres válidas hasta el 07/12. vidIQ: 0 créditos (se renuevan el 18/12).
+YouTube: 3/3 subidas gastadas el 03/12 → se reinicia el 04/12 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.
