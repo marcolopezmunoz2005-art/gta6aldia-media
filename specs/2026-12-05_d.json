@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-05_d",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "GTA 6 TIENE\nSU BIGFOOT",
+ "lines": [
+  {
+   "text": "GTA 6 esconde su propio Bigfoot en los pantanos.",
+   "caption": "",
+   "tags": [
+    "nature",
+    "water",
+    "dark"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Se llama Mister Mangrove y lo busca Kirk.",
+   "caption": "MR. MANGROVE",
+   "tags": [
+    "nature",
+    "boat",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Encuentra tres tallas en árboles de Pelican Valley.",
+   "caption": "3 TALLAS EN\nLOS ÁRBOLES",
+   "tags": [
+    "nature",
+    "water"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 UBICACIÓN",
+    "title": "3 tallas en los árboles",
+    "place": "Pelican Valley",
+    "area": "Mariana County · pantano",
+    "seed": 23
+   }
+  },
+  {
+   "text": "Ve en barca, inspecciónalas y Kirk te vuelve a llamar.",
+   "caption": "VE EN BARCA",
+   "tags": [
+    "boat",
+    "water",
+    "nature"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Lo buscas de día o de noche?",
+   "caption": "¿DE DÍA O\nDE NOCHE?",
+   "tags": [
+    "night",
+    "dark",
+    "nature"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

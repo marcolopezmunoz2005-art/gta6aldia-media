@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-05_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "DINERO FÁCIL #3\n¿A QUIÉN VENDES?",
+ "lines": [
+  {
+   "text": "Parte tres: no vendas tu botín a cualquiera.",
+   "caption": "",
+   "tags": [
+    "money",
+    "robbery"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Joyas y billetes marcados, a Yasmani, en Little Cuba.",
+   "caption": "JOYAS Y BILLETES\n→ YASMANI",
+   "tags": [
+    "nightlife",
+    "street",
+    "city"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 DÓNDE VENDER",
+    "title": "Joyas y billetes marcados",
+    "place": "Yasmani",
+    "area": "Little Cuba · Vice City",
+    "seed": 7
+   }
+  },
+  {
+   "text": "Es quien más paga, desde el capítulo tres.",
+   "caption": "EL QUE MÁS PAGA\n(CAPÍTULO 3)",
+   "tags": [
+    "money",
+    "interior",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Y que no venda tu compañero: cobras menos.",
+   "caption": "QUE NO VENDA\nTU COMPAÑERO",
+   "tags": [
+    "chars",
+    "cars",
+    "driving"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "alert",
+    "pill": "⚠️ OJO",
+    "title": "Si vende tu compañero, el pago baja"
+   }
+  },
+  {
+   "text": "¿Vendes tú o él? Comenta PARTE 4.",
+   "caption": "¿TÚ O TU\nCOMPAÑERO?",
+   "tags": [
+    "chars",
+    "action"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

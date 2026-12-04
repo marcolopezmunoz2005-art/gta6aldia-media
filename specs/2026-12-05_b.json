@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-05_b",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "LO QUE PIERDES\nEN EL CAPÍTULO 1",
+ "lines": [
+  {
+   "text": "Tres cosas que pierdes al acabar el capítulo uno.",
+   "caption": "",
+   "tags": [
+    "beach",
+    "chars",
+    "buildings"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "El dinero que llevas y el escondido en casa.",
+   "caption": "TU DINERO\nY TU ESCONDITE",
+   "tags": [
+    "money",
+    "interior"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "El coche de Jason y los recados de Shirley.",
+   "caption": "EL COCHE Y LOS\nRECADOS DE SHIRLEY",
+   "tags": [
+    "cars",
+    "street",
+    "driving"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "❌ SE PIERDE",
+    "title": "Al acabar el capítulo 1",
+    "items": [
+     "Dinero encima y escondido",
+     "El coche de Jason y sus mejoras",
+     "Los recados de Shirley"
+    ]
+   }
+  },
+  {
+   "text": "Solo pasan cinco mil dólares en el ahorro familiar.",
+   "caption": "SOLO SE SALVAN\n5.000 $",
+   "tags": [
+    "money",
+    "phone",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "reward",
+    "pill": "💰 LO QUE SE SALVA",
+    "title": "Ahorro familiar",
+    "value": 5000,
+    "prefix": "hasta ",
+    "sub": "Family Savings · ingrésalo antes"
+   }
+  },
+  {
+   "text": "¿Lo gastas en armas o lo ahorras?",
+   "caption": "¿ARMAS O\nAHORRO?",
+   "tags": [
+    "action",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

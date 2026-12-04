@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-05_c",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "MIRA EL BOTÍN\nANTES DE ROBAR",
+ "lines": [
+  {
+   "text": "Antes de robar una joyería, mira cuánto te llevas.",
+   "caption": "",
+   "tags": [
+    "robbery",
+    "shop"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "En el mapa: Robos, Smash and Grab.",
+   "caption": "MAPA → ROBOS\n→ SMASH 'N' GRAB",
+   "tags": [
+    "map",
+    "city",
+    "buildings"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "🎮 CÓMO SE HACE",
+    "title": "Ver el botín antes de robar",
+    "steps": [
+     "Abre el [MAPA]",
+     "Entra en Robos",
+     "Smash 'n' Grabs",
+     "Elige el que más da"
+    ]
+   }
+  },
+  {
+   "text": "Joyerías, hasta veinticinco mil; empeños, doce mil.",
+   "caption": "JOYERÍA 25.000 $\nEMPEÑO 12.000 $",
+   "tags": [
+    "money",
+    "shop",
+    "interior"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "versus",
+    "pill": "💎 BOTÍN MÁXIMO",
+    "title": "Empeño vs joyería",
+    "items": [
+     {
+      "label": "Empeño",
+      "v": 12000,
+      "unit": " $"
+     },
+     {
+      "label": "Joyería",
+      "v": 25000,
+      "unit": " $"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Y abre también la caja fuerte de la trastienda.",
+   "caption": "ABRE LA CAJA\nFUERTE",
+   "tags": [
+    "interior",
+    "doors",
+    "robbery"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Joyería o casa de empeños?",
+   "caption": "¿JOYERÍA O\nEMPEÑOS?",
+   "tags": [
+    "chars",
+    "action"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
