@@ -211,3 +211,13 @@ TikTok e IG programados en vidIQ el 03/12 a las 00:1x. Aviso "too_close" en el d
 Borradores creados el 03/12 a las 23:5x. Sin cierre, 14–19 s, 1–2 tarjetas por vídeo. Voz: 224 + 222 + 211 + 216 = 873 caracteres.
 Render con --seed 202612. URLs de los tráileres válidas hasta el 07/12. vidIQ: 0 créditos (se renuevan el 18/12).
 YouTube: 3/3 subidas gastadas el 03/12 → se reinicia el 04/12 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.
+
+Elegidos por Marco el 04/12 a las 01:3x: "1, 2 y 4" → cajero 19:00 · atracos 22:00 · cuchillo maldito 00:30 (05/12), en el orden en que los dijo. Se le repitieron por nombre al publicar.
+No elegido (queda como borrador con hora 00:30 sin publicar): 2026-12-04_c · Escanea el coche antes de robarlo · f298df50-a62e-4202-a9dd-7688ef8fc335.
+TikTok e IG programados en vidIQ el 04/12 a las 01:3x. Aviso "too_close" en el de las 00:30; se mantiene la hora de Marco. YouTube: límite gastado hasta las 09:00 → se publica a las 09:02 con una tarea programada (trig_01N9LH9ioSX1HXmLdnpaD6Qg). El publishAt de YouTube de los borradores 1 y 2 ya salía null: la tarea lo vuelve a poner.
+
+| Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
+|---|---|---|---|---|---|---|
+| 2026-12-04 | 19:00 | Dinero fácil en GTA 6 #2: ROBA un cajero entero | dinero: cajero con grúa/cabrestante; CTA "PARTE 3" (voz Antonio) | TikTok, IG, YT | (TikTok/IG a su hora; YT a las 09:02) | b8bbb561-5dec-4f42-9ff3-a39dd84afd65 |
+| 2026-12-04 | 22:00 | 3 cosas ANTES de atracar una tienda en GTA 6 | lista: máscara, Focus, cámaras (voz Francisco) | TikTok, IG, YT | (TikTok/IG a su hora; YT a las 09:02) | aa663176-473d-486b-91dc-732974954801 |
+| 2026-12-05 | 00:30 | El CUCHILLO MALDITO escondido en GTA 6 | secreto: faro de Little Hardin Island (voz Francisco) | TikTok, IG, YT | (TikTok/IG a su hora; YT a las 09:02) | 698ec328-6221-42ef-9d65-67eaf6752955 |

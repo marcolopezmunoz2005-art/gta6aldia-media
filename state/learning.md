@@ -132,3 +132,6 @@
 - Sin noticia oficial útil (mapa físico a 0,99 $ en la Rockstar Store, anuncios de radio de Acción de Gracias sin confirmar). Descartado el "bucle de dinero infinito" (exploit).
 - Candidatos (orden): Dinero fácil #2, robar un cajero · 3 cosas antes de atracar una tienda (lista) · escanear un coche con WAiNK antes de robarlo (CÓMO) · cuchillo maldito del faro (secreto con recompensa).
 - Editor: con usage.json reiniciado antes del re-render; tarjetas sobre planos oscuros en _a (alerta) siguen legibles. 04/12_c: primer plano cambiado a cars/city/highway (salía un tobillo casi negro).
+
+## Dato de Marco (04/12 01:3x, sin números)
+- "Los vídeos no han subido nada en YouTube, son los que menos visitas tienen" (los del 03/12: Moses 19:00, rastreador 22:00, Final Flush 00:30). Primera tanda sin cierre y con horas 19:00 · 22:00 · 00:30 → la caída puede venir de las horas nuevas, de la voz o de ir sin cierre: con 3 cambios a la vez no se puede saber cuál. Pedir números (vistas y "se quedaron viendo") para separar.
