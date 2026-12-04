@@ -225,3 +225,15 @@ TikTok e IG programados en vidIQ el 04/12 a las 01:3x. Aviso "too_close" en el d
 04/12 01:4x: Marco cambia las horas ("no han funcionado"): cajero 12:00 · atracos 15:00 · cuchillo 20:00. TikTok/IG reprogramados en vidIQ (los de 19:00/22:00/00:30 quedaron cancelados; nuevas publicationIds). La tarea de las 09:02 (trig_01N9LH9ioSX1HXmLdnpaD6Qg) sube YouTube con las horas nuevas.
 
 04/12 09:02: YouTube subido con publishAt (12:00 · 15:00 · 20:00), privado hasta su hora. vidIQ había vuelto a borrar el publishAt de YouTube: se volvió a poner antes de publicar. Límite de YouTube: 3/3 gastadas el 04/12; se reinicia el 05/12 a las 09:00.
+
+### Candidatos del 05/12 (horas 12:00 · 15:00 · 20:00, las últimas de Marco; pendientes de que elija)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-05_a | dinero (serie "Dinero fácil #3"): joyas y billetes marcados a Yasmani (Little Cuba, cap. 3); que no venda tu compañero; CTA "Comenta PARTE 4" | Antonio | 12:00 | 2e8145d0-eba1-4cb1-b3fa-369e0111a48a |
+| 2 | 2026-12-05_b | lista/pérdida: 3 cosas que pierdes al acabar el capítulo 1 (dinero y escondite, coche de Jason, recados de Shirley); solo 5.000 $ en Family Savings | Francisco | 15:00 | 647f887e-81f1-493c-9adf-523295defcef |
+| 3 | 2026-12-05_c | CÓMO dinero: Mapa > Robos > Smash 'n' Grabs; joyería hasta 25.000 $ vs empeño 12.000 $; abre la caja fuerte | Antonio | 20:00 | f389e934-8eb1-4006-a307-4e718aa11a73 |
+| 4 | 2026-12-05_d | easter egg: Bigfoot "Mr. Mangrove" de Kirk, 3 tallas en Pelican Valley | Francisco | sin hora | 1151dd10-c368-405d-be98-778c9e4ecee5 |
+
+Borradores creados el 04/12 a las 23:4x. Sin cierre, 13–16,5 s, 1–2 tarjetas por vídeo. Voz: 214 + 220 + 209 + 223 = 866 caracteres (re-renders con la voz en caché).
+Render con --seed 202612. URLs de los tráileres válidas hasta el 07/12 22:20 UTC (renovar el 06/12 o 07/12). vidIQ: 0 créditos (se renuevan el 18/12).
+YouTube: 3/3 subidas gastadas el 04/12 → se reinicia el 05/12 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.

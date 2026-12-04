@@ -136,3 +136,14 @@
 ## Dato de Marco (04/12 01:3x, sin números)
 - "Los vídeos no han subido nada en YouTube, son los que menos visitas tienen" (los del 03/12: Moses 19:00, rastreador 22:00, Final Flush 00:30). Primera tanda sin cierre y con horas 19:00 · 22:00 · 00:30 → la caída puede venir de las horas nuevas, de la voz o de ir sin cierre: con 3 cambios a la vez no se puede saber cuál. Pedir números (vistas y "se quedaron viendo") para separar.
 - Marco (04/12 01:4x): las horas 19:00 · 22:00 · 00:30 "no han funcionado" → los del 04/12 salen a 12:00 · 15:00 · 20:00 (decisión suya).
+
+## Lectura del 04/12 23:3x (SIN métricas nuevas)
+- vidIQ: 0 créditos (se renuevan el 18/12) → no se leen IG, TikTok ni YouTube. Repo privado: sigue sin carpeta metricas/. Lo de Marco del 04/12 ("los del 03/12 son los que menos visitas tienen") sigue sin números.
+- Los del 04/12 salieron a 12:00 · 15:00 · 20:00 (decisión de Marco). Sin datos no se puede comparar con 19:00 · 22:00 · 00:30.
+
+## Prueba de hoy (05/12, horas propuestas 12:00 · 15:00 · 20:00 = las últimas que eligió Marco)
+- Variable: sigue la VOZ (3.er día). Antonio en 05/12_a y _c; Francisco en _b y _d. Fijo: sin cierre, 13–16,5 s, 1–2 tarjetas, pregunta de elegir entre dos.
+- Serie "Dinero fácil #3" (a quién vender: Yasmani) como respuesta al CTA "PARTE 3" del 04/12; CTA "Comenta PARTE 4" solo en _a.
+- Sin noticia oficial útil (último parche 30/11; "update del 7/12" = especulación).
+- Candidatos (orden): Dinero fácil #3, vender a Yasmani · 3 cosas que pierdes al acabar el capítulo 1 (lista/pérdida) · mira el botín antes de robar una joyería (CÓMO + versus) · Bigfoot Mr. Mangrove (easter egg).
+- Editor: d (Bigfoot) salía con planos de gimnasio/piscina porque a, b y c gastaban los planos de agua. Se re-renderizó d con prioridad a agua/naturaleza y luego b y c reservando los de d → 0 planos repetidos entre los 4. Tarjeta "reward" con "prefix": "" pintaba "+": usar texto (p. ej. "hasta ").
