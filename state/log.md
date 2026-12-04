@@ -218,8 +218,10 @@ TikTok e IG programados en vidIQ el 04/12 a las 01:3x. Aviso "too_close" en el d
 
 | Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
 |---|---|---|---|---|---|---|
-| 2026-12-04 | 12:00 | Dinero fácil en GTA 6 #2: ROBA un cajero entero | dinero: cajero con grúa/cabrestante; CTA "PARTE 3" (voz Antonio) | TikTok, IG, YT | (TikTok/IG a su hora; YT a las 09:02) | b8bbb561-5dec-4f42-9ff3-a39dd84afd65 |
-| 2026-12-04 | 15:00 | 3 cosas ANTES de atracar una tienda en GTA 6 | lista: máscara, Focus, cámaras (voz Francisco) | TikTok, IG, YT | (TikTok/IG a su hora; YT a las 09:02) | aa663176-473d-486b-91dc-732974954801 |
-| 2026-12-04 | 20:00 | El CUCHILLO MALDITO escondido en GTA 6 | secreto: faro de Little Hardin Island (voz Francisco) | TikTok, IG, YT | (TikTok/IG a su hora; YT a las 09:02) | 698ec328-6221-42ef-9d65-67eaf6752955 |
+| 2026-12-04 | 12:00 | Dinero fácil en GTA 6 #2: ROBA un cajero entero | dinero: cajero con grúa/cabrestante; CTA "PARTE 3" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=lkQkXApeKWo (TikTok/IG a su hora) | b8bbb561-5dec-4f42-9ff3-a39dd84afd65 |
+| 2026-12-04 | 15:00 | 3 cosas ANTES de atracar una tienda en GTA 6 | lista: máscara, Focus, cámaras (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=gSounsqZG04 (TikTok/IG a su hora) | aa663176-473d-486b-91dc-732974954801 |
+| 2026-12-04 | 20:00 | El CUCHILLO MALDITO escondido en GTA 6 | secreto: faro de Little Hardin Island (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=q05x0B5EdNI (TikTok/IG a su hora) | 698ec328-6221-42ef-9d65-67eaf6752955 |
 
 04/12 01:4x: Marco cambia las horas ("no han funcionado"): cajero 12:00 · atracos 15:00 · cuchillo 20:00. TikTok/IG reprogramados en vidIQ (los de 19:00/22:00/00:30 quedaron cancelados; nuevas publicationIds). La tarea de las 09:02 (trig_01N9LH9ioSX1HXmLdnpaD6Qg) sube YouTube con las horas nuevas.
+
+04/12 09:02: YouTube subido con publishAt (12:00 · 15:00 · 20:00), privado hasta su hora. vidIQ había vuelto a borrar el publishAt de YouTube: se volvió a poner antes de publicar. Límite de YouTube: 3/3 gastadas el 04/12; se reinicia el 05/12 a las 09:00.
