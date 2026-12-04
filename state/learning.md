@@ -135,3 +135,4 @@
 
 ## Dato de Marco (04/12 01:3x, sin números)
 - "Los vídeos no han subido nada en YouTube, son los que menos visitas tienen" (los del 03/12: Moses 19:00, rastreador 22:00, Final Flush 00:30). Primera tanda sin cierre y con horas 19:00 · 22:00 · 00:30 → la caída puede venir de las horas nuevas, de la voz o de ir sin cierre: con 3 cambios a la vez no se puede saber cuál. Pedir números (vistas y "se quedaron viendo") para separar.
+- Marco (04/12 01:4x): las horas 19:00 · 22:00 · 00:30 "no han funcionado" → los del 04/12 salen a 12:00 · 15:00 · 20:00 (decisión suya).

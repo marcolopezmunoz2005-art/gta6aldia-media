@@ -218,6 +218,8 @@ TikTok e IG programados en vidIQ el 04/12 a las 01:3x. Aviso "too_close" en el d
 
 | Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
 |---|---|---|---|---|---|---|
-| 2026-12-04 | 19:00 | Dinero fácil en GTA 6 #2: ROBA un cajero entero | dinero: cajero con grúa/cabrestante; CTA "PARTE 3" (voz Antonio) | TikTok, IG, YT | (TikTok/IG a su hora; YT a las 09:02) | b8bbb561-5dec-4f42-9ff3-a39dd84afd65 |
-| 2026-12-04 | 22:00 | 3 cosas ANTES de atracar una tienda en GTA 6 | lista: máscara, Focus, cámaras (voz Francisco) | TikTok, IG, YT | (TikTok/IG a su hora; YT a las 09:02) | aa663176-473d-486b-91dc-732974954801 |
-| 2026-12-05 | 00:30 | El CUCHILLO MALDITO escondido en GTA 6 | secreto: faro de Little Hardin Island (voz Francisco) | TikTok, IG, YT | (TikTok/IG a su hora; YT a las 09:02) | 698ec328-6221-42ef-9d65-67eaf6752955 |
+| 2026-12-04 | 12:00 | Dinero fácil en GTA 6 #2: ROBA un cajero entero | dinero: cajero con grúa/cabrestante; CTA "PARTE 3" (voz Antonio) | TikTok, IG, YT | (TikTok/IG a su hora; YT a las 09:02) | b8bbb561-5dec-4f42-9ff3-a39dd84afd65 |
+| 2026-12-04 | 15:00 | 3 cosas ANTES de atracar una tienda en GTA 6 | lista: máscara, Focus, cámaras (voz Francisco) | TikTok, IG, YT | (TikTok/IG a su hora; YT a las 09:02) | aa663176-473d-486b-91dc-732974954801 |
+| 2026-12-04 | 20:00 | El CUCHILLO MALDITO escondido en GTA 6 | secreto: faro de Little Hardin Island (voz Francisco) | TikTok, IG, YT | (TikTok/IG a su hora; YT a las 09:02) | 698ec328-6221-42ef-9d65-67eaf6752955 |
+
+04/12 01:4x: Marco cambia las horas ("no han funcionado"): cajero 12:00 · atracos 15:00 · cuchillo 20:00. TikTok/IG reprogramados en vidIQ (los de 19:00/22:00/00:30 quedaron cancelados; nuevas publicationIds). La tarea de las 09:02 (trig_01N9LH9ioSX1HXmLdnpaD6Qg) sube YouTube con las horas nuevas.
