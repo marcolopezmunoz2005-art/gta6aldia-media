@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-06_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "DINERO FÁCIL #4\nDERBI DE DEMOLICIÓN",
+ "lines": [
+  {
+   "text": "Parte cuatro: te pagan por destrozar autos.",
+   "caption": "",
+   "tags": [
+    "explosion",
+    "cars",
+    "action"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Derbi de demolición, en el Ambrosia Raceway.",
+   "caption": "DERBI EN\nAMBROSIA RACEWAY",
+   "tags": [
+    "cars",
+    "driving",
+    "highway"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 DÓNDE",
+    "title": "Derbi de demolición",
+    "place": "Ambrosia Raceway",
+    "area": "Se puede repetir",
+    "seed": 11
+   }
+  },
+  {
+   "text": "Cada victoria paga hasta seis mil trescientos.",
+   "caption": "HASTA 6.300 $\nPOR VICTORIA",
+   "tags": [
+    "money",
+    "cars"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "reward",
+    "pill": "💰 POR VICTORIA",
+    "title": "Derbi de demolición",
+    "value": 6300,
+    "prefix": "hasta ",
+    "sub": "desde 3.800 $ · repetible"
+   }
+  },
+  {
+   "text": "Alquila un auto: si destrozas a todos, ganas.",
+   "caption": "ALQUILA UN AUTO\nY DESTRÓZALOS",
+   "tags": [
+    "cars",
+    "action",
+    "street"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Propio o alquilado? Comenta PARTE 5.",
+   "caption": "¿PROPIO O\nALQUILADO?",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

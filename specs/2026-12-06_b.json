@@ -1,0 +1,69 @@
+{
+ "id": "2026-12-06_b",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "¿LO HAS MATADO\nO SOLO HERIDO?",
+ "lines": [
+  {
+   "text": "Fíjate en el color de la equis al disparar.",
+   "caption": "",
+   "tags": [
+    "action",
+    "police"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Blanca: le has dado, pero sigue peleando.",
+   "caption": "BLANCA = SIGUE\nPELEANDO",
+   "tags": [
+    "action",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Amarilla: herido y fuera de combate. Roja: muerto.",
+   "caption": "AMARILLA = HERIDO\nROJA = MUERTO",
+   "tags": [
+    "police",
+    "action"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "🎯 EL COLOR DE LA X",
+    "title": "Qué significa cada color",
+    "items": [
+     "Blanca: sigue peleando",
+     "Amarilla: fuera de combate",
+     "Roja: muerto"
+    ]
+   }
+  },
+  {
+   "text": "Dispara a brazos y piernas y sigues siendo Profesional.",
+   "caption": "BRAZOS Y PIERNAS\n= PROFESIONAL",
+   "tags": [
+    "chars",
+    "police"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "alert",
+    "pill": "💡 TRUCO",
+    "title": "Herir en vez de matar te mantiene en Profesional"
+   }
+  },
+  {
+   "text": "¿Tú buscas la amarilla o la roja?",
+   "caption": "¿AMARILLA\nO ROJA?",
+   "tags": [
+    "action",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-06_d",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "UN JABALÍ =\n2.500 $",
+ "lines": [
+  {
+   "text": "Un solo jabalí te da dos mil quinientos dólares.",
+   "caption": "",
+   "tags": [
+    "nature",
+    "dark"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Capítulo dos: Jason caza para Bret, en Lummox County.",
+   "caption": "JASON CAZA\nPARA BRET",
+   "tags": [
+    "nature",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 DÓNDE VENDER",
+    "title": "Caza para Bret",
+    "place": "Bret",
+    "area": "Lummox County · solo Jason",
+    "seed": 43
+   }
+  },
+  {
+   "text": "Un tiro a la cabeza: cada disparo de más baja el precio.",
+   "caption": "UN SOLO TIRO",
+   "tags": [
+    "action",
+    "night"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "alert",
+    "pill": "⚠️ OJO",
+    "title": "Cada disparo de más baja el precio"
+   }
+  },
+  {
+   "text": "Lo llevas en el maletero y Bret te lo compra ahí.",
+   "caption": "DEL MALETERO\nA BRET",
+   "tags": [
+    "cars",
+    "driving",
+    "nature"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Jabalí o ciervo?",
+   "caption": "¿JABALÍ O\nCIERVO?",
+   "tags": [
+    "nature",
+    "water"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

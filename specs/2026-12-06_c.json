@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-06_c",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "FUSIL GRATIS\nEN EL CAPÍTULO 1",
+ "lines": [
+  {
+   "text": "Un fusil único gratis, ya en el capítulo uno.",
+   "caption": "",
+   "tags": [
+    "action",
+    "boat"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Ve en barca a los Kingfishers, al noroeste de Key Lento.",
+   "caption": "KINGFISHERS\nEN BARCA",
+   "tags": [
+    "boat",
+    "water"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 UBICACIÓN",
+    "title": "Campamento Kingfishers",
+    "place": "Wetman Bay",
+    "area": "Noroeste de Key Lento · en barca",
+    "seed": 31
+   }
+  },
+  {
+   "text": "Limpia el campamento: casi dos mil dólares.",
+   "caption": "CASI 2.000 $\nDE BOTÍN",
+   "tags": [
+    "money",
+    "robbery"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "reward",
+    "pill": "💰 BOTÍN",
+    "title": "Campamento Kingfishers",
+    "value": 2000,
+    "prefix": "casi ",
+    "sub": "todo el campamento"
+   }
+  },
+  {
+   "text": "En la casa del muelle: fusil W-22 con silenciador.",
+   "caption": "FUSIL W-22\nCON SILENCIADOR",
+   "tags": [
+    "water",
+    "buildings",
+    "beach"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Entras en silencio o a tiros?",
+   "caption": "¿SILENCIO O\nA TIROS?",
+   "tags": [
+    "action",
+    "night"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
