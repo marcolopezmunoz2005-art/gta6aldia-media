@@ -237,3 +237,13 @@ TikTok e IG programados en vidIQ el 04/12 a las 01:3x. Aviso "too_close" en el d
 Borradores creados el 04/12 a las 23:4x. Sin cierre, 13–16,5 s, 1–2 tarjetas por vídeo. Voz: 214 + 220 + 209 + 223 = 866 caracteres (re-renders con la voz en caché).
 Render con --seed 202612. URLs de los tráileres válidas hasta el 07/12 22:20 UTC (renovar el 06/12 o 07/12). vidIQ: 0 créditos (se renuevan el 18/12).
 YouTube: 3/3 subidas gastadas el 04/12 → se reinicia el 05/12 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.
+
+Elegidos por Marco el 05/12 a las 10:1x: "1, 2 y 4" → Yasmani 12:00 · capítulo 1 15:00 · Bigfoot 20:00, en el orden en que los dijo. Se le repitieron por nombre al publicar.
+No elegido (queda como borrador con hora 20:00 sin publicar): 2026-12-05_c · Mira el botín antes de robar una joyería · f389e934-8eb1-4006-a307-4e718aa11a73.
+Publicado en vidIQ el 05/12 a las 10:1x: TikTok e IG programados; YouTube subido a la vez con publishAt (límite ya reiniciado a las 09:00). vidIQ había vuelto a borrar el publishAt de YouTube en los borradores 1 y 2: se volvió a poner antes de publicar. Aviso "too_close" en el de las 20:00 (choca con el borrador no elegido); se mantiene la hora de Marco. Límite de YouTube: 3/3 gastadas el 05/12; se reinicia el 06/12 a las 09:00.
+
+| Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
+|---|---|---|---|---|---|---|
+| 2026-12-05 | 12:00 | Dinero fácil en GTA 6 #3: a quién VENDER tu botín | dinero: joyas y billetes marcados a Yasmani; CTA "PARTE 4" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=ZTizuhlSaHk (TikTok/IG a su hora) | 2e8145d0-eba1-4cb1-b3fa-369e0111a48a |
+| 2026-12-05 | 15:00 | 3 cosas que PIERDES al acabar el capítulo 1 de GTA 6 | lista/pérdida: dinero, coche de Jason, recados de Shirley (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=qyE8jXxcxMw (TikTok/IG a su hora) | 647f887e-81f1-493c-9adf-523295defcef |
+| 2026-12-05 | 20:00 | GTA 6 esconde su propio BIGFOOT | easter egg: Mr. Mangrove, 3 tallas en Pelican Valley (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=rihT4prCAlg (TikTok/IG a su hora) | 1151dd10-c368-405d-be98-778c9e4ecee5 |
