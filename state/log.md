@@ -247,3 +247,15 @@ Publicado en vidIQ el 05/12 a las 10:1x: TikTok e IG programados; YouTube subido
 | 2026-12-05 | 12:00 | Dinero fácil en GTA 6 #3: a quién VENDER tu botín | dinero: joyas y billetes marcados a Yasmani; CTA "PARTE 4" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=ZTizuhlSaHk (TikTok/IG a su hora) | 2e8145d0-eba1-4cb1-b3fa-369e0111a48a |
 | 2026-12-05 | 15:00 | 3 cosas que PIERDES al acabar el capítulo 1 de GTA 6 | lista/pérdida: dinero, coche de Jason, recados de Shirley (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=qyE8jXxcxMw (TikTok/IG a su hora) | 647f887e-81f1-493c-9adf-523295defcef |
 | 2026-12-05 | 20:00 | GTA 6 esconde su propio BIGFOOT | easter egg: Mr. Mangrove, 3 tallas en Pelican Valley (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=rihT4prCAlg (TikTok/IG a su hora) | 1151dd10-c368-405d-be98-778c9e4ecee5 |
+
+### Candidatos del 06/12 (horas 12:00 · 15:00 · 20:00, las últimas de Marco; pendientes de que elija)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-06_a | dinero (serie "Dinero fácil #4"): derbi de demolición en Ambrosia Raceway, 3.800–6.300 $ por victoria, repetible; CTA "Comenta PARTE 5" | Antonio | 12:00 | 5d4f47e9-12ae-426d-b161-2ef0ccf40649 |
+| 2 | 2026-12-06_b | lista/combate: color de la X (blanca sigue, amarilla herido, roja muerto); brazos y piernas = Profesional | Francisco | 15:00 | 815b2cb3-218a-4f33-9b48-4330ea63364e |
+| 3 | 2026-12-06_c | secreto con recompensa: campamento Kingfishers (Wetman Bay, NO de Key Lento), ~2.000 $ + fusil W-22 con silenciador, cap. 1 | Antonio | 20:00 | eaaafcab-a321-407b-8873-aa02f2048c58 |
+| 4 | 2026-12-06_d | CÓMO dinero/caza: jabalí = 2.500 $ con Bret (Lummox County, cap. 2, solo Jason); un tiro | Francisco | sin hora | e0e67e0a-05f5-4dc5-8247-6b58cfd997f2 |
+
+Borradores creados el 05/12 a las 23:3x. Sin cierre, 15–18,5 s, 2 tarjetas por vídeo. Voz: 215 + 222 + 224 + 223 = 884 caracteres.
+Render con --seed 202612. URLs de los tráileres válidas hasta el 07/12 22:20 UTC (renovar el 06/12 o 07/12). vidIQ: 0 créditos (se renuevan el 18/12).
+YouTube: 3/3 subidas gastadas el 05/12 → se reinicia el 06/12 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.

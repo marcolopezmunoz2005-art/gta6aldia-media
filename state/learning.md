@@ -147,3 +147,14 @@
 - Sin noticia oficial útil (último parche 30/11; "update del 7/12" = especulación).
 - Candidatos (orden): Dinero fácil #3, vender a Yasmani · 3 cosas que pierdes al acabar el capítulo 1 (lista/pérdida) · mira el botín antes de robar una joyería (CÓMO + versus) · Bigfoot Mr. Mangrove (easter egg).
 - Editor: d (Bigfoot) salía con planos de gimnasio/piscina porque a, b y c gastaban los planos de agua. Se re-renderizó d con prioridad a agua/naturaleza y luego b y c reservando los de d → 0 planos repetidos entre los 4. Tarjeta "reward" con "prefix": "" pintaba "+": usar texto (p. ej. "hasta ").
+
+## Lectura del 05/12 23:1x (SIN métricas nuevas)
+- vidIQ: 0 créditos (se renuevan el 18/12) → no se leen IG, TikTok ni YouTube (todas las lecturas cuestan 5). Repo privado: sigue sin carpeta metricas/. vidIQ confirma que los 9 posts del 04–05/12 salieron bien en las 3 plataformas (sin fallos).
+- Sin datos no se puede cerrar la prueba de voz (03–09/12) ni comparar las horas 12:00 · 15:00 · 20:00 con 19:00 · 22:00 · 00:30.
+
+## Prueba de hoy (06/12, horas propuestas 12:00 · 15:00 · 20:00 = las últimas que eligió Marco)
+- Variable: sigue la VOZ (4.º día). Antonio en 06/12_a y _c; Francisco en _b y _d. Fijo: sin cierre, 15–18,5 s, 2 tarjetas por vídeo, pregunta de elegir entre dos.
+- Serie "Dinero fácil #4" (derbi de demolición) como respuesta al CTA "PARTE 4" del 05/12; CTA "Comenta PARTE 5" solo en _a.
+- Sin noticia oficial útil (Rockstar Store y entrevista de Rob Nelson = curiosidades; "update del 7/12" = especulación).
+- Candidatos (orden): Dinero fácil #4, derbi de demolición · color de la X (blanca/amarilla/roja, lista) · fusil W-22 gratis en los Kingfishers (secreto con recompensa) · jabalí = 2.500 $ con Bret (CÓMO dinero/caza).
+- Editor: render a la primera con --seed 202612; sin planos repetidos a la vista ni textos cortados. Las tarjetas "reward" se ven contando en algún fotograma (animación, correcto).
