@@ -257,5 +257,5 @@ Publicado en vidIQ el 05/12 a las 10:1x: TikTok e IG programados; YouTube subido
 | 4 | 2026-12-06_d | CÓMO dinero/caza: jabalí = 2.500 $ con Bret (Lummox County, cap. 2, solo Jason); un tiro | Francisco | sin hora | e0e67e0a-05f5-4dc5-8247-6b58cfd997f2 |
 
 Borradores creados el 05/12 a las 23:3x. Sin cierre, 15–18,5 s, 2 tarjetas por vídeo. Voz: 215 + 222 + 224 + 223 = 884 caracteres.
-Render con --seed 202612. URLs de los tráileres válidas hasta el 07/12 22:20 UTC (renovar el 06/12 o 07/12). vidIQ: 0 créditos (se renuevan el 18/12).
+Render con --seed 202612. URLs de los tráileres renovadas el 05/12 (gratis, por uploadId): válidas hasta el 12/12 22:25 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
 YouTube: 3/3 subidas gastadas el 05/12 → se reinicia el 06/12 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.
