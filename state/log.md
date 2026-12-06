@@ -270,3 +270,16 @@ Publicado en vidIQ el 06/12 a las 12:1x: TikTok e IG programados; YouTube subido
 | 2026-12-06 | 12:30 | Dinero fácil en GTA 6 #4: te PAGAN por destrozar autos | dinero: derbi de demolición, 3.800–6.300 $; CTA "PARTE 5" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=aDPBpwIUti4 (TikTok/IG a su hora) | 5d4f47e9-12ae-426d-b161-2ef0ccf40649 |
 | 2026-12-06 | 15:00 | GTA 6: ¿lo has MATADO o solo herido? Mira el color | lista/combate: X blanca, amarilla, roja (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=KDGkzEIo5OY (TikTok/IG a su hora) | 815b2cb3-218a-4f33-9b48-4330ea63364e |
 | 2026-12-06 | 20:00 | GTA 6: un JABALÍ te da 2.500 $ | dinero/caza: Bret, Lummox County, un tiro (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=6U2K-VWLu_g (TikTok/IG a su hora) | e0e67e0a-05f5-4dc5-8247-6b58cfd997f2 |
+
+### Candidatos del 07/12 (horas 12:00 · 15:00 · 20:00, las últimas de Marco; pendientes de que elija)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-07_a | dinero (serie "Dinero fácil #5"): joyerías hasta 25.000 $ vs empeños 12.000 $ (Mapa > Robos > Smash 'n' Grabs), caja fuerte; CTA "Comenta PARTE 6" | Antonio | 12:00 | 3bfcbf6f-b973-4a66-b359-6a0b5963a0e0 |
+| 2 | 2026-12-07_b | lista/dinero: 3 sitios con dinero en Key Lento (loro del Three Sheets, Kingfishers en barca, barcos hundidos → Kenton) | Francisco | 15:00 | 0b67ca58-345f-49f1-8eab-8187298f6e86 |
+| 3 | 2026-12-07_c | lista/pérdida: si te matan o te detienen pierdes efectivo, armas no compradas y bolsas de botín; dinero al cajero, bolsas al maletero | Francisco | 20:00 | 54d19dfe-5535-4c4f-8c0b-f69b88aa56c4 |
+| 4 | 2026-12-07_d | coches (3 pasos): escanear con WAiNK, rastreador avanzado = no frenes, sin rastreador → Moses | Antonio | sin hora | a4040ce5-3cdf-4354-b835-36f039fc40c8 |
+
+Borradores creados el 06/12 a las 23:5x. Sin cierre, 12–17 s, 2 tarjetas por vídeo. Voz: 204 + 201 + 184 + 210 = 799 caracteres.
+Render con --seed 202612 (orden d, a, b, c), 0 planos repetidos. Vetados T_05, T_06, L_22, T_26, T_30. URLs de los tráileres válidas hasta el 12/12 22:25 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
+YouTube: 3/3 subidas gastadas el 06/12 → se reinicia el 07/12 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.
+Sin investigación web nueva: esta ejecución no pudo abrir páginas (permiso de lectura web sin aprobar en la tarea programada).
