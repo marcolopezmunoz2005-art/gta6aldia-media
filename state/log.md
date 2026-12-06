@@ -259,3 +259,14 @@ Publicado en vidIQ el 05/12 a las 10:1x: TikTok e IG programados; YouTube subido
 Borradores creados el 05/12 a las 23:3x. Sin cierre, 15–18,5 s, 2 tarjetas por vídeo. Voz: 215 + 222 + 224 + 223 = 884 caracteres.
 Render con --seed 202612. URLs de los tráileres renovadas el 05/12 (gratis, por uploadId): válidas hasta el 12/12 22:25 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
 YouTube: 3/3 subidas gastadas el 05/12 → se reinicia el 06/12 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.
+
+Elegidos por Marco el 06/12 a las 12:0x: "1, 2 y 4" → derbi · color de la X · jabalí, en el orden en que los dijo. Se le repitieron por nombre al publicar.
+Como eligió a las 12:06 y la franja de las 12:00 ya había pasado, el derbi sale a las 12:30 (lo más cerca de su hora); el resto, a sus horas: 15:00 y 20:00.
+No elegido (queda como borrador con hora 20:00 sin publicar): 2026-12-06_c · Fusil gratis en el capítulo 1 · eaaafcab-a321-407b-8873-aa02f2048c58.
+Publicado en vidIQ el 06/12 a las 12:1x: TikTok e IG programados; YouTube subido a la vez con publishAt (límite reiniciado a las 09:00). Aviso "too_close" en el de las 20:00 (choca con el borrador no elegido); se mantiene la hora de Marco. Límite de YouTube: 3/3 gastadas el 06/12; se reinicia el 07/12 a las 09:00.
+
+| Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
+|---|---|---|---|---|---|---|
+| 2026-12-06 | 12:30 | Dinero fácil en GTA 6 #4: te PAGAN por destrozar autos | dinero: derbi de demolición, 3.800–6.300 $; CTA "PARTE 5" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=aDPBpwIUti4 (TikTok/IG a su hora) | 5d4f47e9-12ae-426d-b161-2ef0ccf40649 |
+| 2026-12-06 | 15:00 | GTA 6: ¿lo has MATADO o solo herido? Mira el color | lista/combate: X blanca, amarilla, roja (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=KDGkzEIo5OY (TikTok/IG a su hora) | 815b2cb3-218a-4f33-9b48-4330ea63364e |
+| 2026-12-06 | 20:00 | GTA 6: un JABALÍ te da 2.500 $ | dinero/caza: Bret, Lummox County, un tiro (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=6U2K-VWLu_g (TikTok/IG a su hora) | e0e67e0a-05f5-4dc5-8247-6b58cfd997f2 |
