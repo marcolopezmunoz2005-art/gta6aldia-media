@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-07_d",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "ANTES DE ROBAR\nUN AUTO",
+ "lines": [
+  {
+   "text": "Antes de robar un auto, haz estas tres cosas.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "highway",
+    "city"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Escanéalo: mantén arriba en la cruceta y pulsa R1.",
+   "caption": "ARRIBA + R1\n= ESCÁNER",
+   "tags": [
+    "phone",
+    "cars",
+    "street"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "🎮 CÓMO SE HACE",
+    "title": "Escanear un auto con WAiNK",
+    "steps": [
+     "Mantén [↑] en la cruceta",
+     "Pulsa (R1) · (RB) mirando al auto",
+     "Mira si tiene rastreador"
+    ]
+   }
+  },
+  {
+   "text": "Con rastreador avanzado, no frenes: te delata si paras.",
+   "caption": "RASTREADOR AVANZADO\n= NO FRENES",
+   "tags": [
+    "cars",
+    "driving",
+    "highway"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Sin rastreador, véndeselo a Moses.",
+   "caption": "SIN RASTREADOR\n= PARA MOSES",
+   "tags": [
+    "cars",
+    "money",
+    "driving"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "✅ SEGÚN EL ESCÁNER",
+    "title": "Qué hacer con el auto",
+    "items": [
+     "Sin rastreador: a Moses",
+     "Estándar: regístralo",
+     "Avanzado: no frenes"
+    ]
+   }
+  },
+  {
+   "text": "¿Lo vendes o te lo quedas?",
+   "caption": "¿LO VENDES O\nTE LO QUEDAS?",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

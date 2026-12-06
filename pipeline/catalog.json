@@ -212,7 +212,8 @@
   "tags": [
    "interior",
    "gym"
-  ]
+  ],
+  "skip": true
  },
  {
   "id": "L_23",
@@ -346,7 +347,8 @@
   "tags": [
    "map",
    "street"
-  ]
+  ],
+  "skip": true
  },
  {
   "id": "T_06",
@@ -357,7 +359,8 @@
   "tags": [
    "cars",
    "driving"
-  ]
+  ],
+  "skip": true
  },
  {
   "id": "T_07",
@@ -559,7 +562,8 @@
   "tags": [
    "nightlife",
    "bar"
-  ]
+  ],
+  "skip": true
  },
  {
   "id": "T_27",
@@ -582,7 +586,8 @@
    "nightlife",
    "street",
    "night"
-  ]
+  ],
+  "skip": true
  },
  {
   "id": "T_31",

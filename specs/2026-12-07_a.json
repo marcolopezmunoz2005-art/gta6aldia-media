@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-07_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "DINERO FÁCIL #5\nJOYERÍAS",
+ "lines": [
+  {
+   "text": "Parte cinco: una joyería te da hasta veinticinco mil.",
+   "caption": "",
+   "tags": [
+    "robbery",
+    "shop"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Míralo en el mapa: Robos, Smash and Grab.",
+   "caption": "MAPA → ROBOS\n→ SMASH 'N' GRAB",
+   "tags": [
+    "map",
+    "city",
+    "buildings"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "🎮 CÓMO SE HACE",
+    "title": "Elige el robo que más paga",
+    "steps": [
+     "Abre el [MAPA]",
+     "Entra en Robos",
+     "Smash 'n' Grabs",
+     "Elige una joyería"
+    ]
+   }
+  },
+  {
+   "text": "Una casa de empeños, solo doce mil.",
+   "caption": "EMPEÑO 12.000 $\nJOYERÍA 25.000 $",
+   "tags": [
+    "money",
+    "shop",
+    "interior"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "versus",
+    "pill": "💎 BOTÍN MÁXIMO",
+    "title": "Empeño vs joyería",
+    "items": [
+     {
+      "label": "Empeño",
+      "v": 12000,
+      "unit": " $"
+     },
+     {
+      "label": "Joyería",
+      "v": 25000,
+      "unit": " $"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Y no te vayas sin abrir la caja fuerte.",
+   "caption": "ABRE LA CAJA\nFUERTE",
+   "tags": [
+    "interior",
+    "doors",
+    "robbery"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Joyería o empeños? Comenta PARTE 6.",
+   "caption": "¿JOYERÍA O\nEMPEÑOS?",
+   "tags": [
+    "chars",
+    "action"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

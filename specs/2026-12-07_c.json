@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-07_c",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "SI TE MATAN\nPIERDES ESTO",
+ "lines": [
+  {
+   "text": "Si te matan o te detienen, pierdes tres cosas.",
+   "caption": "",
+   "tags": [
+    "police",
+    "action"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Todo el efectivo que llevas encima.",
+   "caption": "EL EFECTIVO\nQUE LLEVAS",
+   "tags": [
+    "money",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Las armas que no has comprado.",
+   "caption": "LAS ARMAS NO\nCOMPRADAS",
+   "tags": [
+    "action",
+    "police"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "⚠️ LO QUE PIERDES",
+    "title": "Si te matan o te detienen",
+    "items": [
+     "El efectivo encima",
+     "Las armas no compradas",
+     "Las bolsas de botín"
+    ]
+   }
+  },
+  {
+   "text": "Y las bolsas de botín: déjalas en el maletero.",
+   "caption": "BOLSAS →\nAL MALETERO",
+   "tags": [
+    "cars",
+    "street",
+    "driving"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "alert",
+    "pill": "💡 TRUCO",
+    "title": "Dinero al cajero y bolsas al maletero"
+   }
+  },
+  {
+   "text": "¿Lo guardas o te la juegas?",
+   "caption": "¿LO GUARDAS O\nTE LA JUEGAS?",
+   "tags": [
+    "chars",
+    "night"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

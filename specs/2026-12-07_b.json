@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-07_b",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "3 SITIOS CON DINERO\nEN KEY LENTO",
+ "lines": [
+  {
+   "text": "Tres sitios de Key Lento que te dan dinero.",
+   "caption": "",
+   "tags": [
+    "beach",
+    "water",
+    "boat"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Uno: habla con el loro del Three Sheets.",
+   "caption": "1. EL LORO DEL\nTHREE SHEETS",
+   "tags": [
+    "bar",
+    "interior",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 DÓNDE",
+    "title": "Three Sheets Liquor",
+    "place": "Key Lento",
+    "area": "Patio de atrás · el loro",
+    "seed": 41
+   }
+  },
+  {
+   "text": "Dos: el campamento Kingfishers, en barca.",
+   "caption": "2. KINGFISHERS\nEN BARCA",
+   "tags": [
+    "boat",
+    "water",
+    "nature"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Tres: barcos hundidos; el botín, a Kenton.",
+   "caption": "3. BARCOS HUNDIDOS\n→ KENTON",
+   "tags": [
+    "water",
+    "beach",
+    "money"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "💰 KEY LENTO",
+    "title": "3 sitios con dinero",
+    "items": [
+     "El loro del Three Sheets",
+     "Campamento Kingfishers",
+     "Barcos hundidos → Kenton"
+    ]
+   }
+  },
+  {
+   "text": "¿Empiezas por el loro o por el mar?",
+   "caption": "¿EL LORO O\nEL MAR?",
+   "tags": [
+    "chars",
+    "beach"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

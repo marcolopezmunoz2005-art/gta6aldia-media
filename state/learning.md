@@ -158,3 +158,14 @@
 - Sin noticia oficial útil (Rockstar Store y entrevista de Rob Nelson = curiosidades; "update del 7/12" = especulación).
 - Candidatos (orden): Dinero fácil #4, derbi de demolición · color de la X (blanca/amarilla/roja, lista) · fusil W-22 gratis en los Kingfishers (secreto con recompensa) · jabalí = 2.500 $ con Bret (CÓMO dinero/caza).
 - Editor: render a la primera con --seed 202612; sin planos repetidos a la vista ni textos cortados. Las tarjetas "reward" se ven contando en algún fotograma (animación, correcto).
+
+## Lectura del 06/12 23:2x (SIN métricas nuevas)
+- vidIQ: 0 créditos (se renuevan el 18/12) → no se leen IG, TikTok ni YouTube (todas las lecturas cuestan 5). Repo privado: sigue sin carpeta metricas/. Intento de leer las vistas públicas de YouTube abriendo las páginas: bloqueado (la lectura web pide un permiso que nadie aprueba en la tarea programada). vidIQ: los 9 posts del 04–06/12 salieron bien en las 3 plataformas.
+- Sin datos no se puede cerrar la prueba de voz (03–09/12) ni comparar horas.
+
+## Prueba de hoy (07/12, horas propuestas 12:00 · 15:00 · 20:00 = las últimas que eligió Marco)
+- Variable: sigue la VOZ (5.º día). Antonio en 07/12_a y _d; Francisco en _b y _c. Fijo: sin cierre, 12–17 s, 2 tarjetas por vídeo, pregunta de elegir entre dos.
+- Serie "Dinero fácil #5" (joyerías) como respuesta al CTA "PARTE 5" del 06/12; CTA "Comenta PARTE 6" solo en _a.
+- Sin investigación nueva (no se pudieron abrir páginas): los 4 salen de datos ya verificados, en formato lista/"3 cosas" (el que mejor retiene, 54–59 %).
+- Candidatos (orden): Dinero fácil #5, joyerías · 3 sitios con dinero en Key Lento (lista) · 3 cosas que pierdes si te matan (pérdida) · antes de robar un auto, 3 pasos (coches).
+- Editor: vetados T_05, T_06, L_22, T_26 y T_30 ("skip": true): torsos sin camiseta y un primer plano de un vestido de lentejuelas. Render con --seed 202612 en orden d, a, b, c → 0 planos repetidos. 07/12_c dura 12,2 s (no se alargó para no pasar de 1.000 caracteres de voz en el día: una frase reescrita ya había gastado 184 de más). Ojo: render.py guarda la voz por id de spec; si cambias el texto hay que borrar voice.mp3 y voice_alignment.json de --work o los subtítulos salen con el texto viejo.
