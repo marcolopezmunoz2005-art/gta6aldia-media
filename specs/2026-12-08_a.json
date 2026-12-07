@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-08_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "DINERO FÁCIL #5\nLA LISTA DE RANDY",
+ "lines": [
+  {
+   "text": "Parte cinco: Randy paga casi doscientos mil por quince autos.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "money",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Se abre en el capítulo tres, en Mapa, Robos.",
+   "caption": "MAPA → ROBOS\n→ LISTA DE RANDY",
+   "tags": [
+    "map",
+    "highway",
+    "city"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "🎮 CÓMO SE ABRE",
+    "title": "La lista de Randy",
+    "steps": [
+     "Llega al capítulo 3",
+     "Abre el [MAPA] → Robos",
+     "Randy's Wish List",
+     "Entrega los 15 autos"
+    ]
+   }
+  },
+  {
+   "text": "El mejor paga veinte mil doscientos.",
+   "caption": "HASTA 20.200 $\nPOR AUTO",
+   "tags": [
+    "cars",
+    "money",
+    "buildings"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "reward",
+    "pill": "💰 POR AUTO",
+    "title": "Lista de Randy",
+    "value": 20200,
+    "prefix": "hasta ",
+    "sub": "15 autos ≈ 196.555 $ en total"
+   }
+  },
+  {
+   "text": "Llévalo sin golpes o paga menos.",
+   "caption": "SIN GOLPES =\nMÁS DINERO",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Rápido o sin un rasguño? Comenta PARTE 6.",
+   "caption": "¿RÁPIDO O SIN\nUN RASGUÑO?",
+   "tags": [
+    "cars",
+    "chars",
+    "sunset"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

@@ -1,0 +1,65 @@
+{
+ "id": "2026-12-08_d",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "3 FORMAS DE\nROBAR UN AUTO",
+ "lines": [
+  {
+   "text": "Tres formas de robar un auto y una te delata.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "robbery"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Romper el cristal: rápido, pero salta la alarma.",
+   "caption": "CRISTAL =\nSALTA LA ALARMA",
+   "tags": [
+    "alarm",
+    "dark"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "El Slim Jim, del capítulo dos, abre sin romper nada.",
+   "caption": "SLIM JIM\nCAPÍTULO 2",
+   "tags": [
+    "doors",
+    "interior"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "El clonador, del capítulo tres, arranca autos sin llave.",
+   "caption": "CLONADOR\nCAPÍTULO 3",
+   "tags": [
+    "cars",
+    "plane",
+    "bike"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "🚗 3 FORMAS",
+    "title": "Cómo robar un auto",
+    "items": [
+     "Cristal: rápido y ruidoso",
+     "Slim Jim: cap. 2, Moses",
+     "Clonador: cap. 3, Randy"
+    ]
+   }
+  },
+  {
+   "text": "¿Cristal o Slim Jim?",
+   "caption": "¿CRISTAL O\nSLIM JIM?",
+   "tags": [
+    "chars",
+    "cars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-08_c",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "¿QUÉ SIGNIFICA\nCADA ESTRELLA?",
+ "lines": [
+  {
+   "text": "El color de la estrella te dice si la policía sabe quién eres.",
+   "caption": "",
+   "tags": [
+    "police",
+    "helicopter",
+    "explosion"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Hueca: te buscan, pero no saben quién eres.",
+   "caption": "HUECA = NO SABEN\nQUIÉN ERES",
+   "tags": [
+    "night",
+    "nightlife",
+    "street"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Blanca: te han visto y te persiguen.",
+   "caption": "BLANCA =\nTE PERSIGUEN",
+   "tags": [
+    "action",
+    "cars",
+    "police"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Roja: escapaste, pero la zona sigue caliente.",
+   "caption": "ROJA = ZONA\nCALIENTE",
+   "tags": [
+    "nightlife",
+    "bar"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "⭐ ESTRELLAS",
+    "title": "Qué significa cada color",
+    "items": [
+     "Hueca: no saben quién eres",
+     "Blanca: te persiguen",
+     "Roja: escapaste, zona caliente"
+    ]
+   }
+  },
+  {
+   "text": "¿Cambias de ropa o de auto?",
+   "caption": "¿CAMBIAS DE ROPA\nO DE AUTO?",
+   "tags": [
+    "chars"
+   ],
+   "color": "#FFD23F",
+   "gfx": {
+    "type": "alert",
+    "pill": "💡 TRUCO",
+    "title": "No vuelvas con la misma ropa ni el mismo auto"
+   }
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
