@@ -169,3 +169,15 @@
 - Sin investigación nueva (no se pudieron abrir páginas): los 4 salen de datos ya verificados, en formato lista/"3 cosas" (el que mejor retiene, 54–59 %).
 - Candidatos (orden): Dinero fácil #5, joyerías · 3 sitios con dinero en Key Lento (lista) · 3 cosas que pierdes si te matan (pérdida) · antes de robar un auto, 3 pasos (coches).
 - Editor: vetados T_05, T_06, L_22, T_26 y T_30 ("skip": true): torsos sin camiseta y un primer plano de un vestido de lentejuelas. Render con --seed 202612 en orden d, a, b, c → 0 planos repetidos. 07/12_c dura 12,2 s (se probó alargarlo, pero rehacer la voz habría subido el día a ~1.016 caracteres; se dejó el texto original, voz en caché). Voz del día: 204 + 201 + 184 + 210 = 799 caracteres. Ojo: render.py guarda la voz por id de spec; si cambias el texto hay que borrar voice.mp3 y voice_alignment.json de --work o los subtítulos salen con el texto viejo.
+
+## Lectura del 07/12 23:1x (SIN métricas nuevas)
+- vidIQ: 0 créditos (se renuevan el 18/12) → no se leen IG, TikTok ni YouTube. Repo privado: sigue sin carpeta metricas/.
+- Marco NO eligió los candidatos del 07/12: el 07/12 no salió nada (primer día sin publicar desde el 23/11). Los 4 borradores del 07/12 siguen en vidIQ sin publicar (con horas ya pasadas).
+- Esta vez la investigación web sí funcionó (WebSearch + lectura de páginas).
+
+## Prueba de hoy (08/12, horas propuestas 12:00 · 15:00 · 20:00 = las últimas que eligió Marco)
+- Variable: sigue la VOZ (6.º día). Antonio en 08/12_a y _d; Francisco en _b y _c. Fijo: sin cierre, 13–17 s, 1–2 tarjetas, pregunta de elegir entre dos.
+- Serie "Dinero fácil #5" pasa a ser la lista de Randy (la de joyerías del 07/12 no se publicó); CTA "Comenta PARTE 6" solo en _a.
+- Candidatos (orden): Dinero fácil #5, lista de Randy · 3 formas de robar un auto · armas gratis en el maletero de las patrullas · qué significa cada color de estrella.
+- Editor: el plano T_33 tenía un corte a un beso en primer plano (122,8 s) → recortado a 120,9–122,7 en catalog.json. Vetados T_03 y T_09 (torsos sin camiseta). Las listas de "3 FORMAS" y pasos no pueden llevar paréntesis: card.html los convierte en botones redondos ("(Moses)" salía como una tecla) → usar comas.
+- Probado y descartado: puntuar primero por etiquetas (aunque el plano se haya usado hoy) da planos más a tema pero repite 6–9 planos entre los 4 vídeos. Se volvió a la puntuación original y se repartieron etiquetas distintas por vídeo; render en orden b, a, d, c → 3 planos repetidos entre vídeos (T_25, L_08, T_04). Voz del día: 215 + 200 + 213 + 221 = 849 caracteres.

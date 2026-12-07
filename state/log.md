@@ -283,3 +283,17 @@ Borradores creados el 06/12 a las 23:5x. Sin cierre, 12–17 s, 2 tarjetas por v
 Render con --seed 202612 (orden d, a, b, c), 0 planos repetidos. Vetados T_05, T_06, L_22, T_26, T_30. URLs de los tráileres válidas hasta el 12/12 22:25 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
 YouTube: 3/3 subidas gastadas el 06/12 → se reinicia el 07/12 a las 09:00; si Marco elige de noche, TikTok e IG en el momento y YouTube a las 09:02.
 Sin investigación web nueva: esta ejecución no pudo abrir páginas (permiso de lectura web sin aprobar en la tarea programada).
+
+Marco no respondió a los candidatos del 07/12: no se publicó nada el 07/12. Los 4 borradores del 07/12 siguen en vidIQ sin publicar.
+
+### Candidatos del 08/12 (horas 12:00 · 15:00 · 20:00, las últimas de Marco; pendientes de que elija)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-08_a | dinero (serie "Dinero fácil #5"): lista de Randy, 15 autos ≈ 196.555 $, hasta 20.200 $ por auto, cap. 3, sin golpes; CTA "Comenta PARTE 6" | Antonio | 12:00 | 44f72641-3062-4380-9cae-c82c8e09d344 |
+| 2 | 2026-12-08_d | coches (lista): 3 formas de robar un auto — cristal (alarma), Slim Jim (Moses, cap. 2), clonador (Randy, cap. 3) | Antonio | 15:00 | 0b581516-0867-4f02-a59e-4870266742a4 |
+| 3 | 2026-12-08_b | policía/secreto con recompensa: maletero de las patrullas = fusil, escopeta o chaleco; Slim Jim sin alarma; pickups sin alarma | Francisco | 20:00 | e78a6c71-e59c-443e-88c3-e5442abec493 |
+| 4 | 2026-12-08_c | policía (lista): color de las estrellas — hueca, blanca, roja; cambia ropa y auto | Francisco | sin hora | 22cd8dc0-51c3-432b-9973-1dd513b7cb20 |
+
+Borradores creados el 07/12 a las 23:4x. Sin cierre, 13,3–16,9 s, 1–2 tarjetas por vídeo. Voz: 215 + 200 + 213 + 221 = 849 caracteres.
+Render con --seed 202612 (orden b, a, d, c). URLs de los tráileres válidas hasta el 12/12 22:25 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
+YouTube: 0 subidas gastadas el 07/12 → si Marco elige de noche, YouTube puede subir ya con publishAt (el límite se reinicia el 08/12 a las 09:00).
