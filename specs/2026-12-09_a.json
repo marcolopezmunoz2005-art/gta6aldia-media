@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-09_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "3 ERRORES QUE TE\nHACEN PERDER DINERO",
+ "lines": [
+  {
+   "text": "Tres errores que te hacen perder dinero.",
+   "caption": "",
+   "tags": [
+    "money",
+    "robbery",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Uno: que tu compañero venda el botín. Cobras menos.",
+   "caption": "1. VENDE TÚ,\nNO TU COMPAÑERO",
+   "tags": [
+    "robbery",
+    "interior",
+    "doors"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Dos: entregar autos con golpes. Pagan menos.",
+   "caption": "2. AUTOS\nSIN GOLPES",
+   "tags": [
+    "cars",
+    "driving",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Tres: disparar de más al cazar.",
+   "caption": "3. CAZA:\nUN SOLO TIRO",
+   "tags": [
+    "nature",
+    "water"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "❌ NO LO HAGAS",
+    "title": "Así pierdes dinero",
+    "items": [
+     "Que venda tu compañero",
+     "Autos con golpes",
+     "Más de un tiro al cazar"
+    ]
+   }
+  },
+  {
+   "text": "¿Cazas o robas autos? Comenta PARTE 2.",
+   "caption": "¿CAZAS O\nROBAS AUTOS?",
+   "tags": [
+    "cars",
+    "sunset",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

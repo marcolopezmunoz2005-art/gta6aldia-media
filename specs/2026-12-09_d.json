@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-09_d",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "QUEDAS MARCADO\nPARA SIEMPRE",
+ "lines": [
+  {
+   "text": "Esto te marca para siempre en GTA 6.",
+   "caption": "",
+   "tags": [
+    "action",
+    "explosion",
+    "cars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Tu perfil baja si matas policías, civiles indefensos o animales.",
+   "caption": "MATAR BAJA\nTU PERFIL",
+   "tags": [
+    "action",
+    "police",
+    "night"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "🧠 PERFIL CRIMINAL",
+    "title": "Los 5 niveles",
+    "items": [
+     "Profesional",
+     "Curtido",
+     "Violento",
+     "Psicópata",
+     "Irredimible"
+    ]
+   }
+  },
+  {
+   "text": "Si te quedas en Psicópata, pasas a Irredimible: es permanente.",
+   "caption": "IRREDIMIBLE =\nPERMANENTE",
+   "tags": [
+    "nightlife",
+    "dark",
+    "alarm"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "alert",
+    "pill": "⚠️ OJO",
+    "title": "Irredimible ya no se quita"
+   }
+  },
+  {
+   "text": "Y en Psicópata no puedes rendirte.",
+   "caption": "YA NO PUEDES\nRENDIRTE",
+   "tags": [
+    "police",
+    "heights",
+    "action"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Profesional o Psicópata?",
+   "caption": "¿PROFESIONAL O\nPSICÓPATA?",
+   "tags": [
+    "chars",
+    "nightlife"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

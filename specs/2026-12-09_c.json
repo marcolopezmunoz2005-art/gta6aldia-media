@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-09_c",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "5 $ = MÁS FOCUS\nPARA SIEMPRE",
+ "lines": [
+  {
+   "text": "Por cinco dólares, tu cámara lenta dura más para siempre.",
+   "caption": "",
+   "tags": [
+    "action",
+    "helicopter"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Ve a Rodgers Ranch y compra el pase de tiro.",
+   "caption": "RODGERS RANCH\nPASE DE 5 $",
+   "tags": [
+    "map",
+    "nature",
+    "arrival"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 UBICACIÓN",
+    "title": "Galería de tiro",
+    "place": "Rodgers Ranch",
+    "area": "Pase de tiro · 5 $",
+    "water": false,
+    "seed": 23
+   }
+  },
+  {
+   "text": "Haz el reto Market Range en Principiante.",
+   "caption": "MARKET RANGE\nPRINCIPIANTE",
+   "tags": [
+    "action",
+    "boat"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Cada intento, aunque falles, sube tu Focus.",
+   "caption": "AUNQUE FALLES\nSUBE EL FOCUS",
+   "tags": [
+    "action",
+    "beach"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "🎯 CÓMO SE HACE",
+    "title": "Más Focus con 5 $",
+    "steps": [
+     "Ve a Rodgers Ranch",
+     "Compra el pase de 5 $",
+     "Reto Market Range",
+     "Principiante · hasta nivel 4"
+    ]
+   }
+  },
+  {
+   "text": "¿Galería de tiro o gimnasio?",
+   "caption": "¿TIRO O\nGIMNASIO?",
+   "tags": [
+    "chars",
+    "beach"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

@@ -165,7 +165,8 @@
   "tags": [
    "interior",
    "doors"
-  ]
+  ],
+  "skip": true
  },
  {
   "id": "L_19",

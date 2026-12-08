@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-09_b",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "CON 1 ESTRELLA\nNO HUYAS",
+ "lines": [
+  {
+   "text": "Con una estrella, no huyas: puedes quitártela hablando.",
+   "caption": "",
+   "tags": [
+    "police",
+    "cars",
+    "action"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Guarda el arma.",
+   "caption": "GUARDA\nEL ARMA",
+   "tags": [
+    "police",
+    "street"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Mantén L2 y haz Focus sobre el policía.",
+   "caption": "FOCUS SOBRE\nEL POLICÍA",
+   "tags": [
+    "police",
+    "interior"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "🎮 CÓMO SE HACE",
+    "title": "Quitarte 1 estrella",
+    "steps": [
+     "Guarda el arma [L1] / [LB]",
+     "Mantén [L2] / [LT] sobre el policía",
+     "Elige la opción de hablar"
+    ]
+   }
+  },
+  {
+   "text": "Si sale la opción de hablar, lo calmas y la estrella se va.",
+   "caption": "HABLAS = ADIÓS\nESTRELLA",
+   "tags": [
+    "night",
+    "street",
+    "nightlife"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Si ya ha escalado, no funciona. ¿Hablas o huyes?",
+   "caption": "¿HABLAS\nO HUYES?",
+   "tags": [
+    "action",
+    "helicopter"
+   ],
+   "color": "#FFD23F",
+   "gfx": {
+    "type": "alert",
+    "pill": "⚠️ OJO",
+    "title": "Solo con 1 estrella: si ya ha escalado, no funciona"
+   }
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
