@@ -181,3 +181,13 @@
 - Candidatos (orden): Dinero fácil #5, lista de Randy · 3 formas de robar un auto · armas gratis en el maletero de las patrullas · qué significa cada color de estrella.
 - Editor: el plano T_33 tenía un corte a un beso en primer plano (122,8 s) → recortado a 120,9–122,7 en catalog.json. Vetados T_03 y T_09 (torsos sin camiseta). Las listas de "3 FORMAS" y pasos no pueden llevar paréntesis: card.html los convierte en botones redondos ("(Moses)" salía como una tecla) → usar comas.
 - Probado y descartado: puntuar primero por etiquetas (aunque el plano se haya usado hoy) da planos más a tema pero repite 6–9 planos entre los 4 vídeos. Se volvió a la puntuación original y se repartieron etiquetas distintas por vídeo; render en orden b, a, d, c → 3 planos repetidos entre vídeos (T_25, L_08, T_04). Voz del día: 215 + 200 + 213 + 221 = 849 caracteres.
+
+## Lectura del 08/12 23:1x (SIN métricas nuevas)
+- vidIQ: 0 créditos (se renuevan el 18/12) → no se leen IG, TikTok ni YouTube (vidiq_video_stats y get_videos_by_ids también cuestan 5). Repo privado: sigue sin carpeta metricas/. Lectura de las páginas públicas de YouTube: bloqueada otra vez (permiso de lectura web sin aprobar en la tarea programada).
+- Marco tampoco eligió los candidatos del 08/12: 07/12 y 08/12 sin publicar. Última publicación: 06/12 20:00. La cuenta lleva 2 días parada.
+
+## Prueba de hoy (09/12, horas propuestas 12:00 · 15:00 · 20:00 = las últimas que eligió Marco)
+- Variable: sigue la VOZ (7.º y último día). Antonio en 09/12_a y _c; Francisco en _b y _d. Fijo: sin cierre, 15–16 s, 1–2 tarjetas, pregunta de elegir entre dos. Sin datos por vídeo la prueba de voz no se puede cerrar: hacen falta capturas de YouTube Studio (Shorts, "se quedaron viendo") del 03/12 al 09/12.
+- Sin investigación nueva (WebSearch solo da titulares y no se pueden abrir páginas): los 4 salen de datos ya verificados con 2+ fuentes (#30, #33, #55, #58/#69/#77/#80), temas nunca publicados. Sin noticia oficial nueva (último parche: 30/11).
+- No se usa "Dinero fácil #N": el #5 (Randy) sigue sin publicar en los borradores del 08/12. El de dinero de hoy es una lista "3 errores" (formato de "3 reglas del dinero", 58 % visto y el que más suscriptores dio).
+- Editor: vetado L_18 ("skip": true): a partir de 42,8 s del tráiler de lanzamiento hay un beso en la ducha (salía en 09/12_a). Ojo: L_27 (pareja abrazada) es un plano romántico; evitarlo en ganchos. Los planos de acción (L_11, L_29, T_32, T_38, T_39) miden < 1 s y el editor los descarta, así que los de acción se agotan pronto en una tanda.

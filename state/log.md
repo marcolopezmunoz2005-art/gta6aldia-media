@@ -297,3 +297,17 @@ Marco no respondió a los candidatos del 07/12: no se publicó nada el 07/12. Lo
 Borradores creados el 07/12 a las 23:4x. Sin cierre, 13,3–16,9 s, 1–2 tarjetas por vídeo. Voz: 215 + 200 + 213 + 221 = 849 caracteres.
 Render con --seed 202612 (orden b, a, d, c). URLs de los tráileres válidas hasta el 12/12 22:25 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
 YouTube: 0 subidas gastadas el 07/12 → si Marco elige de noche, YouTube puede subir ya con publishAt (el límite se reinicia el 08/12 a las 09:00).
+
+Marco no respondió a los candidatos del 08/12: no se publicó nada el 08/12 (2.º día seguido sin publicar). Los 4 borradores del 07/12 y los 4 del 08/12 siguen en vidIQ sin publicar (horas ya pasadas).
+
+### Candidatos del 09/12 (horas 12:00 · 15:00 · 20:00, las últimas de Marco; pendientes de que elija)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-09_a | dinero (lista): 3 errores que te hacen perder dinero — que venda tu compañero, autos con golpes, más de un tiro al cazar; CTA "Comenta PARTE 2" | Antonio | 12:00 | 7b61ebc5-dc78-4be8-9aa2-79dcbbbed66f |
+| 2 | 2026-12-09_b | policía (CÓMO): con 1 estrella, guarda el arma, Focus (L2/LT) sobre el policía y habla; no funciona si ha escalado | Francisco | 15:00 | ef799fb0-da83-49a3-8c0f-46026573d0b9 |
+| 3 | 2026-12-09_c | stats (CÓMO): 5 $ en la galería de tiro de Rodgers Ranch, reto Market Range en Principiante = más Focus para siempre (hasta nivel 4) | Antonio | 20:00 | 868e1ab2-e3cb-4ba3-a260-8746bb5b9017 |
+| 4 | 2026-12-09_d | mecánica/pérdida: perfil criminal, Psicópata → Irredimible (permanente), en Psicópata no te puedes rendir | Francisco | sin hora | eecf81b9-eca4-406b-8ea2-3ddeece4bc6d |
+
+Borradores creados el 08/12 a las 23:4x. Sin cierre, 15,0–16,2 s, 1–2 tarjetas por vídeo. Voz: 208 + 220 + 217 + 225 = 870 caracteres.
+Render con --seed 202612 (orden d, a, b, c; a y c re-renderizados). URLs de los tráileres válidas hasta el 12/12 22:25 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
+YouTube: 0 subidas gastadas el 08/12 → si Marco elige de noche, YouTube puede subir ya con publishAt (el límite se reinicia el 09/12 a las 09:00).
