@@ -311,3 +311,13 @@ Marco no respondió a los candidatos del 08/12: no se publicó nada el 08/12 (2.
 Borradores creados el 08/12 a las 23:4x. Sin cierre, 15,0–16,2 s, 1–2 tarjetas por vídeo. Voz: 208 + 220 + 217 + 225 = 870 caracteres.
 Render con --seed 202612 (orden d, a, b, c; a y c re-renderizados). URLs de los tráileres válidas hasta el 12/12 22:25 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
 YouTube: 0 subidas gastadas el 08/12 → si Marco elige de noche, YouTube puede subir ya con publishAt (el límite se reinicia el 09/12 a las 09:00).
+
+Elegidos por Marco el 08/12 a las 23:3x: "1, 3, 4" → 3 errores de dinero · Focus en la galería de tiro · perfil criminal, en el orden en que los dijo. Se le repitieron por nombre al publicar.
+No elegido (queda como borrador con hora 15:00 sin publicar): 2026-12-09_b · Con 1 estrella no huyas · ef799fb0-da83-49a3-8c0f-46026573d0b9.
+Publicado en vidIQ el 08/12 a las 23:3x: TikTok e IG programados; YouTube subido a la vez con publishAt (el 08/12 no se había gastado ninguna subida). vidIQ había vuelto a borrar el publishAt de YouTube en el borrador 1: se volvió a poner antes de publicar. Aviso "too_close" en el de las 15:00 (choca con el borrador no elegido); se mantiene la hora. Límite de YouTube: 3/3 gastadas el 08/12 (día de Los Ángeles); se reinicia el 09/12 a las 09:00.
+
+| Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
+|---|---|---|---|---|---|---|
+| 2026-12-09 | 12:00 | 3 errores que te hacen PERDER dinero en GTA 6 | dinero (lista): compañero vende, autos con golpes, más de un tiro al cazar; CTA "PARTE 2" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=tUQ6EJ9OiO0 (TikTok/IG a su hora) | 7b61ebc5-dc78-4be8-9aa2-79dcbbbed66f |
+| 2026-12-09 | 15:00 | GTA 6: 5 $ y tu cámara lenta dura MÁS para siempre | stats (CÓMO): galería de tiro de Rodgers Ranch, Market Range (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=UdqTv6qbnY0 (TikTok/IG a su hora) | 868e1ab2-e3cb-4ba3-a260-8746bb5b9017 |
+| 2026-12-09 | 20:00 | GTA 6: esto te MARCA para siempre (perfil criminal) | mecánica/pérdida: Psicópata → Irredimible (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=dRMPxWdUBrc (TikTok/IG a su hora) | eecf81b9-eca4-406b-8ea2-3ddeece4bc6d |
