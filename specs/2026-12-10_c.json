@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-10_c",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "ARMAS GRATIS EN\nLAS PATRULLAS",
+ "lines": [
+  {
+   "text": "El maletero de las patrullas esconde armas gratis.",
+   "caption": "",
+   "tags": [
+    "police",
+    "action"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Fusil de asalto, escopeta o chaleco antibalas.",
+   "caption": "FUSIL, ESCOPETA\nO CHALECO",
+   "tags": [
+    "police",
+    "street"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "🚓 EN EL MALETERO",
+    "title": "Lo que puedes encontrar",
+    "items": [
+     "Fusil de asalto",
+     "Escopeta",
+     "Chaleco antibalas"
+    ]
+   }
+  },
+  {
+   "text": "Con el Slim Jim de Moses no salta la alarma.",
+   "caption": "SLIM JIM =\nSIN ALARMA",
+   "tags": [
+    "doors",
+    "robbery"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "🎮 CÓMO SE HACE",
+    "title": "Abre el maletero sin alarma",
+    "steps": [
+     "[SLIM JIM] de Moses, cap. 2",
+     "Abre la puerta y entra",
+     "Desbloquea el maletero",
+     "Coge las armas"
+    ]
+   }
+  },
+  {
+   "text": "Y la caja de las pickups policiales ni tiene alarma.",
+   "caption": "PICKUP POLICIAL\nSIN ALARMA",
+   "tags": [
+    "police",
+    "night"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Patrulla o pickup?",
+   "caption": "¿PATRULLA\nO PICKUP?",
+   "tags": [
+    "action",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

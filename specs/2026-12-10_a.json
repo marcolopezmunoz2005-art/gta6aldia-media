@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-10_a",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "PARCHE NUEVO\nDE GTA 6",
+ "lines": [
+  {
+   "text": "¿Se te atascaba una misión en GTA 6? Ya está arreglado.",
+   "caption": "",
+   "tags": [
+    "action",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Rockstar sacó un parche el ocho de diciembre.",
+   "caption": "PARCHE DEL 8/12\nPS5 Y XBOX",
+   "tags": [
+    "city",
+    "buildings",
+    "heights"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "alert",
+    "pill": "🛠️ NUEVO PARCHE",
+    "title": "8 de diciembre · PS5 y Xbox"
+   }
+  },
+  {
+   "text": "Arregla tres misiones que no avanzaban.",
+   "caption": "3 MISIONES\nQUE NO AVANZABAN",
+   "tags": [
+    "robbery",
+    "interior",
+    "doors"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Y también el autoguardado y las estrellas de búsqueda.",
+   "caption": "AUTOGUARDADO\nY ESTRELLAS",
+   "tags": [
+    "police",
+    "night"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "✅ LO QUE ARREGLA",
+    "title": "Parche del 8 de diciembre",
+    "items": [
+     "3 misiones que no avanzaban",
+     "Autoguardado",
+     "Estrellas de búsqueda",
+     "Personajes invisibles"
+    ]
+   }
+  },
+  {
+   "text": "¿Te pasó a ti o te libraste?",
+   "caption": "¿TE PASÓ O\nTE LIBRASTE?",
+   "tags": [
+    "chars",
+    "sunset"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
