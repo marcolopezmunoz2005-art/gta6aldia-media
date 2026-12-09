@@ -50,6 +50,7 @@ archivo elevenlabs_key.txt (no copiarla nunca a ningún otro sitio, ni al repo p
 - Horas por defecto desde el 03/12: **19:00 · 22:00 · 00:30** (Marco pidió el 02/12 ajustar las horas a las métricas: el pico de
   la audiencia de YouTube es 22:00–02:00 hora de Madrid porque 2/3 están en América; 06:00–13:00 está muerto).
   Antes: 13:00 · 17:00 · 21:00 (decisión del 26/11).
+- Desde el 04/12 Marco eligió **12:00 · 15:00 · 20:00** ("las de 19:00 · 22:00 · 00:30 no han funcionado") y con esas eligió el 09/12: son las que se proponen ahora mientras él no diga otra cosa.
 - Excepción: si en el mensaje de disparo o en el chat se dan horas concretas, usar esas.
 - Marco decide las horas al elegir: las de arriba son la propuesta para los borradores. Si en su respuesta da horas, mandan las suyas.
   En el mensaje, después de la pregunta, añadir: "Si quieres otras horas, dímelas con los números."

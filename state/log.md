@@ -321,3 +321,16 @@ Publicado en vidIQ el 08/12 a las 23:3x: TikTok e IG programados; YouTube subido
 | 2026-12-09 | 12:00 | 3 errores que te hacen PERDER dinero en GTA 6 | dinero (lista): compañero vende, autos con golpes, más de un tiro al cazar; CTA "PARTE 2" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=tUQ6EJ9OiO0 (TikTok/IG a su hora) | 7b61ebc5-dc78-4be8-9aa2-79dcbbbed66f |
 | 2026-12-09 | 15:00 | GTA 6: 5 $ y tu cámara lenta dura MÁS para siempre | stats (CÓMO): galería de tiro de Rodgers Ranch, Market Range (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=UdqTv6qbnY0 (TikTok/IG a su hora) | 868e1ab2-e3cb-4ba3-a260-8746bb5b9017 |
 | 2026-12-09 | 20:00 | GTA 6: esto te MARCA para siempre (perfil criminal) | mecánica/pérdida: Psicópata → Irredimible (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=dRMPxWdUBrc (TikTok/IG a su hora) | eecf81b9-eca4-406b-8ea2-3ddeece4bc6d |
+
+### Candidatos del 10/12 (horas 12:00 · 15:00 · 20:00, las que eligió Marco el 09/12; pendientes de que elija)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-10_a | noticia útil: parche del 08/12 — 3 misiones que no avanzaban, autoguardado, estrellas de búsqueda, personajes invisibles | Francisco | 12:00 | ea910737-2dc5-4df4-a5be-3939c6e36b94 |
+| 2 | 2026-12-10_b | dinero (serie "Dinero fácil #5"): lista de Randy, cap. 3, hasta 20.200 $ por auto, ≈196.555 $ en total, sin golpes y sin ir despacio; CTA "Comenta PARTE 6" | Antonio | 15:00 | d1174472-1f6e-4f6a-a5a2-b706ff98d0d4 |
+| 3 | 2026-12-10_c | policía/secreto con recompensa: maletero de las patrullas = fusil, escopeta o chaleco; Slim Jim sin alarma; caja de las pickups sin alarma | Francisco | 20:00 | ee56a39d-7213-4bdd-a2b1-3fa683aa8787 |
+| 4 | 2026-12-10_d | coches (lista): 3 formas de robar un auto — cristal (alarma), Slim Jim (cap. 2), clonador (cap. 3) | Antonio | sin hora | b1b47877-0df3-4281-af71-c7b39af7e022 |
+
+Borradores creados el 09/12 a las 23:3x. Sin cierre, 13,2–18,0 s, 1–2 tarjetas por vídeo. Voz: 221 + 225 + 211 + 224 = 881 caracteres.
+Render con --seed 202612 (orden a, b, c, d). URLs de los tráileres válidas hasta el 12/12 22:25 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
+YouTube: las 3 subidas del 09/12 se gastaron el 08/12 a las 23:29 (día de Los Ángeles del 08/12) → en el día del 09/12 (hasta el 10/12 a las 09:00 Madrid) quedan 3: si Marco elige de noche, YouTube puede subir ya con publishAt.
+Borradores viejos sin publicar (07/12 ×4, 08/12 ×4, 09/12_b): siguen en vidIQ con horas pasadas; no se tocan.

@@ -191,3 +191,14 @@
 - Sin investigación nueva (WebSearch solo da titulares y no se pueden abrir páginas): los 4 salen de datos ya verificados con 2+ fuentes (#30, #33, #55, #58/#69/#77/#80), temas nunca publicados. Sin noticia oficial nueva (último parche: 30/11).
 - No se usa "Dinero fácil #N": el #5 (Randy) sigue sin publicar en los borradores del 08/12. El de dinero de hoy es una lista "3 errores" (formato de "3 reglas del dinero", 58 % visto y el que más suscriptores dio).
 - Editor: vetado L_18 ("skip": true): a partir de 42,8 s del tráiler de lanzamiento hay un beso en la ducha (salía en 09/12_a). Ojo: L_27 (pareja abrazada) es un plano romántico; evitarlo en ganchos. Los planos de acción (L_11, L_29, T_32, T_38, T_39) miden < 1 s y el editor los descarta, así que los de acción se agotan pronto en una tanda.
+
+## Lectura del 09/12 23:1x (SIN métricas nuevas)
+- vidIQ: 0 créditos (se renuevan el 18/12) → no se leen IG, TikTok ni YouTube. Repo privado: sigue sin carpeta metricas/ (solo la clave).
+- vidIQ confirma que los 3 elegidos del 09/12 (3 errores de dinero 12:00, galería de tiro 15:00, perfil criminal 20:00) salieron bien en las 3 plataformas. Vuelve a publicarse tras 2 días parados (07 y 08/12).
+- Acaba la semana de la prueba de voz (03–09/12) SIN datos por vídeo: no se puede cerrar. Hace falta la pestaña Shorts de YouTube Studio ("se quedaron viendo" por vídeo) del 03/12 al 09/12, o permiso para gastar 5 créditos el 18/12.
+- Esta vez sí se pudieron leer páginas web (agente de lectura): hay un parche oficial nuevo del 08/12 → regla del 25/11: las noticias oficiales útiles van primero.
+
+## Prueba de hoy (10/12, horas propuestas 12:00 · 15:00 · 20:00 = las que eligió Marco para el 09/12)
+- Variable: sigue la VOZ (prueba prorrogada mientras no haya datos para cerrarla). Francisco en 10/12_a y _c; Antonio en _b y _d. Fijo: sin cierre, 13–18 s, 1–2 tarjetas, pregunta de elegir entre dos.
+- Candidatos (orden): parche del 08/12 (noticia útil) · Dinero fácil #5, lista de Randy (CTA "Comenta PARTE 6") · armas gratis en el maletero de las patrullas · 3 formas de robar un auto. Los tres últimos ya se propusieron el 08/12 pero no salieron (Marco no eligió ese día); se han rehecho con guion y montaje nuevos.
+- Editor: render a la primera con --seed 202612 (orden a, b, c, d); 3 planos repetidos entre vídeos (L_20, L_08, T_02, todos en d). Voz del día: 221 + 225 + 211 + 224 = 881 caracteres. vidIQ rechaza "<" o ">" en la descripción de YouTube ("Mapa > Robos"): usar comas.
