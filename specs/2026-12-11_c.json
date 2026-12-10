@@ -1,0 +1,69 @@
+{
+ "id": "2026-12-11_c",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "3 ERRORES EN\nEL GIMNASIO",
+ "lines": [
+  {
+   "text": "Tres errores que te hacen perder lo que entrenas.",
+   "caption": "",
+   "tags": [
+    "gym",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Uno: saltarte el entreno. Tu forma baja.",
+   "caption": "SI NO VAS,\nTU FORMA BAJA",
+   "tags": [
+    "beach",
+    "nature"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "alert",
+    "pill": "⚠️ OJO",
+    "title": "Si te saltas los entrenos, pierdes nivel"
+   }
+  },
+  {
+   "text": "Dos: olvidar la proteína; con ella recuperas antes.",
+   "caption": "PROTEÍNA\nAL ACABAR",
+   "tags": [
+    "beach",
+    "sunset"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Tres: pagar dos cuotas. Jason y Lucia comparten una.",
+   "caption": "UNA CUOTA\nPARA LOS DOS",
+   "tags": [
+    "chars",
+    "street"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "✅ 3 ERRORES",
+    "title": "Lo que te hace perder",
+    "items": [
+     "Saltarte el entreno",
+     "Olvidar la proteína",
+     "Pagar dos cuotas"
+    ]
+   }
+  },
+  {
+   "text": "¿Pesas o cardio?",
+   "caption": "¿PESAS O\nCARDIO?",
+   "tags": [
+    "gym",
+    "beach"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

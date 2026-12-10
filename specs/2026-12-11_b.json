@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-11_b",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "EL CANGREJO\nGIGANTE DE GTA 6",
+ "lines": [
+  {
+   "text": "Un cangrejo gigante esconde un tesoro y un arma.",
+   "caption": "",
+   "tags": [
+    "water",
+    "nature"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Ve en barca al puesto de Pelican Valley.",
+   "caption": "PELICAN VALLEY\nEN BARCA",
+   "tags": [
+    "boat",
+    "water"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 UBICACIÓN",
+    "title": "Puesto de investigación",
+    "place": "Pelican Valley Outpost",
+    "area": "Gullet Marsh · Pelican Valley",
+    "seed": 23
+   }
+  },
+  {
+   "text": "Da la luz: la contraseña está en el suelo.",
+   "caption": "CONTRASEÑA:\nCLEAVES",
+   "tags": [
+    "interior",
+    "dark"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "🎮 LOS CÓDIGOS",
+    "title": "Paso a paso",
+    "steps": [
+     "Enciende el cuadro eléctrico",
+     "Ordenador: CLEAVES",
+     "Caja fuerte: 0072",
+     "Cobertizo: 0212"
+    ]
+   }
+  },
+  {
+   "text": "Premio: unos diez mil en billetes marcados y un subfusil.",
+   "caption": "10.000 $ +\nSUBFUSIL ÚNICO",
+   "tags": [
+    "money",
+    "boat"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "reward",
+    "pill": "💰 RECOMPENSA",
+    "title": "Cobertizo del puesto",
+    "value": 10000,
+    "prefix": "unos ",
+    "sub": "billetes marcados + Crabshack VF5"
+   }
+  },
+  {
+   "text": "¿Barca o a nado entre caimanes?",
+   "caption": "¿BARCA O\nA NADO?",
+   "tags": [
+    "boat",
+    "nature"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

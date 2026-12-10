@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-11_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "DINERO FÁCIL #6\nESCONDITES DE BANDAS",
+ "lines": [
+  {
+   "text": "Dinero fácil seis: treinta y nueve escondites con dinero.",
+   "caption": "",
+   "tags": [
+    "money",
+    "robbery"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Están en Mapa, Robos, Operaciones ilegales.",
+   "caption": "MAPA → ROBOS\n→ OPERACIONES",
+   "tags": [
+    "map",
+    "buildings"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "🎮 DÓNDE VERLOS",
+    "title": "Operaciones ilegales",
+    "steps": [
+     "Abre el [MAPA]",
+     "Entra en Robos",
+     "Operaciones ilegales",
+     "Ve a los iconos amarillos"
+    ]
+   }
+  },
+  {
+   "text": "El mejor, en Port Gellhorn, pasa de cuarenta mil.",
+   "caption": "+40.000 $ EN\nPORT GELLHORN",
+   "tags": [
+    "money",
+    "buildings"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "reward",
+    "pill": "💰 EL QUE MÁS PAGA",
+    "title": "La Cascara · Port Gellhorn",
+    "value": 40000,
+    "prefix": "más de ",
+    "sub": "39 escondites de 9 bandas"
+   }
+  },
+  {
+   "text": "Y con el tiempo se vuelven a llenar.",
+   "caption": "SE VUELVEN\nA LLENAR",
+   "tags": [
+    "dark",
+    "interior"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Sigilo o a tiros? Comenta PARTE 7.",
+   "caption": "¿SIGILO O\nA TIROS?",
+   "tags": [
+    "action",
+    "police"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

@@ -1,0 +1,69 @@
+{
+ "id": "2026-12-11_d",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "¿ESTRELLA ROJA?\nNO VUELVAS ASÍ",
+ "lines": [
+  {
+   "text": "Estrellas rojas: has escapado, pero no estás a salvo.",
+   "caption": "",
+   "tags": [
+    "police",
+    "night"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "La policía sigue buscando a alguien como tú.",
+   "caption": "TE SIGUEN\nBUSCANDO",
+   "tags": [
+    "police",
+    "street"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "🚓 LAS ESTRELLAS",
+    "title": "Qué significa cada color",
+    "items": [
+     "Hueca: no saben quién eres",
+     "Blanca: te persiguen",
+     "Roja: escapaste, pero te buscan"
+    ]
+   }
+  },
+  {
+   "text": "Si vuelves igual a esa zona, te persiguen otra vez.",
+   "caption": "NO VUELVAS\nIGUAL",
+   "tags": [
+    "driving",
+    "highway"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "alert",
+    "pill": "⚠️ OJO",
+    "title": "Si vuelves igual a la zona, te persiguen otra vez"
+   }
+  },
+  {
+   "text": "Cámbiate de ropa y de auto: pierden tu pista.",
+   "caption": "CAMBIA ROPA\nY AUTO",
+   "tags": [
+    "cars",
+    "city"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Ropa nueva o auto nuevo?",
+   "caption": "¿ROPA O\nAUTO NUEVO?",
+   "tags": [
+    "chars",
+    "nightlife"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
