@@ -356,3 +356,13 @@ Publicado en vidIQ el 10/12 a las 19:3x: TikTok e IG programados; YouTube subido
 Borradores creados el 10/12 a las 23:3x. Sin cierre, 15,3–17,3 s, 1–2 tarjetas por vídeo. Voz: 220 + 218 + 208 + 218 = 864 caracteres.
 Render con --seed 202612 (orden b, a, d, c). URLs de los tráileres válidas hasta el 12/12 22:25 UTC (la rutina del 11/12 tiene que renovarlas antes de renderizar). vidIQ: 0 créditos (se renuevan el 18/12).
 YouTube: 3/3 subidas gastadas el 10/12 (18:35 UTC, día de Los Ángeles del 10/12) → si Marco elige antes de las 09:00 del 11/12, TikTok e IG en el momento y YouTube a las 09:02.
+
+Elegidos por Marco el 11/12 a las 00:58: "1, 2, 3" con horas suyas 12:00 · 16:00 · 20:00 → cangrejo gigante · Dinero fácil #6 · estrella roja.
+No elegido (queda como borrador sin hora): 2026-12-11_c · 3 errores del gimnasio · 85e601d9-d337-4cb6-9630-85ca721f8cad.
+Publicado en vidIQ el 11/12 a las 01:0x: TikTok e IG programados. vidIQ había borrado el publishAt de YouTube en los borradores 1 y 3: se repuso. YouTube NO se ha subido aún (3/3 gastadas el 10/12, se reinicia a las 09:00): tarea programada para publicarlo a las 09:02 con publishAt.
+
+| Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
+|---|---|---|---|---|---|---|
+| 2026-12-11 | 12:00 | El CANGREJO GIGANTE de GTA 6 esconde 10.000 $ y un arma | secreto con recompensa: Pelican Valley, CLEAVES/0072/0212 (voz Francisco) | TikTok, IG (YT a las 09:02) | a su hora | 182b4363-3d36-4f3e-b0c4-5c799557f6ef |
+| 2026-12-11 | 16:00 | Dinero fácil en GTA 6 #6: 39 escondites LLENOS de dinero | dinero (serie #6): operaciones ilegales; CTA "PARTE 7" (voz Antonio) | TikTok, IG (YT a las 09:02) | a su hora | c6e1a092-651d-484b-b449-2b15a1994ec2 |
+| 2026-12-11 | 20:00 | GTA 6: ¿estrella ROJA? No vuelvas a esa zona así | policía: colores de las estrellas, cambia ropa y auto (voz Francisco) | TikTok, IG (YT a las 09:02) | a su hora | 133deb6e-ae38-49c2-90ed-c9c38713631e |
