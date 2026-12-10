@@ -202,3 +202,14 @@
 - Variable: sigue la VOZ (prueba prorrogada mientras no haya datos para cerrarla). Francisco en 10/12_a y _c; Antonio en _b y _d. Fijo: sin cierre, 13–18 s, 1–2 tarjetas, pregunta de elegir entre dos.
 - Candidatos (orden): parche del 08/12 (noticia útil) · Dinero fácil #5, lista de Randy (CTA "Comenta PARTE 6") · armas gratis en el maletero de las patrullas · 3 formas de robar un auto. Los tres últimos ya se propusieron el 08/12 pero no salieron (Marco no eligió ese día); se han rehecho con guion y montaje nuevos.
 - Editor: render a la primera con --seed 202612 (orden a, b, c, d); 3 planos repetidos entre vídeos (L_20, L_08, T_02, todos en d). Voz del día: 221 + 225 + 211 + 224 = 881 caracteres. vidIQ rechaza "<" o ">" en la descripción de YouTube ("Mapa > Robos"): usar comas.
+
+## Lectura del 10/12 23:1x (SIN métricas nuevas)
+- vidIQ: 0 créditos (se renuevan el 18/12) → no se leen IG, TikTok ni YouTube. Repo privado: sigue sin carpeta metricas/ (solo la clave).
+- vidIQ confirma que los 3 elegidos del 10/12 (Randy 19:37, patrullas 20:30, robar un auto 21:30) salieron bien en las 3 plataformas. Marco eligió los 3 que NO eran noticia (el parche del 08/12 quedó fuera): con 2 datos (26/11 y 10/12) las noticias de parche solo valen si son muy útiles.
+- Sin datos no se puede cerrar la prueba de voz ni comparar horas.
+
+## Prueba de hoy (11/12, horas propuestas 12:00 · 15:00 · 20:00)
+- Variable: sigue la VOZ (prorrogada). Antonio en 11/12_a y _c; Francisco en _b y _d. Fijo: sin cierre, 15–17,5 s, 1–2 tarjetas, pregunta de elegir entre dos.
+- Sin noticia oficial nueva. Investigación web OK (agente de lectura). Temas nuevos: cangrejo gigante (secreto con 10.000 $ y arma), Dinero fácil #6 (operaciones ilegales, CTA "Comenta PARTE 7", responde al "PARTE 6" del 10/12), estrella roja (rehecho del 08/12_c, nunca publicado), 3 errores del gimnasio.
+- Orden: 1 cangrejo (b) · 2 Dinero fácil #6 (a) · 3 estrella roja (d) · 4 gimnasio (c, sin planos de gimnasio: los dos que hay están vetados).
+- Editor: primer render con el plano romántico L_27 en la pregunta final de _a y una cerveza/armería sobre "proteína" en _c → se cambiaron etiquetas, se restauró usage.json y se re-renderizó (voz en caché) en orden b, a, d, c. Quedan 6 planos repetidos entre vídeos (L_21, T_15 en a/c; T_40, T_27, L_23, L_17 en c/d): con 4 vídeos de ~12 planos el catálogo (~38 planos útiles) no da para más. Ojo: render.py cuenta "voice_chars" con los textos unidos; voz del día 220 + 218 + 208 + 218 = 864 caracteres.

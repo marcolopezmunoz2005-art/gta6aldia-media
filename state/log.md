@@ -344,3 +344,15 @@ Publicado en vidIQ el 10/12 a las 19:3x: TikTok e IG programados; YouTube subido
 | 2026-12-10 | 19:37 | Dinero fácil en GTA 6 #5: hasta 20.200 $ por AUTO | dinero (serie #5): lista de Randy; CTA "PARTE 6" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=yYkeYIFiYhg (TikTok/IG a su hora) | d1174472-1f6e-4f6a-a5a2-b706ff98d0d4 |
 | 2026-12-10 | 20:30 | GTA 6: ARMAS GRATIS en el maletero de la policía | policía/recompensa: patrullas, Slim Jim, pickups (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=AlFmoi4woHY (TikTok/IG a su hora) | ee56a39d-7213-4bdd-a2b1-3fa683aa8787 |
 | 2026-12-10 | 21:30 | 3 formas de ROBAR un auto en GTA 6 (una te delata) | coches (lista): cristal, Slim Jim, clonador (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=GUIvfLbu7Qg (TikTok/IG a su hora) | b1b47877-0df3-4281-af71-c7b39af7e022 |
+
+### Candidatos del 11/12 (horas 12:00 · 15:00 · 20:00, las últimas de Marco; pendientes de que elija)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-11_b | secreto con recompensa: cangrejo gigante de Pelican Valley — CLEAVES, 0072, 0212; ~10.000 $ en billetes marcados + subfusil Crabshack VF5 | Francisco | 12:00 | 182b4363-3d36-4f3e-b0c4-5c799557f6ef |
+| 2 | 2026-12-11_a | dinero (serie "Dinero fácil #6"): 39 operaciones ilegales, Mapa > Robos, La Cascara (Port Gellhorn) más de 40.000 $, se vuelven a llenar; CTA "Comenta PARTE 7" | Antonio | 15:00 | c6e1a092-651d-484b-b449-2b15a1994ec2 |
+| 3 | 2026-12-11_d | policía: estrella roja = escapaste pero te buscan; no vuelvas igual, cambia ropa y auto (lista de colores) | Francisco | 20:00 | 133deb6e-ae38-49c2-90ed-c9c38713631e |
+| 4 | 2026-12-11_c | stats (lista): 3 errores del gimnasio — saltarte entrenos, olvidar la proteína, pagar dos cuotas | Antonio | sin hora | 85e601d9-d337-4cb6-9630-85ca721f8cad |
+
+Borradores creados el 10/12 a las 23:3x. Sin cierre, 15,3–17,3 s, 1–2 tarjetas por vídeo. Voz: 220 + 218 + 208 + 218 = 864 caracteres.
+Render con --seed 202612 (orden b, a, d, c). URLs de los tráileres válidas hasta el 12/12 22:25 UTC (la rutina del 11/12 tiene que renovarlas antes de renderizar). vidIQ: 0 créditos (se renuevan el 18/12).
+YouTube: 3/3 subidas gastadas el 10/12 (18:35 UTC, día de Los Ángeles del 10/12) → si Marco elige antes de las 09:00 del 11/12, TikTok e IG en el momento y YouTube a las 09:02.
