@@ -334,3 +334,13 @@ Borradores creados el 09/12 a las 23:3x. Sin cierre, 13,2–18,0 s, 1–2 tarjet
 Render con --seed 202612 (orden a, b, c, d). URLs de los tráileres válidas hasta el 12/12 22:25 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
 YouTube: las 3 subidas del 09/12 se gastaron el 08/12 a las 23:29 (día de Los Ángeles del 08/12) → en el día del 09/12 (hasta el 10/12 a las 09:00 Madrid) quedan 3: si Marco elige de noche, YouTube puede subir ya con publishAt.
 Borradores viejos sin publicar (07/12 ×4, 08/12 ×4, 09/12_b): siguen en vidIQ con horas pasadas; no se tocan.
+
+Elegidos por Marco el 10/12 a las 19:3x: "2, 3, 4" con horas suyas 19:37 · 20:30 · 21:30 ("como es tarde ya") → lista de Randy · armas en las patrullas · 3 formas de robar un auto. Se le repitieron por nombre al publicar.
+No elegido (queda como borrador con hora 12:00 ya pasada): 2026-12-10_a · parche del 08/12 · ea910737-2dc5-4df4-a5be-3939c6e36b94.
+Publicado en vidIQ el 10/12 a las 19:3x: TikTok e IG programados; YouTube subido a la vez con publishAt. Avisos "too_close" (por los borradores viejos sin publicar); se mantienen las horas de Marco. Límite de YouTube: 3/3 gastadas el 10/12 (día de Los Ángeles); se reinicia el 11/12 a las 09:00.
+
+| Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
+|---|---|---|---|---|---|---|
+| 2026-12-10 | 19:37 | Dinero fácil en GTA 6 #5: hasta 20.200 $ por AUTO | dinero (serie #5): lista de Randy; CTA "PARTE 6" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=yYkeYIFiYhg (TikTok/IG a su hora) | d1174472-1f6e-4f6a-a5a2-b706ff98d0d4 |
+| 2026-12-10 | 20:30 | GTA 6: ARMAS GRATIS en el maletero de la policía | policía/recompensa: patrullas, Slim Jim, pickups (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=AlFmoi4woHY (TikTok/IG a su hora) | ee56a39d-7213-4bdd-a2b1-3fa683aa8787 |
+| 2026-12-10 | 21:30 | 3 formas de ROBAR un auto en GTA 6 (una te delata) | coches (lista): cristal, Slim Jim, clonador (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=GUIvfLbu7Qg (TikTok/IG a su hora) | b1b47877-0df3-4281-af71-c7b39af7e022 |
