@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-12_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "DINERO FÁCIL #7\nUN BANCO = 200.000 $",
+ "lines": [
+  {
+   "text": "Dinero fácil siete: un golpe de hasta doscientos mil.",
+   "caption": "",
+   "tags": [
+    "money",
+    "robbery"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Los bancos se abren al final del capítulo cuatro.",
+   "caption": "FINAL DEL\nCAPÍTULO 4",
+   "tags": [
+    "buildings",
+    "doors"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "reward",
+    "pill": "💰 EL GOLPE GRANDE",
+    "title": "Máximo por cámara acorazada",
+    "value": 200000,
+    "prefix": " ",
+    "sub": "desde el final del capítulo 4"
+   }
+  },
+  {
+   "text": "Ojo: saltan cuatro estrellas al momento.",
+   "caption": "4 ESTRELLAS\nAL MOMENTO",
+   "tags": [
+    "police",
+    "alarm"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "alert",
+    "pill": "⚠️ OJO",
+    "title": "Al robar la cámara saltan 4 estrellas al momento"
+   }
+  },
+  {
+   "text": "Deja otro auto escondido y cámbialo al huir.",
+   "caption": "AUTO ESCONDIDO\nPARA CAMBIAR",
+   "tags": [
+    "cars",
+    "driving"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Banco o joyería? Comenta PARTE 8.",
+   "caption": "¿BANCO O\nJOYERÍA?",
+   "tags": [
+    "action",
+    "robbery"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

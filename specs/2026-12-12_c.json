@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-12_c",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "¿A QUIÉN VENDES\nUN AUTO ROBADO?",
+ "lines": [
+  {
+   "text": "¿Vendes autos robados? Elige bien o pierdes dinero.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "money"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Escanéalo con WAiNK: te dice si lleva rastreador.",
+   "caption": "ESCANÉALO\nCON WAINK",
+   "tags": [
+    "phone",
+    "cars"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "✅ ANTES DE VENDER",
+    "title": "Mira el rastreador",
+    "items": [
+     "Escanéalo con WAiNK",
+     "Sin rastreador: Moses",
+     "Estándar: Pay 'n' Spray"
+    ]
+   }
+  },
+  {
+   "text": "Sin rastreador, a Moses: mil o más.",
+   "caption": "MOSES:\n1.000 $ O MÁS",
+   "tags": [
+    "cars",
+    "street"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Con rastreador estándar, Pay 'n' Spray paga unos cuatro mil.",
+   "caption": "PAY 'N' SPRAY:\n~4.000 $",
+   "tags": [
+    "cars",
+    "buildings"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "versus",
+    "pill": "💰 QUIÉN PAGA MÁS",
+    "title": "Vender un auto robado",
+    "items": [
+     {
+      "label": "Moses · cap. 2",
+      "v": 1000
+     },
+     {
+      "label": "Pay 'n' Spray · cap. 3",
+      "v": 4000
+     }
+    ]
+   }
+  },
+  {
+   "text": "¿Moses o Pay 'n' Spray?",
+   "caption": "¿MOSES O\nPAY 'N' SPRAY?",
+   "tags": [
+    "action",
+    "cars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

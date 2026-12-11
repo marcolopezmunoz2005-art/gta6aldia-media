@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-12_d",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "GORRAS SECRETAS\nDE MARIO Y LUIGI",
+ "lines": [
+  {
+   "text": "Gorras secretas de Mario y Luigi para Jason y Lucia.",
+   "caption": "",
+   "tags": [
+    "nature",
+    "water"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Ve a las ruinas de la papelera Lawton, en Moreau.",
+   "caption": "RUINAS DE LA\nPAPELERA LAWTON",
+   "tags": [
+    "nature",
+    "beach"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 UBICACIÓN",
+    "title": "Ruinas de la papelera",
+    "place": "Lawton Co. Paper Mill",
+    "area": "Moreau · Lummox County",
+    "seed": 47
+   }
+  },
+  {
+   "text": "Arriba flota un bloque casi invisible: dispárale.",
+   "caption": "DISPARA AL\nBLOQUE",
+   "tags": [
+    "action",
+    "heights"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Gorra J para Jason y L para Lucia, gratis.",
+   "caption": "GORRA J Y\nGORRA L",
+   "tags": [
+    "chars",
+    "nightlife"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "🎁 PREMIO",
+    "title": "Gorras gratis",
+    "items": [
+     "Gorra J para Jason",
+     "Gorra L para Lucia",
+     "De noche el bloque se ve mejor"
+    ]
+   }
+  },
+  {
+   "text": "¿Mario o Luigi?",
+   "caption": "¿MARIO O\nLUIGI?",
+   "tags": [
+    "chars",
+    "sunset"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

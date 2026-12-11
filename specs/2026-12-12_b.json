@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-12_b",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "DEPORTIVO GRATIS\nY GARAJE EN GTA 6",
+ "lines": [
+  {
+   "text": "Un deportivo gratis y un garaje sin robar nada.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "city"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Capítulo tres: en Snapmatic, el post de diez diez.",
+   "caption": "SNAPMATIC:\nPOST DE 1010",
+   "tags": [
+    "phone",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "📸 PASO A PASO",
+    "title": "El Cheetah de 1010",
+    "steps": [
+     "Capítulo 3: abre Snapmatic",
+     "Busca el post de 1010",
+     "Foto a 5 murales desde su marca",
+     "Garaje con teclado: 1010"
+    ]
+   }
+  },
+  {
+   "text": "Fotografía sus cinco murales de Vice City.",
+   "caption": "5 MURALES\nEN VICE CITY",
+   "tags": [
+    "buildings",
+    "heights"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 DÓNDE",
+    "title": "Murales de 1010",
+    "place": "Azoteas y calles de Vice City",
+    "area": "New Quay Plaza · Parlor Apartments",
+    "seed": 31
+   }
+  },
+  {
+   "text": "Código del garaje: diez diez. Dentro, un Cheetah.",
+   "caption": "CÓDIGO:\n1010",
+   "tags": [
+    "cars",
+    "night"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Lo guardas o lo sacas a correr?",
+   "caption": "¿GUARDAR O\nCORRER?",
+   "tags": [
+    "cars",
+    "highway"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

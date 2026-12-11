@@ -101,7 +101,9 @@ function build() {
   } else if (P.type === "steps") {
     body = (P.steps || []).map((s, i) => `<div class="row" data-i="${i}"><div class="num">${i + 1}</div><div>${keys(s)}</div></div>`).join("");
   } else if (P.type === "reward") {
-    body = `<div class="money" id="money">${esc(P.prefix || "+")}0${esc(P.unit || " $")}</div>`;
+    const fin = `${P.prefix || "+"}${(P.value || 0).toLocaleString("de-DE")}${P.unit || " $"}`;
+    const fs = Math.min(170, Math.floor(170 * 9 / Math.max(fin.length, 1)));
+    body = `<div class="money" id="money" style="font-size:${fs}px;white-space:nowrap">${esc(P.prefix || "+")}0${esc(P.unit || " $")}</div>`;
   } else if (P.type === "versus") {
     const [a, b] = P.items || [];
     const mx = Math.max(a.v, b.v);
