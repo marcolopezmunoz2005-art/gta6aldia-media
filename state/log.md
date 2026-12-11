@@ -363,6 +363,7 @@ Publicado en vidIQ el 11/12 a las 01:0x: TikTok e IG programados. vidIQ había b
 
 | Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
 |---|---|---|---|---|---|---|
-| 2026-12-11 | 12:00 | El CANGREJO GIGANTE de GTA 6 esconde 10.000 $ y un arma | secreto con recompensa: Pelican Valley, CLEAVES/0072/0212 (voz Francisco) | TikTok, IG (YT a las 09:02) | a su hora | 182b4363-3d36-4f3e-b0c4-5c799557f6ef |
-| 2026-12-11 | 16:00 | Dinero fácil en GTA 6 #6: 39 escondites LLENOS de dinero | dinero (serie #6): operaciones ilegales; CTA "PARTE 7" (voz Antonio) | TikTok, IG (YT a las 09:02) | a su hora | c6e1a092-651d-484b-b449-2b15a1994ec2 |
-| 2026-12-11 | 20:00 | GTA 6: ¿estrella ROJA? No vuelvas a esa zona así | policía: colores de las estrellas, cambia ropa y auto (voz Francisco) | TikTok, IG (YT a las 09:02) | a su hora | 133deb6e-ae38-49c2-90ed-c9c38713631e |
+| 2026-12-11 | 12:00 | El CANGREJO GIGANTE de GTA 6 esconde 10.000 $ y un arma | secreto con recompensa: Pelican Valley, CLEAVES/0072/0212 (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=1NaFF_iLMLY (TikTok/IG a su hora) | 182b4363-3d36-4f3e-b0c4-5c799557f6ef |
+| 2026-12-11 | 16:00 | Dinero fácil en GTA 6 #6: 39 escondites LLENOS de dinero | dinero (serie #6): operaciones ilegales; CTA "PARTE 7" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=dN3OVbaji6w (TikTok/IG a su hora) | c6e1a092-651d-484b-b449-2b15a1994ec2 |
+| 2026-12-11 | 20:00 | GTA 6: ¿estrella ROJA? No vuelvas a esa zona así | policía: colores de las estrellas, cambia ropa y auto (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=MNBdpHGBAy0 (TikTok/IG a su hora) | 133deb6e-ae38-49c2-90ed-c9c38713631e |
+YouTube subido el 11/12 a las 09:0x con publishAt 12:00 · 16:00 · 20:00 (vidIQ había vuelto a borrar el publishAt de los 3: se repuso antes de publicar). Límite de YouTube: 3/3 gastadas el 11/12; se reinicia el 12/12 a las 09:00.
