@@ -367,3 +367,15 @@ Publicado en vidIQ el 11/12 a las 01:0x: TikTok e IG programados. vidIQ había b
 | 2026-12-11 | 16:00 | Dinero fácil en GTA 6 #6: 39 escondites LLENOS de dinero | dinero (serie #6): operaciones ilegales; CTA "PARTE 7" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=dN3OVbaji6w (TikTok/IG a su hora) | c6e1a092-651d-484b-b449-2b15a1994ec2 |
 | 2026-12-11 | 20:00 | GTA 6: ¿estrella ROJA? No vuelvas a esa zona así | policía: colores de las estrellas, cambia ropa y auto (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=MNBdpHGBAy0 (TikTok/IG a su hora) | 133deb6e-ae38-49c2-90ed-c9c38713631e |
 YouTube subido el 11/12 a las 09:0x con publishAt 12:00 · 16:00 · 20:00 (vidIQ había vuelto a borrar el publishAt de los 3: se repuso antes de publicar). Límite de YouTube: 3/3 gastadas el 11/12; se reinicia el 12/12 a las 09:00.
+
+### Candidatos del 12/12 (horas 12:00 · 15:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-12_a | dinero (serie "Dinero fácil #7"): cámaras acorazadas de bancos, final del cap. 4, hasta 200.000 $, 4 estrellas al momento, auto escondido para cambiar; CTA "Comenta PARTE 8" | Antonio | 12:00 | 5a3c6da5-92a4-4d6f-b273-aa4c41617141 |
+| 2 | 2026-12-12_b | coches/secreto con recompensa: Cheetah de 1010 — cap. 3, Snapmatic, 5 murales de Vice City, garaje código 1010 = '95 Grotti Cheetah + garaje | Francisco | 15:00 | 9c163c57-7d19-479f-bf7a-337b26d5e373 |
+| 3 | 2026-12-12_c | coches/dinero (versus): a quién vender un auto robado — WAiNK, sin rastreador Moses 1.000 $+, estándar Pay 'n' Spray ~4.000 $ | Antonio | 20:00 | cc893b21-4abd-4ed1-8cac-8f95de953b11 |
+| 4 | 2026-12-12_d | easter egg con recompensa: gorras J y L (Mario y Luigi), ruinas de la papelera Lawton Co., Moreau | Francisco | sin hora | 189f4fc1-b44c-48b7-8d41-e49216a90ccb |
+
+Borradores creados el 11/12 a las 23:5x. Sin cierre, 15,4–17,5 s, 1–2 tarjetas por vídeo. Voz: 220 + 220 + 218 + 207 = 865 caracteres.
+Render con --seed 202612. URLs de los tráileres renovadas el 11/12 (válidas hasta el 18/12 22:15 UTC). vidIQ: 0 créditos (se renuevan el 18/12).
+YouTube: 3/3 subidas gastadas el 11/12 (08:02 UTC, día de Los Ángeles del 11/12) → si Marco elige antes de las 09:00 del 12/12, TikTok e IG en el momento y YouTube a las 09:02.

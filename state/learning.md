@@ -213,3 +213,13 @@
 - Sin noticia oficial nueva. Investigación web OK (agente de lectura). Temas nuevos: cangrejo gigante (secreto con 10.000 $ y arma), Dinero fácil #6 (operaciones ilegales, CTA "Comenta PARTE 7", responde al "PARTE 6" del 10/12), estrella roja (rehecho del 08/12_c, nunca publicado), 3 errores del gimnasio.
 - Orden: 1 cangrejo (b) · 2 Dinero fácil #6 (a) · 3 estrella roja (d) · 4 gimnasio (c, sin planos de gimnasio: los dos que hay están vetados).
 - Editor: primer render con el plano romántico L_27 en la pregunta final de _a y una cerveza/armería sobre "proteína" en _c → se cambiaron etiquetas, se restauró usage.json y se re-renderizó (voz en caché) en orden b, a, d, c. Quedan 6 planos repetidos entre vídeos (L_21, T_15 en a/c; T_40, T_27, L_23, L_17 en c/d): con 4 vídeos de ~12 planos el catálogo (~38 planos útiles) no da para más. Ojo: render.py cuenta "voice_chars" con los textos unidos; voz del día 220 + 218 + 208 + 218 = 864 caracteres.
+
+## Lectura del 11/12 23:1x (SIN métricas nuevas)
+- vidIQ: 0 créditos (se renuevan el 18/12) → no se leen IG, TikTok ni YouTube. Repo privado: sigue sin carpeta metricas/ (solo la clave).
+- vidIQ confirma que los 3 elegidos del 11/12 (cangrejo 12:00, Dinero fácil #6 16:00, estrella roja 20:00) salieron bien en las 3 plataformas. 3 días seguidos publicando (09–11/12).
+- Marco ha elegido el candidato 1 los 3 últimos días que eligió (09, 10 y 11/12) salvo cuando era noticia: los temas de dinero/coches/secretos con recompensa siguen siendo sus preferidos.
+
+## Prueba de hoy (12/12, horas propuestas 12:00 · 15:00 · 20:00)
+- Variable: sigue la VOZ (prorrogada). Antonio en 12/12_a y _c; Francisco en _b y _d. Fijo: sin cierre, 15,4–17,5 s, 1–2 tarjetas, pregunta de elegir entre dos.
+- Sin noticia oficial nueva (último parche: 08/12). Temas nuevos: Dinero fácil #7 bancos (CTA "Comenta PARTE 8", responde al "PARTE 7" del 11/12), Cheetah gratis de 1010 (coche + garaje), a quién vender un auto robado (versus Moses / Pay 'n' Spray), gorras de Mario y Luigi (easter egg).
+- Editor: vetado L_27 ("skip": true): beso/abrazo en primer plano que volvió a salir en _d. Tarjeta "reward": card.html ahora reduce la letra según la longitud (con "hasta 200.000 $" el "$" bajaba a otra línea) y para no poner "+" usar "prefix": " ". Render con --seed 202612 (orden a, b, c, d; d y a re-renderizados restaurando sus planos en usage.json). 4 planos repetidos entre vídeos (L_28, T_15, T_02, L_17). Voz del día: 220 + 220 + 218 + 207 = 865 caracteres.
