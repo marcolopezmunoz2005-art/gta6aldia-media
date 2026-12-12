@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-13_b",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "AUTO GRATIS\nY GARAJE PROPIO",
+ "lines": [
+  {
+   "text": "Un Growler rosa gratis y un garaje propio.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "street"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Capítulo tres: abre el portátil del piso de Bayside.",
+   "caption": "PORTÁTIL DEL\nPISO DE BAYSIDE",
+   "tags": [
+    "interior",
+    "phone"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "💻 PASO A PASO",
+    "title": "El Growler de Vanessa",
+    "steps": [
+     "Capítulo 3: piso de Bayside",
+     "Portátil del dormitorio",
+     "Contraseña: MuffinsQueen15",
+     "Garaje: código 92665"
+    ]
+   }
+  },
+  {
+   "text": "La contraseña: Muffins, Queen, quince.",
+   "caption": "CONTRASEÑA:\nMUFFINSQUEEN15",
+   "tags": [
+    "chars",
+    "nightlife"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "El garaje está en La Perle: nueve, dos, seis, seis, cinco.",
+   "caption": "CÓDIGO:\n92665",
+   "tags": [
+    "cars",
+    "night"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 DÓNDE",
+    "title": "Garaje de Del Rio Boulevard",
+    "place": "Junto a Auntie's Place",
+    "area": "La Perle · Vice City",
+    "seed": 53
+   }
+  },
+  {
+   "text": "¿Lo dejas rosa o lo pintas?",
+   "caption": "¿ROSA O LO\nPINTAS?",
+   "tags": [
+    "cars",
+    "highway"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

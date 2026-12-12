@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-13_d",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "EL SOMBRERO DE\nARTHUR MORGAN",
+ "lines": [
+  {
+   "text": "El sombrero de Arthur Morgan está en GTA 6.",
+   "caption": "",
+   "tags": [
+    "boat",
+    "water"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Busca un mercadillo en el sur de Port Gellhorn.",
+   "caption": "SUR DE\nPORT GELLHORN",
+   "tags": [
+    "street",
+    "buildings"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 DÓNDE",
+    "title": "Mercadillo de garaje",
+    "place": "Carteles de “Yard Sale!”",
+    "area": "Port Gellhorn · Kelly County",
+    "seed": 67
+   }
+  },
+  {
+   "text": "Ve de día. Si no está, vuelve otro día.",
+   "caption": "VE DE DÍA",
+   "tags": [
+    "driving",
+    "nature"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Se llama Genuine Cowboy Hat y cuesta muy poco.",
+   "caption": "GENUINE\nCOWBOY HAT",
+   "tags": [
+    "chars",
+    "shop"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "🤠 PREMIO",
+    "title": "El sombrero de Red Dead",
+    "items": [
+     "Genuine Cowboy Hat",
+     "En el sofá, con una funda de guitarra",
+     "Lo pueden llevar Jason y Lucia"
+    ]
+   }
+  },
+  {
+   "text": "¿Se lo pones a Jason o a Lucia?",
+   "caption": "¿JASON O\nLUCIA?",
+   "tags": [
+    "chars",
+    "beach"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-13_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "DINERO FÁCIL #8\nJOYERÍA = x2",
+ "lines": [
+  {
+   "text": "Dinero fácil ocho: la joyería paga el doble que un empeño.",
+   "caption": "",
+   "tags": [
+    "robbery",
+    "shop"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Capítulo tres: Mapa, Robos, Smash and Grab.",
+   "caption": "MAPA → ROBOS\n→ SMASH 'N' GRAB",
+   "tags": [
+    "map",
+    "city"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "steps",
+    "pill": "🎮 CÓMO SE HACE",
+    "title": "Elige el robo que más paga",
+    "steps": [
+     "Abre el [MAPA]",
+     "Entra en Robos",
+     "Smash 'n' Grabs",
+     "Elige una joyería"
+    ]
+   }
+  },
+  {
+   "text": "Empeño, hasta doce mil. Joyería, hasta veinticinco mil.",
+   "caption": "EMPEÑO 12.000 $\nJOYERÍA 25.000 $",
+   "tags": [
+    "money",
+    "interior"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "versus",
+    "pill": "💎 BOTÍN MÁXIMO",
+    "title": "Empeño vs joyería",
+    "items": [
+     {
+      "label": "Empeño",
+      "v": 12000,
+      "unit": " $"
+     },
+     {
+      "label": "Joyería",
+      "v": 25000,
+      "unit": " $"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Y abre la caja fuerte de atrás.",
+   "caption": "ABRE LA CAJA\nFUERTE",
+   "tags": [
+    "doors",
+    "alarm"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Joyería o banco? Comenta PARTE 9.",
+   "caption": "¿JOYERÍA O\nBANCO?",
+   "tags": [
+    "action",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

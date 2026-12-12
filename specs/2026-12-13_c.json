@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-13_c",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "EL ARMA SECRETA\nDE SCARFACE",
+ "lines": [
+  {
+   "text": "El arma de Scarface está escondida en un motel.",
+   "caption": "",
+   "tags": [
+    "action",
+    "nightlife"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Sunlite Motel, Ocean Beach, de doce a una.",
+   "caption": "DE 12:00\nA 13:00",
+   "tags": [
+    "beach",
+    "buildings"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 DÓNDE",
+    "title": "Sunlite Motel",
+    "place": "Primera puerta de arriba, a la derecha",
+    "area": "Ocean Beach · Vice City",
+    "seed": 61
+   }
+  },
+  {
+   "text": "Ve solo, sin pareja, y sube a la primera puerta.",
+   "caption": "VE SOLO,\nSIN PAREJA",
+   "tags": [
+    "chars",
+    "street"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Dentro: dinero y la Little Friend, un subfusil único.",
+   "caption": "SUBFUSIL\nLITTLE FRIEND",
+   "tags": [
+    "interior",
+    "dark"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "🎁 PREMIO",
+    "title": "Lo que hay dentro",
+    "items": [
+     "Subfusil Little Friend W-10",
+     "Dinero en la mesa",
+     "Solo hay una oportunidad"
+    ]
+   }
+  },
+  {
+   "text": "¿Subfusil o escopeta?",
+   "caption": "¿SUBFUSIL O\nESCOPETA?",
+   "tags": [
+    "action",
+    "police"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
