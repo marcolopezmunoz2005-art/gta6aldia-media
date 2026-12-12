@@ -379,3 +379,13 @@ YouTube subido el 11/12 a las 09:0x con publishAt 12:00 · 16:00 · 20:00 (vidIQ
 Borradores creados el 11/12 a las 23:5x. Sin cierre, 15,4–17,5 s, 1–2 tarjetas por vídeo. Voz: 220 + 220 + 218 + 207 = 865 caracteres.
 Render con --seed 202612. URLs de los tráileres renovadas el 11/12 (válidas hasta el 18/12 22:15 UTC). vidIQ: 0 créditos (se renuevan el 18/12).
 YouTube: 3/3 subidas gastadas el 11/12 (08:02 UTC, día de Los Ángeles del 11/12) → si Marco elige antes de las 09:00 del 12/12, TikTok e IG en el momento y YouTube a las 09:02.
+
+Elegidos por Marco el 12/12 a las 14:2x: "1, 2, 3" con horas suyas 14:30 · 17:30 · 20:30 → Dinero fácil #7 (bancos) · Cheetah de 1010 · a quién vender un auto robado.
+No elegido (queda como borrador sin hora): 2026-12-12_d · gorras de Mario y Luigi · 189f4fc1-b44c-48b7-8d41-e49216a90ccb.
+Publicado en vidIQ el 12/12 a las 14:2x: TikTok e IG programados; YouTube subido a la vez con publishAt (3/3 subidas del 12/12 gastadas; se reinicia el 13/12 a las 09:00). Aviso "too_close" en el de las 14:30 (por borradores viejos sin publicar); se mantiene la hora de Marco.
+
+| Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
+|---|---|---|---|---|---|---|
+| 2026-12-12 | 14:30 | Dinero fácil en GTA 6 #7: un BANCO te da 200.000 $ | dinero (serie #7): cámaras acorazadas; CTA "PARTE 8" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=ZoGE5BiUr08 (TikTok/IG a su hora) | 5a3c6da5-92a4-4d6f-b273-aa4c41617141 |
+| 2026-12-12 | 17:30 | GTA 6: deportivo GRATIS y garaje con el código 1010 | coches/recompensa: Cheetah de 1010 (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=3hHIAF_NeV4 (TikTok/IG a su hora) | 9c163c57-7d19-479f-bf7a-337b26d5e373 |
+| 2026-12-12 | 20:30 | GTA 6: ¿a quién VENDES un auto robado? Uno paga 4.000 $ | coches/dinero (versus): Moses vs Pay 'n' Spray (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=Bn1EYwYNAZM (TikTok/IG a su hora) | cc893b21-4abd-4ed1-8cac-8f95de953b11 |
