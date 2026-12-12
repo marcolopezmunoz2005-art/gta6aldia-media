@@ -389,3 +389,15 @@ Publicado en vidIQ el 12/12 a las 14:2x: TikTok e IG programados; YouTube subido
 | 2026-12-12 | 14:30 | Dinero fácil en GTA 6 #7: un BANCO te da 200.000 $ | dinero (serie #7): cámaras acorazadas; CTA "PARTE 8" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=ZoGE5BiUr08 (TikTok/IG a su hora) | 5a3c6da5-92a4-4d6f-b273-aa4c41617141 |
 | 2026-12-12 | 17:30 | GTA 6: deportivo GRATIS y garaje con el código 1010 | coches/recompensa: Cheetah de 1010 (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=3hHIAF_NeV4 (TikTok/IG a su hora) | 9c163c57-7d19-479f-bf7a-337b26d5e373 |
 | 2026-12-12 | 20:30 | GTA 6: ¿a quién VENDES un auto robado? Uno paga 4.000 $ | coches/dinero (versus): Moses vs Pay 'n' Spray (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=Bn1EYwYNAZM (TikTok/IG a su hora) | cc893b21-4abd-4ed1-8cac-8f95de953b11 |
+
+### Candidatos del 13/12 (horas 12:00 · 15:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-13_a | dinero (serie "Dinero fácil #8"): joyería hasta 25.000 $ vs empeño 12.000 $, Mapa > Robos > Smash 'n' Grabs, caja fuerte; CTA "Comenta PARTE 9" | Antonio | 12:00 | f2ed8ce0-968a-42f4-b768-b4c7848acef7 |
+| 2 | 2026-12-13_b | coches/recompensa: Growler rosa gratis + garaje (portátil de Bayside, MuffinsQueen15, código 92665, La Perle) | Francisco | 15:00 | 4bde930b-7e47-4355-94a1-3db94daa0208 |
+| 3 | 2026-12-13_c | secreto con recompensa: arma de Scarface, Little Friend W-10 + dinero (Sunlite Motel, 12:00–13:00, solo) | Antonio | 20:00 | c4c33725-979d-433e-b5c0-4f3051769c39 |
+| 4 | 2026-12-13_d | easter egg con recompensa: sombrero de Arthur Morgan (mercadillo del sur de Port Gellhorn) | Francisco | sin hora | 1f8868c0-f996-46c8-9a01-496772ee9f3d |
+
+Borradores creados el 12/12 a las 23:3x. Sin cierre, 14,1–19,0 s, 1–2 tarjetas por vídeo. Voz: 221 + 217 + 211 + 206 = 855 caracteres.
+Render con --seed 202612. URLs de los tráileres válidas hasta el 18/12 22:15 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
+YouTube: 3/3 subidas gastadas el 12/12 (13:25 UTC, día de Los Ángeles del 12/12) → si Marco elige antes de las 09:00 del 13/12, TikTok e IG en el momento y YouTube a las 09:02.

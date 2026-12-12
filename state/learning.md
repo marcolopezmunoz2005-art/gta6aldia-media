@@ -223,3 +223,13 @@
 - Variable: sigue la VOZ (prorrogada). Antonio en 12/12_a y _c; Francisco en _b y _d. Fijo: sin cierre, 15,4–17,5 s, 1–2 tarjetas, pregunta de elegir entre dos.
 - Sin noticia oficial nueva (último parche: 08/12). Temas nuevos: Dinero fácil #7 bancos (CTA "Comenta PARTE 8", responde al "PARTE 7" del 11/12), Cheetah gratis de 1010 (coche + garaje), a quién vender un auto robado (versus Moses / Pay 'n' Spray), gorras de Mario y Luigi (easter egg).
 - Editor: vetado L_27 ("skip": true): beso/abrazo en primer plano que volvió a salir en _d. Tarjeta "reward": card.html ahora reduce la letra según la longitud (con "hasta 200.000 $" el "$" bajaba a otra línea) y para no poner "+" usar "prefix": " ". Render con --seed 202612 (orden a, b, c, d; d y a re-renderizados restaurando sus planos en usage.json). 4 planos repetidos entre vídeos (L_28, T_15, T_02, L_17). Voz del día: 220 + 220 + 218 + 207 = 865 caracteres.
+
+## Lectura del 12/12 23:1x (SIN métricas nuevas)
+- vidIQ: 0 créditos (se renuevan el 18/12) → no se leen IG, TikTok ni YouTube. Repo privado: sigue sin carpeta metricas/ (solo la clave).
+- vidIQ confirma que los 3 elegidos del 12/12 (bancos 14:30, Cheetah 17:30, vender auto robado 20:30) salieron bien en las 3 plataformas. 4 días seguidos publicando (09–12/12). Marco volvió a elegir 1, 2 y 3 (con horas suyas: 14:30 · 17:30 · 20:30).
+
+## Prueba de hoy (13/12, horas propuestas 12:00 · 15:00 · 20:00)
+- Variable: sigue la VOZ (prorrogada). Antonio en 13/12_a y _c; Francisco en _b y _d. Fijo: sin cierre, 14–19 s, 1–2 tarjetas, pregunta de elegir entre dos.
+- Sin noticia oficial nueva (último parche: 08/12). Temas nuevos: Dinero fácil #8 joyerías vs empeños (responde al "¿Banco o joyería? PARTE 8" del 12/12; CTA "PARTE 9"), Growler gratis con garaje (contraseña del portátil), arma de Scarface (Sunlite Motel), sombrero de Arthur Morgan.
+- Descartado el "reloj de 2 millones" del yate de Belpoint: no se puede vender (gancho engañoso).
+- Editor: render con --seed 202612 en orden a, b, c, d. card.html convierte los paréntesis en botón también en las listas ("(subfusil)") → usar comas o reordenar. Con 4 vídeos de 11–15 planos el catálogo se agota: 10 planos repetidos, casi todos entre _d y _b/_c (d va 4.º). Hace falta más metraje (clips propios de Marco o un tercer tráiler) para dejar de repetir. Voz del día: 221 + 217 + 211 + 206 = 855 caracteres.
