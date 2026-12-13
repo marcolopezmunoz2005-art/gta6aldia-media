@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-14_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "20.000 $ GRATIS\nEN EL CAPÍTULO 1",
+ "lines": [
+  {
+   "text": "Esta fábrica de peluches esconde veinte mil dólares.",
+   "caption": "",
+   "tags": [
+    "money",
+    "interior"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Almacén rojo Apollo, al este de Hamlet.",
+   "caption": "ALMACÉN ROJO\nAL ESTE DE HAMLET",
+   "tags": [
+    "buildings",
+    "highway"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 DÓNDE",
+    "title": "Almacén Apollo Aggregates",
+    "place": "Puerta gris lateral: Forzar",
+    "area": "Al este de Hamlet · Vice-Dale",
+    "seed": 71
+   }
+  },
+  {
+   "text": "Fuerza la puerta gris: billetes, mercancía y armas.",
+   "caption": "BILLETES, MERCANCÍA\nY ARMAS",
+   "tags": [
+    "robbery",
+    "doors"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "La tarjeta de la caja fuerte vale seis mil.",
+   "caption": "TARJETA:\n6.000 $",
+   "tags": [
+    "dark",
+    "alarm"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "reward",
+    "pill": "💰 PRIMERA VISITA",
+    "title": "Todo vendido",
+    "value": 20400,
+    "prefix": "unos ",
+    "sub": "tarjeta + billetes + mercancía"
+   }
+  },
+  {
+   "text": "¿Vas ya o esperas al capítulo dos?",
+   "caption": "¿YA O EN EL\nCAPÍTULO 2?",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

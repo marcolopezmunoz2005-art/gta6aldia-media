@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-14_b",
+ "voice_id": "EK54is7sa3aPFLD9BwCC",
+ "hook": "LANZACOHETES\nGRATIS · CAPÍTULO 1",
+ "lines": [
+  {
+   "text": "Un lanzacohetes gratis desde el capítulo uno.",
+   "caption": "",
+   "tags": [
+    "explosion",
+    "action"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Ve al suroeste de la galería de tiro Griffin.",
+   "caption": "SUROESTE DE LA\nGALERÍA GRIFFIN",
+   "tags": [
+    "nature",
+    "driving"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 DÓNDE",
+    "title": "Depósito de vehículos",
+    "place": "Caravana llena de antenas",
+    "area": "Suroeste de Griffin · Vice City",
+    "seed": 83
+   }
+  },
+  {
+   "text": "Busca la caravana llena de antenas y entra.",
+   "caption": "CARAVANA CON\nANTENAS",
+   "tags": [
+    "cars",
+    "street"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Abre la trampilla: búnker con lanzacohetes y cuatro cohetes.",
+   "caption": "BÚNKER\nSECRETO",
+   "tags": [
+    "dark",
+    "interior"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "🎁 PREMIO",
+    "title": "Lo que hay en el búnker",
+    "items": [
+     "Lanzacohetes H-AT",
+     "4 cohetes",
+     "Subfusil único Type 9",
+     "Granadas"
+    ]
+   }
+  },
+  {
+   "text": "¿Lanzacohetes o subfusil?",
+   "caption": "¿LANZACOHETES\nO SUBFUSIL?",
+   "tags": [
+    "police",
+    "action"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
