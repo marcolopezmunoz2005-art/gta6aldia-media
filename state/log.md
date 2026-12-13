@@ -401,3 +401,16 @@ Publicado en vidIQ el 12/12 a las 14:2x: TikTok e IG programados; YouTube subido
 Borradores creados el 12/12 a las 23:3x. Sin cierre, 14,1–19,0 s, 1–2 tarjetas por vídeo. Voz: 221 + 217 + 211 + 206 = 855 caracteres.
 Render con --seed 202612. URLs de los tráileres válidas hasta el 18/12 22:15 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
 YouTube: 3/3 subidas gastadas el 12/12 (13:25 UTC, día de Los Ángeles del 12/12) → si Marco elige antes de las 09:00 del 13/12, TikTok e IG en el momento y YouTube a las 09:02.
+
+13/12: Marco no eligió los candidatos del 13/12 → no se publicó nada. Los 4 borradores siguen en vidIQ (c y d con horas ya pasadas; a y b se reutilizan para el 14/12).
+
+### Candidatos del 14/12 (horas 12:00 · 15:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-14_a | dinero/secreto: fábrica de peluches (almacén Apollo Aggregates, al este de Hamlet), puerta gris, billetes + mercancía + armas + tarjeta de 6.000 $, unos 20.400 $ desde el cap. 1 | Antonio | 12:00 | 5aa1b086-5a75-4cbd-80d4-b2f704a08baa |
+| 2 | 2026-12-13_a | dinero (serie "Dinero fácil #8"): joyería hasta 25.000 $ vs empeño 12.000 $; CTA "Comenta PARTE 9" (reutilizado del 13/12) | Antonio | 15:00 | f2ed8ce0-968a-42f4-b768-b4c7848acef7 |
+| 3 | 2026-12-14_b | secreto con recompensa: lanzacohetes H-AT gratis en el búnker de la caravana con antenas (suroeste de la galería Griffin), cap. 1 | Francisco | 20:00 | ed25f0d7-6a27-4dd5-a85d-61e2a2a6ed75 |
+| 4 | 2026-12-13_b | coches/recompensa: Growler rosa gratis + garaje (reutilizado del 13/12) | Francisco | sin hora | 4bde930b-7e47-4355-94a1-3db94daa0208 |
+
+Borradores listos el 13/12 a las 23:4x. Voz nueva: 223 + 222 = 445 caracteres (los reutilizados no gastan). URLs de los tráileres renovadas el 13/12 (válidas hasta el 20/12 22:17 UTC). vidIQ: 0 créditos (se renuevan el 18/12).
+YouTube: 0/3 subidas gastadas el 13/12 (día de Los Ángeles) → si Marco elige antes de las 09:00 del 14/12, YouTube se puede subir al momento con publishAt.

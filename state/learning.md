@@ -233,3 +233,15 @@
 - Sin noticia oficial nueva (último parche: 08/12). Temas nuevos: Dinero fácil #8 joyerías vs empeños (responde al "¿Banco o joyería? PARTE 8" del 12/12; CTA "PARTE 9"), Growler gratis con garaje (contraseña del portátil), arma de Scarface (Sunlite Motel), sombrero de Arthur Morgan.
 - Descartado el "reloj de 2 millones" del yate de Belpoint: no se puede vender (gancho engañoso).
 - Editor: render con --seed 202612 en orden a, b, c, d. card.html convierte los paréntesis en botón también en las listas ("(subfusil)") → usar comas o reordenar. Con 4 vídeos de 11–15 planos el catálogo se agota: 10 planos repetidos, casi todos entre _d y _b/_c (d va 4.º). Hace falta más metraje (clips propios de Marco o un tercer tráiler) para dejar de repetir. Voz del día: 221 + 217 + 211 + 206 = 855 caracteres.
+
+## Lectura del 13/12 23:1x (SIN métricas nuevas)
+- vidIQ: 0 créditos (se renuevan el 18/12) → no se leen IG, TikTok ni YouTube. Repo privado: sigue sin carpeta metricas/ (solo la clave).
+- Marco NO eligió los candidatos del 13/12: el 13/12 no salió nada (tercer día sin publicar, tras el 07 y el 08/12). vidIQ confirma que los 3 del 12/12 (bancos 14:30, Cheetah 17:30, vender auto 20:30) salieron bien en las 3 plataformas.
+- Las URLs firmadas de los tráileres daban 403 (SignatureDoesNotMatch) el 13/12 aunque "caducaban" el 18/12 → renovadas con vidiq_video_upload (uploadId), ahora hasta el 20/12 22:17 UTC. Si vuelve a dar 403 antes de tiempo: renovarlas igual.
+
+## Prueba de hoy (14/12, horas propuestas 12:00 · 15:00 · 20:00)
+- Variable: sigue la VOZ (prorrogada). Nuevos: 14/12_a Antonio, 14/12_b Francisco; reutilizados del 13/12 (nunca publicados): 13/12_a Antonio, 13/12_b Francisco. Fijo: sin cierre, 14,6–19 s, 1–2 tarjetas, pregunta de elegir entre dos.
+- Como el 13/12 no salió nada, se reutilizan sin re-renderizar (0 caracteres) los dos mejores del 13/12: Dinero fácil #8 (responde al "PARTE 8" del 12/12) y el Growler. Solo 2 vídeos nuevos → voz del día 223 + 222 = 445 caracteres.
+- Orden: 1 fábrica de peluches, 20.000 $ en el cap. 1 (nuevo) · 2 Dinero fácil #8 joyerías (13/12_a) · 3 lanzacohetes gratis en el búnker de la caravana (nuevo) · 4 Growler gratis (13/12_b, sin hora).
+- OJO fábrica de peluches: es el mismo almacén del "bucle de dinero infinito" (exploit, NO publicar). El vídeo solo cuenta el botín de la primera visita (contenido normal del juego), sin repetir ni recargar.
+- Editor: render a la primera con --seed 202612 (a, b); sin franjas ni textos cortados; la tarjeta "reward" con "prefix": "unos " cuenta hasta 20.400 $.
