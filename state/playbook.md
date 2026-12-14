@@ -12,11 +12,11 @@ Página fan sin cara de GTA 6. Todo en **español de España**. Zona horaria **E
 TikTok (elegido por Marco): privacyLevel PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true. YouTube: público, categoryId 20 (Gaming).
 
 ## Ritmo
-- 3 vídeos al día, elegidos por Marco entre **4 candidatos**. Horas por defecto **19:00 · 22:00 · 00:30** desde el 03/12 (ver "Horarios" en ROUTINE.md).
+- 3 vídeos al día, elegidos por Marco entre **4 candidatos**. Horas por defecto **12:00 · 16:00 · 20:00** desde el 15/12 (revisión semanal del 14/12: el mediodía rinde más en YouTube y TikTok; ver "Horarios" en ROUTINE.md).
 - Duración 14–20 s, **sin cierre** (final en bucle). Gancho visual + promesa en el primer segundo.
 
 ## Voz y presupuesto
-- Voz: ElevenLabs, Antonio (castellano), voice_id 9iaRiYAiGlZImkI1Ruyh, modelo eleven_multilingual_v2. Plan Starter de Marco: 30.000 caracteres/mes → 4 candidatos/día renderizados (~26.000) + margen.
+- Voz: ElevenLabs, Antonio (castellano), voice_id 9iaRiYAiGlZImkI1Ruyh, modelo eleven_multilingual_v2. **Siempre Antonio** (prueba de voz cerrada el 14/12: ganó por poco a Francisco). Plan Starter de Marco: 30.000 caracteres/mes → 4 candidatos/día renderizados (~26.000) + margen.
 - **Máximo 225 caracteres de voz por vídeo (4 vídeos ≈ 900/día).** Nunca más de 1.000 al día (el 25/11 hay dos tandas: excepción puntual).
 - vidIQ (plan gratis, 150 créditos/mes, se renuevan el 18): publicar e importar es gratis. No gastar créditos salvo para leer métricas de YouTube (5) cuando queden > 20.
 
@@ -61,13 +61,19 @@ Sin cierre se ve más: coche robado (sin cierre) 87 % visto vs 66–72 % con cie
    (protege del "contenido reutilizado" de YouTube) y explica mejor. Formato en pipeline/gfx/card.html. Ver specs de ejemplo.
 2. Gancho: beneficio concreto o pérdida ("te hace perder dinero", "lo que nadie te dice") + imagen fuerte en el segundo 0. Objetivo:
    **≥ 60 % "se quedaron viendo"** en YouTube. Nada de récords de ventas ni curiosidades sin beneficio.
-3. Prioridad de temas: dinero > coches > policía > listas "3 cosas que…" > secretos con recompensa > easter eggs. Noticias solo si son útiles (parches).
+3. Prioridad de temas: dinero > coches > policía > listas "3 cosas que…" > secretos con recompensa > easter eggs. Formato que más rinde (14/12): lista de errores/pérdidas. Noticias solo si son útiles (parches).
 4. Final en bucle: la última frase enlaza con la primera. Sin "SÍGUENOS".
 5. Series con número para crear hábito: "Secretos de GTA 6 #N", "Dinero fácil #N". Mismo gancho visual de la serie.
 6. Vocabulario neutro (la mayoría es de América): "auto/coche", "policía" (no "poli"), "dinero", evitar "mola", "chaval", "vale".
-7. Prueba de voz (03/12–09/12): alternar voz España (Antonio, 9iaRiYAiGlZImkI1Ruyh) y voz neutra latina (Francisco, EK54is7sa3aPFLD9BwCC)
-   con "voice_id" en el spec. Comparar "se quedaron viendo" y suscriptores por voz al final de la semana.
-8. Comentarios (0 en 28 posts): probar CTA concretos ("Comenta PARTE 2 y saco la siguiente") en 1 de cada 3 vídeos.
+7. ~~Prueba de voz~~ CERRADA el 14/12: gana Antonio (38 % vs 36 % retenido, +6 vs +4 suscriptores, TikTok 1.030 vs 806). Todos los vídeos con Antonio.
+8. ~~CTA "Comenta PARTE N"~~ retirado el 14/12 (0 comentarios en 30 Shorts). Última frase: pregunta de elegir entre dos, sin CTA.
+
+### Reglas de la revisión semanal del 14/12 (mandan sobre las de arriba si chocan)
+9. **Mínimo 1 vídeo al día con gancho de ERROR o PÉRDIDA en lista** ("3 errores que te hacen PERDER dinero": 1,8 K vistas, 49 % retenido, 4,8 h; el mejor del mes).
+10. **Sin numeración "Dinero fácil #N"** en gancho ni título (4 de 8 se ahogaron, < 500 vistas). El dinero sigue primero, con cifra concreta o pérdida en el gancho.
+11. **Sin ganchos "X GRATIS" de objetos** (armas, autos, lanzacohetes: 22–25 % retenido). Recompensa = cifra en $ o error que evitas.
+12. Prueba de la semana 15–21/12: primera tarjeta en la frase 3 o después en 2 de 4 candidatos (la regla 1 se mantiene: mínimo 1 tarjeta).
+13. "Se quedaron viendo" bajó de 42 % a 35 % en una semana: objetivo inmediato **≥ 45 %**.
 
 ### Vídeo largo semanal — EN PAUSA (Marco, 02/12: "lo dejamos en la recámara"; no subir hasta que lo pida)
 Recopilatorio de los Shorts de la semana en horizontal (pipeline/longform.py), 6–7 min, domingo 20:00, solo YouTube. Suma horas de vídeo

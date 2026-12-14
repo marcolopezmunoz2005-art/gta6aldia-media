@@ -32,12 +32,12 @@ archivo elevenlabs_key.txt (no copiarla nunca a ningún otro sitio, ni al repo p
 
 ## 4. Guiones y montaje (4 candidatos)
 - Seguir "Plan de crecimiento (02/12)" de state/playbook.md: cada spec lleva al menos una frase con "gfx" (tarjeta animada),
-  "outro" no se pone (por defecto sin cierre), y la semana del 03/12 al 09/12 se alterna "voice_id" (2 con Antonio, 2 con Francisco).
+  "outro" no se pone (por defecto sin cierre). Voz: siempre Antonio (prueba cerrada el 14/12). Aplicar también las reglas 9–13 del playbook (revisión semanal del 14/12).
   El render con tarjetas tarda ~1 min por vídeo (Chrome headless + Playwright, ya instalados).
 - Para cada vídeo, un spec en specs/AAAA-MM-DD_x.json (x = a, b, c, d; formato en pipeline/render.py): 4–5 frases,
   **≤ 225 caracteres de voz por vídeo (≈ 900 al día, ~26.000 al mes de 30.000)**. Se renderizan los 4 candidatos.
   Si se reactiva el recopilatorio semanal (sección 4b), el candidato 4 pasa a ir solo como guion para que cuadre el plan. frase 1 = gancho; captions cortas; tags del catálogo (pipeline/catalog.json).
-- Última frase = pregunta de ELEGIR ENTRE DOS ("¿Tú escondes el coche o huyes?"), no "¿cuál no sabías?" (0 comentarios en 15 posts).
+- Última frase = pregunta de ELEGIR ENTRE DOS ("¿Tú escondes el coche o huyes?"), no "¿cuál no sabías?" (0 comentarios en 15 posts). Sin "Comenta PARTE N" (retirado el 14/12).
 - Clips propios de Marco: si hay vídeos en /home/claude/gta6aldia-privado/clips/, usarlos antes que el tráiler (ver playbook).
 - Renderizar: python3 pipeline/render.py specs/X.json --key-file /home/claude/gta6aldia-privado/elevenlabs_key.txt --work /home/claude/work --usage state/usage.json --out videos/X.mp4
 - Revisar cada vídeo: sacar 8 fotogramas con ffmpeg y mirarlos (textos completos, sin franjas, sin rótulos de Rockstar).
@@ -50,7 +50,8 @@ archivo elevenlabs_key.txt (no copiarla nunca a ningún otro sitio, ni al repo p
 - Horas por defecto desde el 03/12: **19:00 · 22:00 · 00:30** (Marco pidió el 02/12 ajustar las horas a las métricas: el pico de
   la audiencia de YouTube es 22:00–02:00 hora de Madrid porque 2/3 están en América; 06:00–13:00 está muerto).
   Antes: 13:00 · 17:00 · 21:00 (decisión del 26/11).
-- Desde el 04/12 Marco eligió **12:00 · 15:00 · 20:00** ("las de 19:00 · 22:00 · 00:30 no han funcionado") y con esas eligió el 09/12: son las que se proponen ahora mientras él no diga otra cosa.
+- Desde el 15/12 se proponen **12:00 · 16:00 · 20:00** (revisión semanal del 14/12; son las que eligió Marco el 11/12 y el 14/12).
+- Antes: desde el 04/12 Marco eligió **12:00 · 15:00 · 20:00** ("las de 19:00 · 22:00 · 00:30 no han funcionado") y con esas eligió el 09/12: son las que se proponen ahora mientras él no diga otra cosa.
 - Excepción: si en el mensaje de disparo o en el chat se dan horas concretas, usar esas.
 - Marco decide las horas al elegir: las de arriba son la propuesta para los borradores. Si en su respuesta da horas, mandan las suyas.
   En el mensaje, después de la pregunta, añadir: "Si quieres otras horas, dímelas con los números."

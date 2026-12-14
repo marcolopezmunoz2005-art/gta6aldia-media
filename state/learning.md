@@ -245,3 +245,40 @@
 - Orden: 1 fábrica de peluches, 20.000 $ en el cap. 1 (nuevo) · 2 Dinero fácil #8 joyerías (13/12_a) · 3 lanzacohetes gratis en el búnker de la caravana (nuevo) · 4 Growler gratis (13/12_b, sin hora).
 - OJO fábrica de peluches: es el mismo almacén del "bucle de dinero infinito" (exploit, NO publicar). El vídeo solo cuenta el botín de la primera visita (contenido normal del juego), sin repetir ni recargar.
 - Editor: render a la primera con --seed 202612 (a, b); sin franjas ni textos cortados; la tarjeta "reward" con "prefix": "unos " cuenta hasta 20.400 $.
+
+## Semana 14/12 (revisión semanal, leído el 14/12 a las 20:15 en YouTube Studio + perfiles públicos de TikTok e IG)
+Fuentes: YouTube Studio con sesión (canal, Shorts por vídeo, Audiencia, Ingresos). TikTok Studio e Instagram SIN sesión en el navegador integrado → solo vistas públicas de los perfiles (sin likes, compartidos ni % visto). Números por vídeo en scoreboard.csv (nota "revisión semanal 14/12").
+- YouTube 7 días (07–13/12): 14,2 K vistas, 24,6 h, +7 suscriptores. 28 días: 52,0 K vistas, 101,7 h, +24. Total: **24 suscriptores** (faltan 976 para 1.000). Horas válidas de vídeo largo: **0 de 4.000** (recopilatorio en pausa). Vistas válidas de Shorts (90 días, dato del 09/12): 17 K. 99 % de espectadores nuevos; 0 comentarios en los 30 Shorts.
+- "Se quedaron viendo" del canal (28 días): 41,5 %. Por semana (sin los ahogados): 42 % (02–06/12) → **35 % (09–12/12)**. Va a peor.
+- TikTok: 111 seguidores, 4.225 me gusta. IG: 532 seguidores (eran 544 el 24/11) y 128–167 vistas por reel, plano.
+- Países (28 días): México 22,7 %, EE. UU. 18,2 %, Argentina 10,1 %, España 7,6 %, Colombia 6 %. 25–34 años 40 %, hombres 68,5 %, TV 30 %.
+
+### Ganan
+- **"3 errores que te hacen PERDER dinero" (09/12, lista + pérdida, Antonio)**: 1.818 vistas, 49 % se quedaron, 4,8 h (el doble que cualquier otro) y +1 suscriptor. Es el único Short del mes que pasa de 1,4 K. TikTok 1.008.
+- Otros con ≥ 44 % retenido: Dinero fácil #3 "a quién VENDER tu botín" (50,6 %, 1.354), piloto automático (50,6 %), loro (46,4 %), cuchillo maldito (44,3 %), 3 cosas que PIERDES en el cap. 1 (44 %). Gancho de pérdida/error (sin los ahogados): 1.407 vistas y 45 % de media, lo mejor de la semana.
+- TikTok: galería de tiro "5 $ = más Focus" 1.852 (el mejor de TikTok aunque en YouTube retiene solo 28,7 %), vender auto robado 1.102, cangrejo 1.098, fábrica de peluches 1.083 en solo 8 h.
+- Franja 12:00–15:00: 1.242 vistas YT y 1.235 en TikTok de media, por delante de 20:00–22:00 (1.154 / 793) y 16:00–19:00 (1.013 / 782).
+
+### Pierden
+- **6 Shorts "ahogados" (< 500 vistas; el feed no los empujó)**: rastreador "no frenes" 99 (16 % retenido), Final Flush 81, derbi (Dinero fácil #4) 182 (16 %), Dinero fácil #1 469, #2 469 y ovni 487. **4 de los 8 "Dinero fácil #N"** están entre ellos: la serie hace 793 vistas de media frente a ~1.100 del resto.
+- Gancho "OBJETO GRATIS" (armas en patrullas 23,7 %, deportivo Cheetah 24,5 %, lanzacohetes 22,2 % a la 1.ª hora) y Dinero fácil #6 (28,6 %), #8 joyería (26,7 % a 4 h), color de la X (28,9 %): los peores en retención.
+- Comentarios: 0 en YouTube también con "Comenta PARTE N". El CTA no funciona.
+- Instagram no crece (pierde 12 seguidores en 3 semanas).
+
+### Prueba de voz (03–12/12) — CERRADA
+- Sin ahogados: **Antonio** 1.195 vistas, 38,2 % retenido, +6 suscriptores, TikTok 1.030 de media (n = 8) vs **Francisco** 1.156, 35,8 %, +4, TikTok 806 (n = 11). Con ahogados gana Francisco en vistas (casi todos los ahogados eran de Antonio, pero por la serie #N y las horas del 03/12, no por la voz).
+- Ganador: **Antonio**, por poco (más retención, más suscriptores y +28 % en TikTok). Diferencia pequeña: la voz no es lo que decide; el gancho sí.
+
+### Con / sin tarjeta animada
+- Sin tarjeta (02/12, con cierre): 48,5 % (n = 2). Tarjeta en la frase 2: 35,9 % (n = 14). Tarjeta en la frase 3 o más tarde: 39,4 % (n = 5). Pocos datos, pero apunta a que una tarjeta a los ~3 s corta el gancho.
+
+### Horas
+- Audiencia de YouTube (Madrid): pico 22:00–01:00 todos los días; sábado y domingo también 18:00–22:00; muerto 07:00–12:00. Pero los Shorts que salen a las 12:00–15:00 rinden más (el feed los reparte durante horas y TikTok premia el mediodía).
+- **Horas recomendadas: 12:00 · 16:00 · 20:00** (las que eligió Marco el 11/12 y el 14/12).
+
+### Reglas nuevas (semana del 15/12 al 21/12)
+1. **Al menos 1 vídeo al día con gancho de ERROR o PÉRDIDA en formato lista** ("3 errores que…", "3 cosas que pierdes si…"): es el único formato que rompe el techo de 1,2 K.
+2. **Se acaba la numeración "Dinero fácil #N" en gancho y título** (4 de 8 ahogados). El dinero sigue siendo el tema n.º 1, pero con cifra concreta o pérdida en el gancho ("Un jabalí = 2.500 $", "Vendes mal tu botín"). Se quita también el CTA "Comenta PARTE N" (0 comentarios).
+3. **Nada de ganchos "X GRATIS" de objetos** (armas, autos, lanzacohetes: 22–25 % retenido). Si hay recompensa, el gancho dice cuánto dinero vale o qué error evitas.
+4. **Voz: Antonio en todos los vídeos** (prueba cerrada). Sin "voice_id" de Francisco.
+5. **Prueba de la semana (una sola variable): la primera tarjeta animada va en la frase 3 o después** en 2 de los 4 candidatos, y en la frase 2 en los otros 2. Comparar "se quedaron viendo" en la revisión del 21/12.
