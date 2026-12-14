@@ -424,3 +424,15 @@ Publicado en vidIQ el 14/12 a las 11:2x: TikTok e IG programados; YouTube subido
 | 2026-12-14 | 12:00 | GTA 6: esta FÁBRICA DE PELUCHES esconde 20.000 $ | dinero/secreto: Apollo Aggregates, primera visita (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=QJaSDQf9-sE (TikTok/IG a su hora) | 5aa1b086-5a75-4cbd-80d4-b2f704a08baa |
 | 2026-12-14 | 16:00 | Dinero fácil en GTA 6 #8: una JOYERÍA paga el doble | dinero (serie #8): joyerías vs empeños; CTA "PARTE 9" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=iQJpG7IicQI (TikTok/IG a su hora) | f2ed8ce0-968a-42f4-b768-b4c7848acef7 |
 | 2026-12-14 | 20:00 | GTA 6: LANZACOHETES GRATIS en un búnker secreto | secreto con recompensa: caravana con antenas, H-AT (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=pu00-aUaQzg (TikTok/IG a su hora) | ed25f0d7-6a27-4dd5-a85d-61e2a2a6ed75 |
+
+### Candidatos del 15/12 (horas 12:00 · 16:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-15_a | lista de errores/pérdida: 3 errores que te hacen perderlo todo (dinero encima → cajero; bolsas de botín → véndelas antes; armas recogidas → usa las compradas); tarjeta en la frase 4 | Antonio | 12:00 | 2794696b-a2a6-4493-ae51-1edea7a23515 |
+| 2 | 2026-12-15_b | dinero/secreto: cabaña Evergreen del lago Tallaloko, cap. 2 + 2 correos, código 7304, joyas de 67.200 $ (Yasmani); tarjeta en la frase 2 | Antonio | 16:00 | 666702e0-a7ab-4d55-b613-720638b77518 |
+| 3 | 2026-12-15_c | dinero/secreto: motel Manatee (Kingfishers), tigre suelto, caja sin código > 1.000 $ + rifle, cap. 1; tarjeta en la frase 2 | Antonio | 20:00 | 214c1494-bb49-4428-9220-8313fdcdd9e3 |
+| 4 | 2026-12-15_d | noticia útil: Xbox suspendió por error por un logro del cap. 2; Microsoft lo arregla (14/12); tarjeta en la frase 3 | Antonio | sin hora | 00becaf7-29c0-4882-8ff0-01700708a7f9 |
+
+Borradores creados el 14/12 a las 23:3x. Sin cierre, 14,2–17,3 s, 1–2 tarjetas por vídeo. Voz: 218 + 217 + 211 + 220 = 866 caracteres.
+Render con --seed 202612. URLs de los tráileres válidas hasta el 20/12 22:17 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
+YouTube: 3/3 subidas gastadas el 14/12 (10:19 UTC, día de Los Ángeles del 14/12) → si Marco elige antes de las 09:00 del 15/12, TikTok e IG en el momento y YouTube a las 09:02.

@@ -282,3 +282,16 @@ Fuentes: YouTube Studio con sesión (canal, Shorts por vídeo, Audiencia, Ingres
 3. **Nada de ganchos "X GRATIS" de objetos** (armas, autos, lanzacohetes: 22–25 % retenido). Si hay recompensa, el gancho dice cuánto dinero vale o qué error evitas.
 4. **Voz: Antonio en todos los vídeos** (prueba cerrada). Sin "voice_id" de Francisco.
 5. **Prueba de la semana (una sola variable): la primera tarjeta animada va en la frase 3 o después** en 2 de los 4 candidatos, y en la frase 2 en los otros 2. Comparar "se quedaron viendo" en la revisión del 21/12.
+
+## Lectura del 14/12 23:1x (sin métricas nuevas: la revisión semanal se hizo a las 20:15)
+- vidIQ: 0 créditos (se renuevan el 18/12). Repo privado: sigue sin carpeta metricas/ (solo la clave). URLs de los tráileres OK (206).
+- vidIQ confirma que los 3 elegidos del 14/12 (fábrica de peluches 12:00, Dinero fácil #8 16:00, lanzacohetes 20:00) salieron bien en las 3 plataformas.
+- Dato a 4 h ya visto en la revisión: Dinero fácil #8 (joyería) 26,7 % retenido y el lanzacohetes 22,2 % a la 1.ª hora → confirma las reglas 10 y 11 (sin "#N", sin "X GRATIS").
+- Detalle del mejor vídeo del mes (09/12_a, 3 errores): el gancho iba solo en el rótulo ("hook") con la frase 1 sin caption, y la tarjeta en la frase 4. Se copia ese esquema en 15/12_a.
+
+## Prueba de hoy (15/12, horas propuestas 12:00 · 16:00 · 20:00) — semana de la tarjeta tardía
+- Variable: posición de la primera tarjeta. Tarjeta en la frase 3 o después: 15/12_a (lista, frase 4) y 15/12_d (alerta, frase 3). Tarjeta en la frase 2: 15/12_b (mapa) y 15/12_c (mapa). Fijo: voz Antonio, sin cierre, 14–17,3 s, pregunta de elegir entre dos, sin "#N" ni "X GRATIS".
+- Sin parche nuevo (último: 08/12). Noticia oficial útil: Microsoft admite que suspendió por error a jugadores de Xbox por un logro (14/12).
+- Orden: 1 "3 errores que te hacen perderlo todo" (regla 9) · 2 cabaña de Tallaloko, 67.200 $ con el código 7304 · 3 motel Manatee, un tigre vigila el dinero · 4 suspensiones de Xbox (noticia, sin hora).
+- Editor: render a la primera con --seed 202612 (a, b, c, d); sin franjas ni textos cortados. 7 planos repetidos entre vídeos (T_08, L_10, L_28, L_21, T_27, T_20, T_23; casi todos en d). Voz del día: 218 + 217 + 211 + 220 = 866 caracteres.
+- Pendiente para otro día (datos ya con fuentes en facts.md #113): caja fuerte 6969 de La Cascara (~6.000 $, 1 fuente para la cifra).
