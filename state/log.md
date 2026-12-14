@@ -414,3 +414,13 @@ YouTube: 3/3 subidas gastadas el 12/12 (13:25 UTC, día de Los Ángeles del 12/1
 
 Borradores listos el 13/12 a las 23:4x. Voz nueva: 223 + 222 = 445 caracteres (los reutilizados no gastan). URLs de los tráileres renovadas el 13/12 (válidas hasta el 20/12 22:17 UTC). vidIQ: 0 créditos (se renuevan el 18/12).
 YouTube: 0/3 subidas gastadas el 13/12 (día de Los Ángeles) → si Marco elige antes de las 09:00 del 14/12, YouTube se puede subir al momento con publishAt.
+
+Elegidos por Marco el 14/12 a las 11:1x: "1, 2, 3" con horas suyas 12:00 · 16:00 · 20:00 → fábrica de peluches · Dinero fácil #8 (joyerías) · lanzacohetes del búnker.
+No elegido (queda como borrador sin hora): 2026-12-13_b · Growler gratis · 4bde930b-7e47-4355-94a1-3db94daa0208.
+Publicado en vidIQ el 14/12 a las 11:2x: TikTok e IG programados; YouTube subido a la vez con publishAt (vidIQ había borrado el publishAt de YouTube en 1 y 3: se repuso). 3/3 subidas de YouTube del 14/12 gastadas (se reinicia el 15/12 a las 09:00).
+
+| Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
+|---|---|---|---|---|---|---|
+| 2026-12-14 | 12:00 | GTA 6: esta FÁBRICA DE PELUCHES esconde 20.000 $ | dinero/secreto: Apollo Aggregates, primera visita (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=QJaSDQf9-sE (TikTok/IG a su hora) | 5aa1b086-5a75-4cbd-80d4-b2f704a08baa |
+| 2026-12-14 | 16:00 | Dinero fácil en GTA 6 #8: una JOYERÍA paga el doble | dinero (serie #8): joyerías vs empeños; CTA "PARTE 9" (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=iQJpG7IicQI (TikTok/IG a su hora) | f2ed8ce0-968a-42f4-b768-b4c7848acef7 |
+| 2026-12-14 | 20:00 | GTA 6: LANZACOHETES GRATIS en un búnker secreto | secreto con recompensa: caravana con antenas, H-AT (voz Francisco) | TikTok, IG, YT | https://www.youtube.com/watch?v=pu00-aUaQzg (TikTok/IG a su hora) | ed25f0d7-6a27-4dd5-a85d-61e2a2a6ed75 |
