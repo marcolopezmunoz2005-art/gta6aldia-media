@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-15_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "3 ERRORES QUE TE\nHACEN PERDERLO TODO",
+ "lines": [
+  {
+   "text": "Tres errores que te hacen perderlo todo.",
+   "caption": "",
+   "tags": [
+    "robbery",
+    "money",
+    "action"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Uno: salir con el dinero encima. Si caes, se pierde.",
+   "caption": "1. INGRESA ANTES\nEN EL CAJERO",
+   "tags": [
+    "money",
+    "street",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Dos: huir con las bolsas. Si mueres, adiós.",
+   "caption": "2. VENDE LAS BOLSAS\nANTES DEL GOLPE",
+   "tags": [
+    "cars",
+    "police",
+    "driving"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Tres: usar armas recogidas. Solo vuelven las compradas.",
+   "caption": "3. USA LAS\nQUE COMPRAS",
+   "tags": [
+    "action",
+    "dark"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "❌ NO LO HAGAS",
+    "title": "Así lo pierdes todo",
+    "items": [
+     "Dinero encima: al cajero",
+     "Bolsas: véndelas antes",
+     "Armas: usa las compradas"
+    ]
+   }
+  },
+  {
+   "text": "¿Lo ingresas o te arriesgas?",
+   "caption": "¿CAJERO O\nTE ARRIESGAS?",
+   "tags": [
+    "chars",
+    "night"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

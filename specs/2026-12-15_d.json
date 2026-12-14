@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-15_d",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "¿BANEADO EN XBOX\nPOR GTA 6?",
+ "lines": [
+  {
+   "text": "¿Suspendido en Xbox por jugar a GTA 6?",
+   "caption": "",
+   "tags": [
+    "chars",
+    "interior",
+    "phone"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Un logro del capítulo dos tiene un nombre grosero.",
+   "caption": "UN LOGRO DEL\nCAPÍTULO 2",
+   "tags": [
+    "nightlife",
+    "city"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Se comparte solo y otros jugadores lo denuncian.",
+   "caption": "SE COMPARTE SOLO",
+   "tags": [
+    "alarm",
+    "police"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "alert",
+    "pill": "⚠️ XBOX",
+    "title": "El logro se publica solo y te pueden denunciar"
+   }
+  },
+  {
+   "text": "Microsoft dice que fue un error y ya lo arregla.",
+   "caption": "MICROSOFT:\nFUE UN ERROR",
+   "tags": [
+    "beach",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Lo compartes o lo pones en privado?",
+   "caption": "¿PÚBLICO O\nPRIVADO?",
+   "tags": [
+    "chars",
+    "sunset"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

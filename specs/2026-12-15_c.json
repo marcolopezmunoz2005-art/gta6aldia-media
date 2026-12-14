@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-15_c",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "UN TIGRE GUARDA\nESTE DINERO",
+ "lines": [
+  {
+   "text": "Un tigre suelto vigila este dinero.",
+   "caption": "",
+   "tags": [
+    "nature",
+    "dark",
+    "buildings"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Motel Manatee, al sur de Hamlet, capítulo uno.",
+   "caption": "MOTEL MANATEE\nSUR DE HAMLET",
+   "tags": [
+    "buildings",
+    "highway"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 DÓNDE",
+    "title": "Motel Manatee",
+    "place": "Escondite de los Kingfishers",
+    "area": "Sur de Hamlet · Mariana County",
+    "seed": 33
+   }
+  },
+  {
+   "text": "La caja fuerte no tiene código: más de mil dólares.",
+   "caption": "CAJA FUERTE:\nMÁS DE 1.000 $",
+   "tags": [
+    "money",
+    "interior"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Y un rifle de francotirador. Luego llega la banda.",
+   "caption": "+ RIFLE\n¡Y LLEGA LA BANDA!",
+   "tags": [
+    "action",
+    "cars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Disparas al tigre o esperas?",
+   "caption": "¿DISPARAS\nO ESPERAS?",
+   "tags": [
+    "chars",
+    "water"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

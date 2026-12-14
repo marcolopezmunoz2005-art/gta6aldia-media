@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-15_b",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "67.000 $ EN JOYAS\nTRAS UN CÓDIGO",
+ "lines": [
+  {
+   "text": "Esta cabaña esconde sesenta y siete mil dólares en joyas.",
+   "caption": "",
+   "tags": [
+    "money",
+    "interior",
+    "nature"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Cabaña Evergreen, al oeste del lago Tallaloko.",
+   "caption": "CABAÑA EVERGREEN\nLAGO TALLALOKO",
+   "tags": [
+    "water",
+    "nature"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "📍 DÓNDE",
+    "title": "Cabaña Evergreen",
+    "place": "Puerta del piso de arriba",
+    "area": "Lago Tallaloko · East Lummox",
+    "seed": 74
+   }
+  },
+  {
+   "text": "Acaba el capítulo dos y lee los dos correos.",
+   "caption": "CAPÍTULO 2\n+ LOS 2 CORREOS",
+   "tags": [
+    "phone",
+    "interior",
+    "chars"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Arriba, teclea siete, tres, cero, cuatro.",
+   "caption": "CÓDIGO:\n7304",
+   "tags": [
+    "doors",
+    "dark"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "reward",
+    "pill": "💎 CÓDIGO 7304",
+    "title": "Caja de joyas",
+    "value": 67200,
+    "prefix": " ",
+    "sub": "véndelas a Yasmani"
+   }
+  },
+  {
+   "text": "¿Las vendes ya o las guardas?",
+   "caption": "¿LAS VENDES\nO LAS GUARDAS?",
+   "tags": [
+    "chars",
+    "sunset"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
