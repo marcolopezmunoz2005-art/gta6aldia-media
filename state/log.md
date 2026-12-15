@@ -436,3 +436,13 @@ Publicado en vidIQ el 14/12 a las 11:2x: TikTok e IG programados; YouTube subido
 Borradores creados el 14/12 a las 23:3x. Sin cierre, 14,2–17,3 s, 1–2 tarjetas por vídeo. Voz: 218 + 217 + 211 + 220 = 866 caracteres.
 Render con --seed 202612. URLs de los tráileres válidas hasta el 20/12 22:17 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
 YouTube: 3/3 subidas gastadas el 14/12 (10:19 UTC, día de Los Ángeles del 14/12) → si Marco elige antes de las 09:00 del 15/12, TikTok e IG en el momento y YouTube a las 09:02.
+
+Elegidos por Marco el 15/12 a las 10:5x: "1, 2, 4" con horas 12:00 · 16:00 · 20:00 → 3 errores que te hacen perderlo todo · cabaña de Tallaloko · suspensiones de Xbox.
+No elegido (queda como borrador sin hora): 2026-12-15_c · motel del tigre · 214c1494-bb49-4428-9220-8313fdcdd9e3.
+Publicado en vidIQ el 15/12 a las 11:0x: TikTok e IG programados; YouTube subido a la vez con publishAt (vidIQ había vuelto a borrar el publishAt de YouTube en los 3: se repuso antes de publicar). 3/3 subidas de YouTube del 15/12 gastadas (se reinicia el 16/12 a las 09:00).
+
+| Fecha | Hora | Vídeo | Tema / gancho | Destinos | Enlaces | IDs vidIQ (postId) |
+|---|---|---|---|---|---|---|
+| 2026-12-15 | 12:00 | 3 errores que te hacen PERDERLO TODO en GTA 6 | lista de errores/pérdida; tarjeta en la frase 4 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=O4MPt_e0SKc (TikTok/IG a su hora) | 2794696b-a2a6-4493-ae51-1edea7a23515 |
+| 2026-12-15 | 16:00 | GTA 6: esta CABAÑA esconde 67.000 $ tras un código | dinero/secreto: Tallaloko, código 7304; tarjeta en la frase 2 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=6Oy2LB1GbNc (TikTok/IG a su hora) | 666702e0-a7ab-4d55-b613-720638b77518 |
+| 2026-12-15 | 20:00 | GTA 6: ¿SUSPENDIDO en Xbox por un logro? No es culpa tuya | noticia útil: Microsoft admite el error; tarjeta en la frase 3 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=g4arJ7NGOhg (TikTok/IG a su hora) | 00becaf7-29c0-4882-8ff0-01700708a7f9 |
