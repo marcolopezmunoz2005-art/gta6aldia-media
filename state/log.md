@@ -446,3 +446,15 @@ Publicado en vidIQ el 15/12 a las 11:0x: TikTok e IG programados; YouTube subido
 | 2026-12-15 | 12:00 | 3 errores que te hacen PERDERLO TODO en GTA 6 | lista de errores/pérdida; tarjeta en la frase 4 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=O4MPt_e0SKc (TikTok/IG a su hora) | 2794696b-a2a6-4493-ae51-1edea7a23515 |
 | 2026-12-15 | 16:00 | GTA 6: esta CABAÑA esconde 67.000 $ tras un código | dinero/secreto: Tallaloko, código 7304; tarjeta en la frase 2 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=6Oy2LB1GbNc (TikTok/IG a su hora) | 666702e0-a7ab-4d55-b613-720638b77518 |
 | 2026-12-15 | 20:00 | GTA 6: ¿SUSPENDIDO en Xbox por un logro? No es culpa tuya | noticia útil: Microsoft admite el error; tarjeta en la frase 3 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=g4arJ7NGOhg (TikTok/IG a su hora) | 00becaf7-29c0-4882-8ff0-01700708a7f9 |
+
+### Candidatos del 16/12 (horas 12:00 · 16:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-16_a | lista de errores/pérdida: 3 errores que te hacen perder tu auto (no registrarlo, bolsas en el maletero, pagar por recuperarlo); tarjeta en la frase 4 | Antonio | 12:00 | 2134de2a-32a8-412d-8cef-9adf42786de4 |
+| 2 | 2026-12-16_b | dinero (lista): 3 cartas doradas = 9.000 $ en el empeño sin perder progreso (Bitehouse, tanque de Beaumont, Riquezas Keys); tarjeta en la frase 2 | Antonio | 16:00 | 8e5a4e88-3e55-4896-86f4-1c75ae5f7209 |
+| 3 | 2026-12-16_c | secretos (lista): 3 códigos de cajas fuertes — Watson Bay 1819, La Cascara 6969, Kingpin 0300; tarjeta en la frase 2 | Antonio | 20:00 | 714d8faf-9d29-4ddc-86f8-8845e4519b54 |
+| 4 | 2026-12-16_d | pérdida: la factura del motel Starlet (900 $, collar de Lucia), antes de acabar el cap. 2; tarjeta en la frase 3 | Antonio | sin hora | 33b87c2e-9093-4d27-a24a-8354d728ee12 |
+
+Borradores creados el 15/12 a las 23:4x. Sin cierre, 17,6–20,4 s, 1–2 tarjetas por vídeo. Voz: 226 + 218 + 217 + 217 = 878 caracteres.
+Render con --seed 202612. URLs de los tráileres válidas hasta el 20/12 22:17 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
+YouTube: 3/3 subidas gastadas el 15/12 (09:58 UTC, día de Los Ángeles del 15/12) → si Marco elige antes de las 09:00 del 16/12, TikTok e IG en el momento y YouTube a las 09:02.

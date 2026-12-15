@@ -295,3 +295,13 @@ Fuentes: YouTube Studio con sesión (canal, Shorts por vídeo, Audiencia, Ingres
 - Orden: 1 "3 errores que te hacen perderlo todo" (regla 9) · 2 cabaña de Tallaloko, 67.200 $ con el código 7304 · 3 motel Manatee, un tigre vigila el dinero · 4 suspensiones de Xbox (noticia, sin hora).
 - Editor: render a la primera con --seed 202612 (a, b, c, d); sin franjas ni textos cortados. 7 planos repetidos entre vídeos (T_08, L_10, L_28, L_21, T_27, T_20, T_23; casi todos en d). Voz del día: 218 + 217 + 211 + 220 = 866 caracteres.
 - Pendiente para otro día (datos ya con fuentes en facts.md #113): caja fuerte 6969 de La Cascara (~6.000 $, 1 fuente para la cifra).
+
+## Lectura del 15/12 23:1x (SIN métricas nuevas)
+- vidIQ: 0 créditos (se renuevan el 18/12) → no se leen IG, TikTok ni YouTube. Repo privado: sigue sin carpeta metricas/ (solo la clave). URLs de los tráileres OK (206).
+- vidIQ confirma que los 3 elegidos del 15/12 (3 errores 12:00, cabaña 16:00, suspensiones de Xbox 20:00) salieron bien en las 3 plataformas. Última lectura real: revisión semanal del 14/12 (gana la lista de errores/pérdida).
+
+## Prueba de hoy (16/12, horas propuestas 12:00 · 16:00 · 20:00) — semana de la tarjeta tardía
+- Variable: posición de la primera tarjeta. Frase 3 o después: 16/12_a (lista, frase 4) y 16/12_d (alerta, frase 3). Frase 2: 16/12_b (lista) y 16/12_c (mapa). Fijo: voz Antonio, sin cierre, pregunta de elegir entre dos, sin "#N" ni "X GRATIS".
+- Orden: 1 "3 errores que te hacen perder tu auto" (regla 9) · 2 tres cartas que valen 9.000 $ · 3 tres códigos de cajas fuertes · 4 la deuda del motel (sin hora).
+- Editor: dictar códigos dígito a dígito alarga mucho (el _c salía en 24 s) → voz acelerada ×1,18 con ffmpeg atempo y alineado dividido entre 1,18 (0 caracteres extra), queda en 20,4 s. Al re-renderizar un vídeo hay que pasar un usage.json con solo los planos de los otros; si no, copia los del vídeo anterior. 13 planos repetidos entre vídeos, casi todos en _d; _a, _b y _c solo comparten 1 (L_28).
+- Voz del día: 226 + 218 + 217 + 217 = 878 caracteres (el _a se pasa 1 del tope de 225).
