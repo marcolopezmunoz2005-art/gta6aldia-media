@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-16_c",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "GUARDA ESTOS\n3 CÓDIGOS",
+ "lines": [
+  {
+   "text": "Deja de buscar claves: guarda estos tres códigos.",
+   "caption": "",
+   "tags": [
+    "robbery",
+    "doors",
+    "money"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Casa de Watson Bay: uno, ocho, uno, nueve.",
+   "caption": "WATSON BAY:\n1819",
+   "tags": [
+    "water",
+    "buildings",
+    "nature"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "map",
+    "pill": "🔐 CÓDIGO 1819",
+    "title": "Casa de Watson Bay",
+    "place": "Caja fuerte de la cocina",
+    "area": "Watson Bay · Mariana County",
+    "seed": 41
+   }
+  },
+  {
+   "text": "Motel La Cascara: seis, nueve, seis, nueve.",
+   "caption": "LA CASCARA:\n6969",
+   "tags": [
+    "interior",
+    "dark",
+    "alarm"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Bolera Kingpin: cero, tres, cero, cero.",
+   "caption": "KINGPIN BOWLING:\n0300",
+   "tags": [
+    "nightlife",
+    "bar"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "📸 CAPTURA ESTO",
+    "title": "Cajas fuertes",
+    "items": [
+     "Watson Bay: 1819",
+     "La Cascara: 6969",
+     "Bolera Kingpin: 0300"
+    ]
+   }
+  },
+  {
+   "text": "Son guaridas. ¿Entras en silencio o a tiros?",
+   "caption": "¿EN SILENCIO\nO A TIROS?",
+   "tags": [
+    "action",
+    "night"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

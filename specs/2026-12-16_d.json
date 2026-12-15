@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-16_d",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "ESTA DEUDA SUBE\nSI NO LA PAGAS",
+ "lines": [
+  {
+   "text": "Esta deuda sube si no la pagas.",
+   "caption": "",
+   "tags": [
+    "chars",
+    "interior"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Capítulo dos, motel Starlet: Linda se queda con tu collar.",
+   "caption": "MOTEL STARLET\nCAPÍTULO 2",
+   "tags": [
+    "interior",
+    "buildings",
+    "shop"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Son novecientos dólares. Paga con Lucia en recepción.",
+   "caption": "900 $ EN\nRECEPCIÓN",
+   "tags": [
+    "money",
+    "doors"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "alert",
+    "pill": "⚠️ FACTURA: 900 $",
+    "title": "Págala con Lucia y recuperas el collar"
+   }
+  },
+  {
+   "text": "Hazlo antes de acabar el capítulo dos.",
+   "caption": "ANTES DE ACABAR\nEL CAPÍTULO 2",
+   "tags": [
+    "highway",
+    "city",
+    "map"
+   ],
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "¿Vendes un auto o atracas una tienda?",
+   "caption": "¿VENDES UN AUTO\nO ATRACAS?",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFD23F"
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
