@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-17_d",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "3 CARTAS QUE\nVALEN 9.000 $",
+ "lines": [
+  {
+   "text": "Tres cartas de GTA 6 valen nueve mil dólares.",
+   "caption": "",
+   "tags": [
+    "money",
+    "robbery"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_07",
+    "T_37"
+   ]
+  },
+  {
+   "text": "Dos en Watson Bay: azotea del Bitehouse y tanque de agua.",
+   "caption": "2 EN\nWATSON BAY",
+   "tags": [
+    "heights",
+    "tower",
+    "buildings"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "🃏 CARTAS DORADAS",
+    "title": "Dónde están",
+    "items": [
+     "Azotea Bitehouse: 3.150 $",
+     "Tanque Beaumont: 2.700 $",
+     "Riquezas Keys: 3.150 $"
+    ]
+   },
+   "shots": [
+    "L_03",
+    "T_10",
+    "T_01"
+   ]
+  },
+  {
+   "text": "La otra, torre oxidada, al sur de Riquezas Keys.",
+   "caption": "TORRE OXIDADA\nRIQUEZAS KEYS",
+   "tags": [
+    "water",
+    "boat",
+    "beach",
+    "map"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_19",
+    "L_21",
+    "T_40"
+   ]
+  },
+  {
+   "text": "Véndelas en un empeño: no pierdes el progreso.",
+   "caption": "VÉNDELAS EN\nUN EMPEÑO",
+   "tags": [
+    "shop",
+    "doors",
+    "interior"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "reward",
+    "pill": "💰 EMPEÑO",
+    "title": "Las 3 cartas",
+    "value": 9000,
+    "prefix": " ",
+    "sub": "siguen en tu colección"
+   },
+   "shots": [
+    "L_13",
+    "L_12",
+    "L_10"
+   ]
+  },
+  {
+   "text": "¿Vender o coleccionar?",
+   "caption": "¿VENDER O\nCOLECCIONAR?",
+   "tags": [
+    "chars",
+    "sunset"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "T_20",
+    "T_27"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

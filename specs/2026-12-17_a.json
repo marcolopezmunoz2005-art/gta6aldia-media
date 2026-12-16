@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-17_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "3 COSAS QUE PIERDES\nAL ACABAR EL CAP. 3",
+ "lines": [
+  {
+   "text": "Tres cosas que pierdes al acabar el capítulo tres.",
+   "caption": "",
+   "tags": [
+    "highway",
+    "city",
+    "map"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_08",
+    "L_01b"
+   ]
+  },
+  {
+   "text": "Uno: el auto rosa de Vanessa, con garaje incluido.",
+   "caption": "1. AUTO + GARAJE\nCÓDIGO 92665",
+   "tags": [
+    "cars",
+    "driving",
+    "street"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_16",
+    "L_08",
+    "L_02"
+   ]
+  },
+  {
+   "text": "Dos: la carrera de Yago. Paga tres mil ochocientos.",
+   "caption": "2. CARRERA DE YAGO\n3.800 $",
+   "tags": [
+    "bike",
+    "plane"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_20",
+    "T_41",
+    "L_01"
+   ]
+  },
+  {
+   "text": "Tres: la bolsa roja de Boobie. Son tres mil quinientos.",
+   "caption": "3. BOLSA ROJA\n3.500 $",
+   "tags": [
+    "interior",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "⏳ ANTES DEL FINAL",
+    "title": "No te lo dejes",
+    "items": [
+     "Auto y garaje: 92665",
+     "Carrera Yago: 3.800 $",
+     "Bolsa roja: 3.500 $"
+    ]
+   },
+   "shots": [
+    "T_10",
+    "L_03",
+    "T_01",
+    "L_13"
+   ]
+  },
+  {
+   "text": "¿Auto o dinero?",
+   "caption": "¿AUTO O\nDINERO?",
+   "tags": [
+    "bar",
+    "chars"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "T_18",
+    "L_09",
+    "T_15"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

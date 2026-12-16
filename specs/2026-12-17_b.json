@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-17_b",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "NO TE VAYAS: PIERDES\nHASTA 37.500 $",
+ "lines": [
+  {
+   "text": "Si te vas, pierdes hasta treinta y siete mil dólares.",
+   "caption": "",
+   "tags": [
+    "action",
+    "night"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_24b",
+    "L_20d",
+    "L_28c"
+   ]
+  },
+  {
+   "text": "Es un auto en llamas en Vice City: abre la puerta.",
+   "caption": "AUTO EN LLAMAS\nVICE CITY",
+   "tags": [
+    "city",
+    "highway",
+    "cars"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "alert",
+    "pill": "🔥 EVENTO ALEATORIO",
+    "title": "Auto en llamas junto a un camión Sahara",
+    "sub": "Vice City · sin sitio fijo"
+   },
+   "shots": [
+    "L_13",
+    "L_10",
+    "T_23"
+   ]
+  },
+  {
+   "text": "Acepta el soborno y quédate a oír su llamada.",
+   "caption": "ACEPTA Y QUÉDATE\nA ESCUCHAR",
+   "tags": [
+    "phone"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_04",
+    "T_15"
+   ]
+  },
+  {
+   "text": "Chantajéalo. Si te escribe, responde: probablemente.",
+   "caption": "CHANTAJE + RESPONDE\n«PROBABLEMENTE»",
+   "tags": [
+    "bar",
+    "interior"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "reward",
+    "pill": "💸 2 PAGOS DE 18.750 $",
+    "title": "Responde: «probablemente»",
+    "sub": "y te paga otra vez por BuckMe",
+    "value": 37500,
+    "prefix": " "
+   },
+   "shots": [
+    "L_12",
+    "T_13",
+    "T_10"
+   ]
+  },
+  {
+   "text": "¿Soborno o chantaje?",
+   "caption": "¿SOBORNO O\nCHANTAJE?",
+   "tags": [
+    "chars",
+    "boat"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "T_25",
+    "L_23"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

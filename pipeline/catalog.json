@@ -3,11 +3,24 @@
   "id": "L_01",
   "src": "launch",
   "start": 2.12,
+  "end": 4.32,
+  "crop": "1920:960:0:60",
+  "tags": [
+   "map",
+   "arrival",
+   "highway"
+  ]
+ },
+ {
+  "id": "L_01b",
+  "src": "launch",
+  "start": 4.42,
   "end": 6.18,
   "crop": "1920:960:0:60",
   "tags": [
    "map",
-   "arrival"
+   "boat",
+   "buildings"
   ]
  },
  {
@@ -183,13 +196,37 @@
  {
   "id": "L_20",
   "src": "launch",
-  "start": 46.42,
-  "end": 54.38,
+  "start": 47.75,
+  "end": 50.6,
   "crop": "1920:960:0:60",
   "tags": [
-   "cars",
    "bike",
-   "buildings"
+   "action",
+   "heights"
+  ]
+ },
+ {
+  "id": "L_20a",
+  "src": "launch",
+  "start": 46.95,
+  "end": 47.65,
+  "crop": "1920:960:0:60",
+  "tags": [
+   "police",
+   "street",
+   "cars"
+  ]
+ },
+ {
+  "id": "L_20d",
+  "src": "launch",
+  "start": 52.42,
+  "end": 53.48,
+  "crop": "1920:960:0:60",
+  "tags": [
+   "action",
+   "night",
+   "explosion"
   ]
  },
  {
@@ -230,13 +267,28 @@
  {
   "id": "L_24",
   "src": "launch",
-  "start": 59.35,
+  "start": 61.08,
   "end": 62.38,
   "crop": "1920:960:0:60",
   "tags": [
    "action",
    "night"
-  ]
+  ],
+  "skip": true,
+  "skip_reason": "un hombre pisa a otro (16/12): no pega en la página"
+ },
+ {
+  "id": "L_24b",
+  "src": "launch",
+  "start": 60.22,
+  "end": 61.0,
+  "crop": "1920:960:0:60",
+  "tags": [
+   "action",
+   "night",
+   "explosion"
+  ],
+  "skip_reason": "un hombre pisa a otro (16/12): no pega en la página"
  },
  {
   "id": "L_25",
@@ -252,7 +304,7 @@
  {
   "id": "L_26",
   "src": "launch",
-  "start": 63.49,
+  "start": 64.26,
   "end": 66.28,
   "crop": "1920:960:0:60",
   "tags": [
@@ -277,12 +329,37 @@
   "id": "L_28",
   "src": "launch",
   "start": 67.99,
-  "end": 71.98,
+  "end": 69.2,
   "crop": "1920:956:0:60",
   "tags": [
    "action",
+   "heights",
+   "night"
+  ]
+ },
+ {
+  "id": "L_28b",
+  "src": "launch",
+  "start": 69.32,
+  "end": 70.15,
+  "crop": "1920:956:0:60",
+  "tags": [
+   "action",
+   "heights",
+   "night"
+  ]
+ },
+ {
+  "id": "L_28c",
+  "src": "launch",
+  "start": 70.25,
+  "end": 71.35,
+  "crop": "1920:956:0:60",
+  "tags": [
    "police",
-   "heights"
+   "cars",
+   "night",
+   "driving"
   ]
  },
  {
@@ -471,7 +548,7 @@
   "id": "T_18",
   "src": "trailer2",
   "start": 79.62,
-  "end": 81.28,
+  "end": 80.46,
   "crop": "1920:864:0:108",
   "tags": [
    "nightlife",
@@ -517,7 +594,7 @@
  {
   "id": "T_22",
   "src": "trailer2",
-  "start": 86.12,
+  "start": 87.05,
   "end": 88.11,
   "crop": "1920:864:0:108",
   "tags": [

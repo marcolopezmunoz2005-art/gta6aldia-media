@@ -8,7 +8,8 @@ spec.json:
   "id": "2026-11-24_a",
   "hook": "3 COSAS QUE GTA 6\\nNO TE EXPLICA",          # rótulo superior durante la 1ª frase
   "lines": [                                           # una entrada por frase de la voz
-    {"text": "Frase que dice la voz.", "caption": "TEXTO\\nEN PANTALLA", "color": "#FFFFFF", "tags": ["police", "cars"]}
+    {"text": "Frase que dice la voz.", "caption": "TEXTO\\nEN PANTALLA", "color": "#FFFFFF", "tags": ["police", "cars"],
+     "shots": ["T_11"]}                                # opcional: planos elegidos a mano, en orden
   ],
   "outro_caption": "HASTA MAÑANA"
 }
@@ -85,14 +86,15 @@ def tts_full(lines, key, voice_id, model, dest_mp3, dest_json):
 
 
 # ---------- selección de planos ----------
-def pick_shots(catalog, usage, tags, need, used_ids, rng):
+def pick_shots(catalog, usage, tags, need, used_ids, rng, prefer=()):
     """Devuelve [(shot, start, dur)] que suman `need` segundos."""
     today = BATCH_DATE or date.today().isoformat()
 
     def score(s):
         overlap = len(set(s["tags"]) & set(tags))
         last = usage.get(s["id"], "2000-01-01")
-        return (last >= today, -overlap, last, rng.random())   # primero, planos no usados hoy en otro vídeo
+        rank = prefer.index(s["id"]) if s["id"] in prefer else len(prefer)   # "shots" en la frase: planos elegidos a mano, en orden
+        return (rank, last >= today, -overlap, last, rng.random())   # después, planos no usados hoy en otro vídeo
 
     pool = [s for s in catalog if s["id"] not in used_ids and not s.get("skip")]   # "skip": plano vetado (p. ej. primeros planos de cuerpo)
     pool.sort(key=score)
@@ -101,7 +103,7 @@ def pick_shots(catalog, usage, tags, need, used_ids, rng):
         if left <= 0.05:
             break
         seg = s["end"] - s["start"]
-        if seg < 1.0:
+        if seg < (0.7 if s["id"] in prefer else 1.0):      # los elegidos a mano pueden ser más cortos
             continue
         dur = min(left if left < 2.3 else rng.uniform(1.3, 1.9), seg)
         if 0.05 < left - dur < 0.7:                          # evitar que el siguiente plano sea un destello
@@ -239,6 +241,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             nxt = chunks[ci + 1][0][2] if ci + 1 < len(chunks) else outro_start
             for wi, (li, w, ws, we) in enumerate(ch):
                 w_end = ch[wi + 1][2] if wi + 1 < len(ch) else min(nxt, we + 0.6)
+                w_end = min([w_end] + [a for a, _ in gfx_spans if ws < a])   # que no pise la tarjeta siguiente
                 parts = []
                 for k, (_, ww, _, _) in enumerate(ch):
                     t = ww.upper()
@@ -309,7 +312,7 @@ def main():
     for i, ((st, en), line) in enumerate(zip(timeline, spec["lines"])):
         seg_start = 0.0 if i == 0 else st
         seg_end = timeline[i + 1][0] if i + 1 < len(timeline) else voice_end
-        plan += pick_shots(catalog, usage, line.get("tags", []), seg_end - seg_start, used, rng)
+        plan += pick_shots(catalog, usage, line.get("tags", []), seg_end - seg_start, used, rng, line.get("shots", []))
     clips = []
     last_motion = None
     for k, (s, st, d) in enumerate(plan):

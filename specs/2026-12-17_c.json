@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-17_c",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "3 ERRORES QUE TE\nHACEN PERDER TU AUTO",
+ "lines": [
+  {
+   "text": "Tres errores que te hacen perder tu auto.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "police",
+    "driving"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_11",
+    "T_33"
+   ]
+  },
+  {
+   "text": "Uno: no registrarlo. Si lo destrozan, adiós.",
+   "caption": "1. REGÍSTRALO\nO LO PIERDES",
+   "tags": [
+    "cars",
+    "night",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_17",
+    "T_04",
+    "T_02"
+   ]
+  },
+  {
+   "text": "Dos: dejar bolsas en el maletero. Te las puede quitar la policía.",
+   "caption": "2. NO DEJES BOLSAS\nEN EL MALETERO",
+   "tags": [
+    "police",
+    "street"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_22",
+    "T_13",
+    "T_12",
+    "L_28b"
+   ]
+  },
+  {
+   "text": "Tres: pagar la grúa. Entra al depósito y sácalo gratis.",
+   "caption": "3. ENTRA AL DEPÓSITO\nY SÁCALO",
+   "tags": [
+    "cars",
+    "bike"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "🚗 TU AUTO A SALVO",
+    "title": "Haz esto",
+    "items": [
+     "Regístralo siempre",
+     "Vacía el maletero",
+     "Sácalo tú del depósito"
+    ]
+   },
+   "shots": [
+    "L_13",
+    "L_12",
+    "T_10",
+    "L_10"
+   ]
+  },
+  {
+   "text": "¿Pagas o lo robas?",
+   "caption": "¿PAGAS O\nLO ROBAS?",
+   "tags": [
+    "chars",
+    "cars"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "T_14"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
