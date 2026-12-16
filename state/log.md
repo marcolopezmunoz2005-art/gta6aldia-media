@@ -458,3 +458,16 @@ Publicado en vidIQ el 15/12 a las 11:0x: TikTok e IG programados; YouTube subido
 Borradores creados el 15/12 a las 23:4x. Sin cierre, 17,6–20,4 s, 1–2 tarjetas por vídeo. Voz: 226 + 218 + 217 + 217 = 878 caracteres.
 Render con --seed 202612. URLs de los tráileres válidas hasta el 20/12 22:17 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
 YouTube: 3/3 subidas gastadas el 15/12 (09:58 UTC, día de Los Ángeles del 15/12) → si Marco elige antes de las 09:00 del 16/12, TikTok e IG en el momento y YouTube a las 09:02.
+
+16/12: Marco no eligió los candidatos del 16/12 → no se publicó nada. Los borradores 1 y 2 se reutilizan (vídeo nuevo) para el 17/12; 2026-12-16_c (3 códigos, 714d8faf-9d29-4ddc-86f8-8845e4519b54) y 2026-12-16_d (motel, 33b87c2e-9093-4d27-a24a-8354d728ee12) siguen como borradores, el _c con la hora ya pasada.
+
+### Candidatos del 17/12 (horas 12:00 · 16:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-17_a | lista/pérdida: 3 cosas que pierdes al acabar el cap. 3 (Growler + garaje 92665, carrera de Yago 3.800 $, bolsa roja de Boobie 3.500 $); tarjeta en la frase 4 | Antonio | 12:00 | 75d735b4-74ca-4e8a-b2c2-b6f71fd98123 |
+| 2 | 2026-12-17_b | dinero/pérdida: accidente del camión Sahara, soborno + chantaje, hasta 37.500 $; tarjeta en la frase 2 | Antonio | 16:00 | ff3bbf4f-f211-4d06-bbed-308893129b60 |
+| 3 | 2026-12-17_c | lista de errores: 3 errores que te hacen perder tu auto (era 16/12_a); tarjeta en la frase 4 | Antonio | 20:00 | 2134de2a-32a8-412d-8cef-9adf42786de4 |
+| 4 | 2026-12-17_d | dinero (lista): 3 cartas doradas = 9.000 $ (era 16/12_b); tarjeta en la frase 2 | Antonio | sin hora | 8e5a4e88-3e55-4896-86f4-1c75ae5f7209 |
+
+Borradores listos el 16/12 a las 23:3x. Voz: 882 caracteres. URLs de los tráileres válidas hasta el 20/12 22:17 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
+YouTube: 0/3 subidas gastadas el 16/12 (día de Los Ángeles) → si Marco elige antes de las 09:00 del 17/12, YouTube se puede subir al momento con publishAt. Antes de publicar, comprobar el publishAt de YouTube (vidIQ lo borra a veces).

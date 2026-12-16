@@ -305,3 +305,15 @@ Fuentes: YouTube Studio con sesión (canal, Shorts por vídeo, Audiencia, Ingres
 - Orden: 1 "3 errores que te hacen perder tu auto" (regla 9) · 2 tres cartas que valen 9.000 $ · 3 tres códigos de cajas fuertes · 4 la deuda del motel (sin hora).
 - Editor: dictar códigos dígito a dígito alarga mucho (el _c salía en 24 s) → voz acelerada ×1,18 con ffmpeg atempo y alineado dividido entre 1,18 (0 caracteres extra), queda en 20,4 s. Al re-renderizar un vídeo hay que pasar un usage.json con solo los planos de los otros; si no, copia los del vídeo anterior. 13 planos repetidos entre vídeos, casi todos en _d; _a, _b y _c solo comparten 1 (L_28).
 - Voz del día: 226 + 218 + 217 + 217 = 878 caracteres (el _a se pasa 1 del tope de 225).
+
+## Lectura del 16/12 23:1x (SIN métricas nuevas)
+- vidIQ: 0 créditos (se renuevan el 18/12 a la 01:35) → no se leen IG, TikTok ni YouTube. Repo privado: sigue sin carpeta metricas/ (solo la clave). URLs de los tráileres OK (206).
+- vidIQ confirma que los 3 elegidos del 15/12 salieron bien en las 3 plataformas. Marco NO eligió los candidatos del 16/12: el 16/12 no salió nada (4.º día sin publicar, tras 07, 08 y 13/12). Última lectura real: revisión semanal del 14/12 (gana la lista de errores/pérdida).
+
+## Prueba de hoy (17/12, horas propuestas 12:00 · 16:00 · 20:00) — semana de la tarjeta tardía
+- Variable: posición de la primera tarjeta. Frase 4: 17/12_a (3 cosas que pierdes en el cap. 3) y 17/12_c (3 errores con tu auto). Frase 2: 17/12_b (accidente de 37.500 $) y 17/12_d (3 cartas). Fijo: voz Antonio, sin cierre, 15,7–18,2 s, pregunta de elegir entre dos, sin "#N" ni "X GRATIS".
+- _c y _d son los candidatos 1 y 2 del 16/12 (no publicados), montados de nuevo porque la última palabra de la frase anterior pisaba ~0,4 s la tarjeta.
+- Editor (render.py): (1) los subtítulos ya no pisan la tarjeta siguiente; (2) clave nueva opcional "shots" en cada frase: planos elegidos a mano y en orden. Con planos a mano: 0 planos repetidos a la vista entre los 4 (solo se repiten detrás de las tarjetas, desenfocados). Usarlo siempre: reservar los ya usados (L_13, L_12, L_10, T_10, L_03, T_01) para detrás de las tarjetas.
+- Catálogo: varios "planos" escondían cortes internos. Separados L_01/L_01b, L_20/L_20a/L_20d, L_24b, L_28/L_28b/L_28c; recortados L_26, T_18 y T_22; vetado el resto de L_24. L_24b (explosión) y L_28c (patrullas de noche) son buenos ganchos.
+- Cuando una palabra clave se dice durante una tarjeta no sale en subtítulos: ponerla en el título de la tarjeta (p. ej. «probablemente»).
+- Voz del día: 221 + 220 + 223 + 218 = 882 caracteres.
