@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-18_b",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "PERDISTE TU DINERO:\nAÚN HAY 5.000 $",
+ "lines": [
+  {
+   "text": "¿Perdiste tu dinero en el capítulo dos? Quedan cinco mil.",
+   "caption": "",
+   "tags": [
+    "map",
+    "boat"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_01",
+    "L_02"
+   ]
+  },
+  {
+   "text": "Vuelve a casa de Jason, en Key Lento: están bajo el suelo.",
+   "caption": "CASA DE JASON\nBAJO EL SUELO",
+   "tags": [
+    "buildings",
+    "water"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_01",
+    "T_40",
+    "L_05"
+   ]
+  },
+  {
+   "text": "Ojo: hay policías delante. Entra por el canal del norte.",
+   "caption": "ENTRA POR EL\nCANAL NORTE",
+   "tags": [
+    "water"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_03",
+    "T_23",
+    "T_15"
+   ],
+   "gfx": {
+    "type": "steps",
+    "pill": "🤫 SIN QUE TE VEAN",
+    "title": "Entra por el norte",
+    "steps": [
+     "Taxi a The Rusty Anchor",
+     "Cruza a nado el canal",
+     "Escalera del lado norte"
+    ]
+   }
+  },
+  {
+   "text": "Toma el sobre y llévalo al cajero.",
+   "caption": "TOMA EL SOBRE\nY AL CAJERO",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_08",
+    "T_27"
+   ]
+  },
+  {
+   "text": "¿Gastar o ahorrar?",
+   "caption": "¿GASTAR O\nAHORRAR?",
+   "tags": [
+    "sunset",
+    "water"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "T_20"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

@@ -234,7 +234,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             if i == 0 or not cap or line.get("gfx"):
                 continue
             col = ass_color(line.get("color", "#FFFFFF"))
-            ev.append(f"Dialogue: 1,{ass_time(st)},{ass_time(en + 0.2)},Label,,0,0,0,,{{\\fad(80,80)\\c{col}}}{cap}")
+            l_end = min(en + 0.2, timeline[i + 1][0]) if i + 1 < len(timeline) else en + 0.2   # que no se solape con la etiqueta siguiente
+            ev.append(f"Dialogue: 1,{ass_time(st)},{ass_time(l_end)},Label,,0,0,0,,{{\\fad(80,80)\\c{col}}}{cap}")
         chunks = chunk_words(words)
         chunks = [ch for ch in chunks if not in_gfx(ch[0][2])]
         for ci, ch in enumerate(chunks):

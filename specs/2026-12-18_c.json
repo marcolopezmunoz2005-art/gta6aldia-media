@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-18_c",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "VACÍAN JOYERÍAS\nSIN DISPARAR",
+ "lines": [
+  {
+   "text": "Así vacían joyerías en GTA 6 sin disparar un tiro.",
+   "caption": "",
+   "tags": [
+    "robbery",
+    "action"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_28",
+    "T_37"
+   ]
+  },
+  {
+   "text": "Roba un tractor con estiércol al norte de Belville.",
+   "caption": "TRACTOR CON\nESTIÉRCOL",
+   "tags": [
+    "nature"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_09",
+    "T_12",
+    "T_18"
+   ],
+   "gfx": {
+    "type": "map",
+    "pill": "🚜 TRACTOR CON ESTIÉRCOL",
+    "title": "Está en una granja",
+    "place": "Norte de Belville",
+    "area": "Leonard County",
+    "water": false
+   }
+  },
+  {
+   "text": "Rocía la puerta: clientes y guardias salen corriendo.",
+   "caption": "ROCÍA LA PUERTA\nY SE VAN",
+   "tags": [
+    "street",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_34",
+    "L_21",
+    "T_04"
+   ]
+  },
+  {
+   "text": "Apaga la alarma antes de romper las vitrinas.",
+   "caption": "APAGA LA ALARMA\nPRIMERO",
+   "tags": [
+    "interior",
+    "alarm"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_07",
+    "L_26"
+   ]
+  },
+  {
+   "text": "¿Estiércol o pistola?",
+   "caption": "¿ESTIÉRCOL\nO PISTOLA?",
+   "tags": [
+    "chars"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "T_41",
+    "T_02"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-18_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "3 ERRORES Y LA POLICÍA\nSIEMPRE TE ATRAPA",
+ "lines": [
+  {
+   "text": "Tres errores por los que siempre te atrapa la policía.",
+   "caption": "",
+   "tags": [
+    "police",
+    "cars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_11",
+    "T_33"
+   ]
+  },
+  {
+   "text": "Uno: ponerte la máscara tarde. Va antes del robo.",
+   "caption": "1. MÁSCARA\nANTES DEL ROBO",
+   "tags": [
+    "robbery",
+    "interior"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_13",
+    "L_29",
+    "T_13"
+   ]
+  },
+  {
+   "text": "Dos: cambiar de auto a la vista. Primero, piérdelos.",
+   "caption": "2. PIÉRDELOS Y\nCAMBIA DE AUTO",
+   "tags": [
+    "police",
+    "cars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_16",
+    "T_08",
+    "T_38",
+    "L_01b"
+   ]
+  },
+  {
+   "text": "Tres: huir en pareja. Separa a Jason y Lucia.",
+   "caption": "3. SEPARA A\nJASON Y LUCIA",
+   "tags": [
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_12",
+    "T_36",
+    "T_22"
+   ],
+   "gfx": {
+    "type": "list",
+    "pill": "🚔 PARA ESCAPAR",
+    "title": "Hazlo así",
+    "items": [
+     "Máscara antes del robo",
+     "Piérdelos y cambia de auto",
+     "Separa a Jason y Lucia"
+    ]
+   }
+  },
+  {
+   "text": "¿Te escondes o corres?",
+   "caption": "¿TE ESCONDES\nO CORRES?",
+   "tags": [
+    "chars",
+    "cars"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "L_17",
+    "T_14"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
