@@ -317,3 +317,14 @@ Fuentes: YouTube Studio con sesión (canal, Shorts por vídeo, Audiencia, Ingres
 - Catálogo: varios "planos" escondían cortes internos. Separados L_01/L_01b, L_20/L_20a/L_20d, L_24b, L_28/L_28b/L_28c; recortados L_26, T_18 y T_22; vetado el resto de L_24. L_24b (explosión) y L_28c (patrullas de noche) son buenos ganchos.
 - Cuando una palabra clave se dice durante una tarjeta no sale en subtítulos: ponerla en el título de la tarjeta (p. ej. «probablemente»).
 - Voz del día: 221 + 220 + 223 + 218 = 882 caracteres.
+
+## Lectura del 17/12 23:1x (SIN métricas nuevas)
+- vidIQ: 0 créditos; se renuevan el 18/12 a la 01:35 → la rutina del 18/12 ya puede leer YouTube (5 créditos, permitido si quedan > 20). TikTok e IG (5 + 5) solo si Marco lo autoriza (preguntado en el mensaje del 17/12).
+- Repo privado: sigue sin carpeta metricas/ (solo la clave). URLs de los tráileres OK (206).
+- Nada nuevo publicado desde el 15/12: Marco no eligió ni el 16/12 ni el 17/12. Última lectura real: revisión semanal del 14/12 (gana la lista de errores/pérdida).
+
+## Prueba de hoy (18/12, horas propuestas 12:00 · 16:00 · 20:00) — semana de la tarjeta tardía
+- Variable: posición de la primera tarjeta. Frase 3 o después: 18/12_a (frase 4) y 18/12_b (frase 3). Frase 2: 18/12_c (mapa) y 17/12_b (alerta). Fijo: voz Antonio, sin cierre, 15,5–17,5 s, pregunta de elegir entre dos.
+- Ojo: con 2 días sin publicar, la prueba de la tarjeta tendrá pocos datos en la revisión del 21/12.
+- Editor: las etiquetas ya no se solapan con la siguiente (la última bajaba de sitio). Si un plano elegido a mano no encaja en el hueco, el editor se lleva otro plano del catálogo, a veces uno reservado para una frase posterior: mirar siempre "shots" en report.json.
+- Sin planos repetidos a la vista entre los 4. Voz del día: 222 + 223 + 220 = 665 caracteres (17/12_b reutilizado sin gasto).

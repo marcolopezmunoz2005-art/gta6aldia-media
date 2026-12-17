@@ -471,3 +471,17 @@ YouTube: 3/3 subidas gastadas el 15/12 (09:58 UTC, día de Los Ángeles del 15/1
 
 Borradores listos el 16/12 a las 23:3x. Voz: 882 caracteres. URLs de los tráileres válidas hasta el 20/12 22:17 UTC. vidIQ: 0 créditos (se renuevan el 18/12).
 YouTube: 0/3 subidas gastadas el 16/12 (día de Los Ángeles) → si Marco elige antes de las 09:00 del 17/12, YouTube se puede subir al momento con publishAt. Antes de publicar, comprobar el publishAt de YouTube (vidIQ lo borra a veces).
+
+
+17/12: Marco no eligió los candidatos del 17/12 → no se publicó nada (2.º día seguido; 5.º en total). 2026-12-17_b (accidente de 37.500 $) se reutiliza el 18/12; 2026-12-17_a (75d735b4-74ca-4e8a-b2c2-b6f71fd98123), _c (2134de2a-32a8-412d-8cef-9adf42786de4) y _d (8e5a4e88-3e55-4896-86f4-1c75ae5f7209) siguen como borradores con la hora ya pasada o sin hora.
+
+### Candidatos del 18/12 (horas 12:00 · 16:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-18_a | lista de errores: 3 errores y la policía siempre te atrapa (máscara tarde, cambiar de auto a la vista, huir en pareja); tarjeta en la frase 4 | Antonio | 12:00 | 65b31e24-79f5-481a-b59f-a4da2ae6de1c |
+| 2 | 2026-12-18_b | dinero/pérdida: los 5.000 $ que quedan en casa de Jason en el cap. 2; tarjeta en la frase 3 | Antonio | 16:00 | 198cc655-16ff-4134-ad4e-b5c70930275b |
+| 3 | 2026-12-18_c | truco viral: vaciar joyerías con un tractor de estiércol, sin disparar; tarjeta (mapa) en la frase 2 | Antonio | 20:00 | d620f07e-4393-453a-938f-2e063a4dcfd8 |
+| 4 | 2026-12-17_b | dinero/pérdida: accidente del camión Sahara, hasta 37.500 $ (reutilizado del 17/12); tarjeta en la frase 2 | Antonio | sin hora | ff3bbf4f-f211-4d06-bbed-308893129b60 |
+
+Borradores listos el 17/12 a las 23:3x. Voz nueva: 222 + 223 + 220 = 665 caracteres. URLs de los tráileres válidas hasta el 20/12 22:17 UTC. vidIQ: 0 créditos (se renuevan el 18/12 a la 01:35).
+YouTube: 0/3 subidas gastadas el 17/12 (día de Los Ángeles) → si Marco elige antes de las 09:00 del 18/12, YouTube se puede subir al momento con publishAt. Antes de publicar, comprobar el publishAt de YouTube (vidIQ lo borra a veces).
