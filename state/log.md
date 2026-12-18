@@ -485,3 +485,16 @@ YouTube: 0/3 subidas gastadas el 16/12 (día de Los Ángeles) → si Marco elige
 
 Borradores listos el 17/12 a las 23:3x. Voz nueva: 222 + 223 + 220 = 665 caracteres. URLs de los tráileres válidas hasta el 20/12 22:17 UTC. vidIQ: 0 créditos (se renuevan el 18/12 a la 01:35).
 YouTube: 0/3 subidas gastadas el 17/12 (día de Los Ángeles) → si Marco elige antes de las 09:00 del 18/12, YouTube se puede subir al momento con publishAt. Antes de publicar, comprobar el publishAt de YouTube (vidIQ lo borra a veces).
+
+18/12: Marco no eligió los candidatos del 18/12 → no se publicó nada (3.er día seguido; 6.º en total). Los 3 borradores del 18/12 se reutilizan el 19/12 (horas cambiadas); quedan sin publicar en stock: 16/12_c, 16/12_d, 17/12_a, 17/12_b, 17/12_c, 17/12_d.
+
+### Candidatos del 19/12 (horas 12:00 · 16:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-18_a | lista de errores: 3 errores y la policía siempre te atrapa (reutilizado del 18/12); tarjeta en la frase 4 | Antonio | 12:00 | 65b31e24-79f5-481a-b59f-a4da2ae6de1c |
+| 2 | 2026-12-19_a | lista/pérdida: 3 cosas que pierdes al acabar el cap. 4 (encargo de Felipe 20.000 $, rutas de Pilot Pete 20.000 $ por ruta, Shayna hasta 6.500 $); tarjeta en la frase 2 (+ lista en la 4) | Antonio | 16:00 | 0b28899d-c491-4ba3-88fb-e950ae75e417 |
+| 3 | 2026-12-18_b | dinero/pérdida: los 5.000 $ de la casa de Jason en el cap. 2 (reutilizado); tarjeta en la frase 3 | Antonio | 20:00 | 198cc655-16ff-4134-ad4e-b5c70930275b |
+| 4 | 2026-12-18_c | truco viral: joyerías con un tractor de estiércol (reutilizado); tarjeta en la frase 2 | Antonio | sin hora | d620f07e-4393-453a-938f-2e063a4dcfd8 |
+
+Borradores listos el 18/12 a las 23:4x. Voz nueva: 222 caracteres (solo 19/12_a; los otros 3 sin gasto). 19/12_a: 16,8 s, sin planos repetidos a la vista con los otros 3. URLs de los tráileres válidas hasta el 20/12 22:17 UTC (la rutina del 19/12 debe renovarlas antes de renderizar si hace falta; caducan el 20/12 por la noche).
+YouTube: 0/3 subidas gastadas el 18/12 (día de Los Ángeles) → si Marco elige antes de las 09:00 del 19/12, YouTube se puede subir al momento con publishAt. Antes de publicar, comprobar el publishAt de YouTube (vidIQ lo borra a veces). vidIQ: 145 créditos (150 renovados el 18/12; 5 gastados en la lectura de YouTube).

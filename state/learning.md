@@ -328,3 +328,16 @@ Fuentes: YouTube Studio con sesión (canal, Shorts por vídeo, Audiencia, Ingres
 - Ojo: con 2 días sin publicar, la prueba de la tarjeta tendrá pocos datos en la revisión del 21/12.
 - Editor: las etiquetas ya no se solapan con la siguiente (la última bajaba de sitio). Si un plano elegido a mano no encaja en el hueco, el editor se lleva otro plano del catálogo, a veces uno reservado para una frase posterior: mirar siempre "shots" en report.json.
 - Sin planos repetidos a la vista entre los 4. Voz del día: 222 + 223 + 220 = 665 caracteres (17/12_b reutilizado sin gasto).
+
+## Lectura del 18/12 23:2x (YouTube, vidIQ channel_analytics por vídeo, 5 créditos; acumulado 11–18/12)
+- Créditos de vidIQ renovados (150). TikTok e IG no se leen (5 + 5): Marco no ha contestado al permiso. Repo privado: sigue sin carpeta metricas/. URLs de los tráileres OK (206).
+- **"3 errores que te hacen PERDERLO TODO" (15/12_a, lista de errores, tarjeta en la frase 4): 1.857 vistas, 48 % se quedaron (892 con interacción), 270 min, +2 suscriptores.** El mejor del mes otra vez, por delante del de 09/12 (1.818). Las dos listas de errores son los únicos Shorts que pasan de 1,4 K.
+- Resto (vistas · % se quedaron): fábrica de peluches 1.148 · 43 %; bancos 200.000 $ 1.087 · 38 %; cabaña 67.200 $ (tarjeta frase 2) 1.037 · 36 %; vender auto robado 1.091 · 36 %; cangrejo 1.059 · 35 %; suspensiones Xbox (tarjeta frase 3) 905 · 33 %; estrella roja 1.249 · 32 %; joyería #8 1.006 · 31 %; lanzacohetes 796 · 30 %; operaciones ilegales #6 994 · 28 %; Cheetah 1010 1.049 · 24 %.
+- Confirma: lista de errores/pérdida > dinero con cifra > secretos; "X GRATIS" y "#N" al fondo. La prueba de la tarjeta tardía solo tiene 2 vídeos publicados (frase 4: 48 %; frase 3: 33 %) frente a 1 en la frase 2 (36 %): sin conclusión.
+- Problema principal: nada publicado del 16 al 18/12 (Marco no elige). Hay 9 vídeos terminados sin publicar.
+
+## Prueba de hoy (19/12, horas propuestas 12:00 · 16:00 · 20:00) — semana de la tarjeta tardía
+- Solo 1 vídeo nuevo (19/12_a, 222 caracteres) + 3 del 18/12 sin publicar, para no gastar voz mientras no se publica nada.
+- Variable: posición de la primera tarjeta. Frase 3 o después: 18/12_a (frase 4) y 18/12_b (frase 3). Frase 2: 19/12_a (recompensa) y 18/12_c (mapa).
+- Orden: 1 "3 errores y la policía te atrapa" (formato ganador exacto) · 2 "3 cosas que pierdes en el cap. 4" · 3 los 5.000 $ de casa de Jason · 4 joyerías con estiércol (sin hora).
+- Editor: un plano elegido a mano de < 0,9 s al final de una frase a veces no cabe (regla del "destello") y el editor mete otro ya usado: poner los planos cortos (L_28b, L_24b) delante y el largo (L_20, L_10) al final.
