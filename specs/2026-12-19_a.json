@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-19_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "3 COSAS QUE PIERDES\nAL ACABAR EL CAP. 4",
+ "lines": [
+  {
+   "text": "Tres cosas que pierdes al acabar el capítulo cuatro.",
+   "caption": "",
+   "tags": [
+    "action",
+    "night",
+    "explosion"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_24b",
+    "T_19",
+    "L_20d"
+   ]
+  },
+  {
+   "text": "Uno: el encargo de Felipe. Veinte mil, y caduca pronto.",
+   "caption": "1. ENCARGO DE FELIPE\n20.000 $",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "reward",
+    "pill": "⏳ CADUCA PRONTO",
+    "title": "Encargo de Felipe (Andrea)",
+    "value": 20000,
+    "prefix": "",
+    "sub": "Misión «Bad Driver!» · capítulo 4"
+   },
+   "shots": [
+    "T_10",
+    "T_31",
+    "L_20a"
+   ]
+  },
+  {
+   "text": "Dos: los vuelos de Pete. Veinte mil por ruta.",
+   "caption": "2. VUELOS DE PETE\n20.000 $ POR RUTA",
+   "tags": [
+    "bike",
+    "action",
+    "heights"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_28c",
+    "L_28b",
+    "L_20"
+   ]
+  },
+  {
+   "text": "Tres: Shayna, con Lucia. Hasta seis mil quinientos.",
+   "caption": "3. SHAYNA (LUCIA)\nHASTA 6.500 $",
+   "tags": [
+    "chars",
+    "phone"
+   ],
+   "color": "#FFFFFF",
+   "gfx": {
+    "type": "list",
+    "pill": "⏳ ANTES DEL CAP. 5",
+    "title": "No te lo dejes",
+    "items": [
+     "Felipe: 20.000 $",
+     "Pete: 20.000 $ por ruta",
+     "Shayna: hasta 6.500 $"
+    ]
+   },
+   "shots": [
+    "L_04",
+    "T_24",
+    "L_10",
+    "L_23"
+   ]
+  },
+  {
+   "text": "¿Dinero o historia?",
+   "caption": "¿DINERO O\nHISTORIA?",
+   "tags": [
+    "bar",
+    "interior"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "T_25",
+    "L_15",
+    "T_21"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
