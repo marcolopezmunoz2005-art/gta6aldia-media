@@ -341,3 +341,14 @@ Fuentes: YouTube Studio con sesión (canal, Shorts por vídeo, Audiencia, Ingres
 - Variable: posición de la primera tarjeta. Frase 3 o después: 18/12_a (frase 4) y 18/12_b (frase 3). Frase 2: 19/12_a (recompensa) y 18/12_c (mapa).
 - Orden: 1 "3 errores y la policía te atrapa" (formato ganador exacto) · 2 "3 cosas que pierdes en el cap. 4" · 3 los 5.000 $ de casa de Jason · 4 joyerías con estiércol (sin hora).
 - Editor: un plano elegido a mano de < 0,9 s al final de una frase a veces no cabe (regla del "destello") y el editor mete otro ya usado: poner los planos cortos (L_28b, L_24b) delante y el largo (L_20, L_10) al final.
+
+## Lectura del 19/12 23:1x (SIN métricas nuevas)
+- Nada publicado desde el 15/12: Marco no eligió los candidatos del 19/12 (4.º día seguido sin publicar; 7.º en total). No se gasta en vidIQ (145 créditos): la lectura del 18/12 ya cubre los únicos 3 vídeos nuevos (15/12) y no hay más que medir.
+- Repo privado: sigue sin carpeta metricas/ ni clips/. URLs de los tráileres renovadas (gratis, vidiq_video_upload con uploadId): válidas hasta el 26/12 22:14 UTC (206).
+- Sigue valiendo: lista de errores/pérdida > dinero con cifra > secretos ("3 errores… perderlo todo": 1.857 vistas, 48 %).
+
+## Prueba de hoy (20/12, horas propuestas 12:00 · 16:00 · 20:00) — semana de la tarjeta tardía
+- 0 caracteres de voz nuevos: los 4 candidatos salen del stock sin publicar (10 vídeos terminados). Fotogramas revisados otra vez el 19/12: sin franjas, textos completos, sin planos repetidos entre ellos.
+- Variable: posición de la primera tarjeta. Frase 3 o después: 18/12_a (frase 4) y 18/12_b (frase 3). Frase 2: 19/12_a y 17/12_b.
+- Orden: 1 "3 errores y la policía te atrapa" · 2 "3 cosas que pierdes en el cap. 4" · 3 los 5.000 $ de casa de Jason · 4 accidente del Sahara, hasta 37.500 $ (sin hora).
+- Investigado y descartado para vídeo nuevo: perdibles del cap. 2 (sin recompensas en $ con 2 fuentes; la deuda del motel ya está en 16/12_d) y del cap. 5 (casi todo es spoiler del final). Sin parche ni noticia oficial nueva (facts #131).

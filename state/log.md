@@ -498,3 +498,16 @@ YouTube: 0/3 subidas gastadas el 17/12 (día de Los Ángeles) → si Marco elige
 
 Borradores listos el 18/12 a las 23:4x. Voz nueva: 222 caracteres (solo 19/12_a; los otros 3 sin gasto). 19/12_a: 16,8 s, sin planos repetidos a la vista con los otros 3. URLs de los tráileres válidas hasta el 20/12 22:17 UTC (la rutina del 19/12 debe renovarlas antes de renderizar si hace falta; caducan el 20/12 por la noche).
 YouTube: 0/3 subidas gastadas el 18/12 (día de Los Ángeles) → si Marco elige antes de las 09:00 del 19/12, YouTube se puede subir al momento con publishAt. Antes de publicar, comprobar el publishAt de YouTube (vidIQ lo borra a veces). vidIQ: 145 créditos (150 renovados el 18/12; 5 gastados en la lectura de YouTube).
+
+19/12: Marco no eligió los candidatos del 19/12 → no se publicó nada (4.º día seguido; 7.º en total). Stock sin publicar: 16/12_c, 16/12_d, 17/12_a, 17/12_b, 17/12_c, 17/12_d, 18/12_a, 18/12_b, 18/12_c, 19/12_a.
+
+### Candidatos del 20/12 (horas 12:00 · 16:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-18_a | lista de errores: 3 errores y la policía siempre te atrapa; tarjeta en la frase 4 | Antonio | 12:00 | 65b31e24-79f5-481a-b59f-a4da2ae6de1c |
+| 2 | 2026-12-19_a | lista/pérdida: 3 cosas que pierdes al acabar el cap. 4; tarjeta en la frase 2 | Antonio | 16:00 | 0b28899d-c491-4ba3-88fb-e950ae75e417 |
+| 3 | 2026-12-18_b | dinero/pérdida: los 5.000 $ de la casa de Jason; tarjeta en la frase 3 | Antonio | 20:00 | 198cc655-16ff-4134-ad4e-b5c70930275b |
+| 4 | 2026-12-17_b | dinero/pérdida: accidente del camión Sahara, hasta 37.500 $; tarjeta en la frase 2 | Antonio | sin hora | ff3bbf4f-f211-4d06-bbed-308893129b60 |
+
+Borradores actualizados el 19/12 a las 23:2x (publishAt puesto también en YouTube, público, categoría 20). Voz nueva: 0 caracteres. 18/12_c (d620f07e-…) vuelve a quedar sin hora.
+URLs de los tráileres renovadas: válidas hasta el 26/12 22:14 UTC. YouTube: 0/3 subidas gastadas el 19/12 (día de Los Ángeles). vidIQ: 145 créditos.
