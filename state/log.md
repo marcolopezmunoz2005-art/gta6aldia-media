@@ -511,3 +511,16 @@ YouTube: 0/3 subidas gastadas el 18/12 (día de Los Ángeles) → si Marco elige
 
 Borradores actualizados el 19/12 a las 23:2x (publishAt puesto también en YouTube, público, categoría 20). Voz nueva: 0 caracteres. 18/12_c (d620f07e-…) vuelve a quedar sin hora.
 URLs de los tráileres renovadas: válidas hasta el 26/12 22:14 UTC. YouTube: 0/3 subidas gastadas el 19/12 (día de Los Ángeles). vidIQ: 145 créditos.
+
+20/12: Marco no eligió los candidatos del 20/12 → no se publicó nada (5.º día seguido; 8.º en total). Stock sin publicar: 16/12_c, 16/12_d, 17/12_a, 17/12_b, 17/12_c, 17/12_d, 18/12_a, 18/12_b, 18/12_c, 19/12_a.
+
+### Candidatos del 21/12 (horas 12:00 · 16:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-18_a | lista de errores: 3 errores y la policía siempre te atrapa; tarjeta en la frase 4 | Antonio | 12:00 | 65b31e24-79f5-481a-b59f-a4da2ae6de1c |
+| 2 | 2026-12-17_c | lista de errores: 3 errores que te hacen perder tu auto; tarjeta en la frase 4 | Antonio | 16:00 | 2134de2a-32a8-412d-8cef-9adf42786de4 |
+| 3 | 2026-12-19_a | lista/pérdida: 3 cosas que pierdes al acabar el cap. 4; tarjeta en la frase 2 | Antonio | 20:00 | 0b28899d-c491-4ba3-88fb-e950ae75e417 |
+| 4 | 2026-12-17_b | dinero/pérdida: accidente del camión Sahara, hasta 37.500 $; tarjeta en la frase 2 | Antonio | sin hora | ff3bbf4f-f211-4d06-bbed-308893129b60 |
+
+Borradores actualizados el 20/12 a las 23:3x (TikTok, IG y YouTube con publishAt; YouTube público, categoría 20). Voz nueva: 0 caracteres. 18/12_b (198cc655-…) queda con la hora del 20/12 ya pasada.
+URLs de los tráileres válidas hasta el 26/12 22:14 UTC. YouTube: 0/3 subidas gastadas el 20/12 (día de Los Ángeles). vidIQ: 140 créditos (5 gastados en la lectura de YouTube).

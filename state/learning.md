@@ -352,3 +352,14 @@ Fuentes: YouTube Studio con sesión (canal, Shorts por vídeo, Audiencia, Ingres
 - Variable: posición de la primera tarjeta. Frase 3 o después: 18/12_a (frase 4) y 18/12_b (frase 3). Frase 2: 19/12_a y 17/12_b.
 - Orden: 1 "3 errores y la policía te atrapa" · 2 "3 cosas que pierdes en el cap. 4" · 3 los 5.000 $ de casa de Jason · 4 accidente del Sahara, hasta 37.500 $ (sin hora).
 - Investigado y descartado para vídeo nuevo: perdibles del cap. 2 (sin recompensas en $ con 2 fuentes; la deuda del motel ya está en 16/12_d) y del cap. 5 (casi todo es spoiler del final). Sin parche ni noticia oficial nueva (facts #131).
+
+## Lectura del 20/12 23:2x (YouTube, vidIQ channel_analytics por vídeo, 5 créditos; 15–20/12)
+- Nada publicado desde el 15/12: Marco no eligió los candidatos del 20/12 (5.º día seguido sin publicar; 8.º en total). Repo privado: sigue sin metricas/ ni clips/. URLs de los tráileres OK hasta el 26/12 22:14 UTC.
+- Los 3 del 15/12 están ESTANCADOS: "3 errores… PERDERLO TODO" 1.922 vistas (+65 desde el 18/12), 927 con interacción, 88,7 % visto de media, +2 subs; cabaña 67.200 $ 1.057 (75,5 %); suspensiones Xbox 998 (78,1 %). Todo el canal sumó ~4.400 vistas en 5 días.
+- Conclusión: un Short da casi todo en las primeras 72 h y luego se para → sin publicar, el canal no crece. Lo que más pesa ahora no es el formato, es volver a publicar 3 al día. Sigue ganando la lista de errores/pérdida (el doble que el resto).
+
+## Prueba de hoy (21/12, horas propuestas 12:00 · 16:00 · 20:00) — semana de la tarjeta tardía
+- 0 caracteres de voz nuevos: los 4 candidatos salen del stock sin publicar (10 vídeos). Fotogramas revisados otra vez el 20/12 (8 por vídeo): sin franjas, textos completos, tarjetas legibles, sin rótulos de Rockstar.
+- Variable: posición de la primera tarjeta. Frase 4: 18/12_a y 17/12_c. Frase 2: 19/12_a y 17/12_b.
+- Orden: 1 "3 errores y la policía te atrapa" · 2 "3 errores que te hacen perder tu auto" (vuelve tras no proponerse desde el 17/12) · 3 "3 cosas que pierdes en el cap. 4" · 4 accidente del Sahara, hasta 37.500 $ (sin hora).
+- Investigado y descartado: truco del beso de Jason y Lucia para perder a la policía y vaciar tiendas sin testigos (VGTimes y PowerUp, 19/12) → lo llaman "exploit/hack" → regla: nada de exploits. Sin parche nuevo (último: 08/12).
