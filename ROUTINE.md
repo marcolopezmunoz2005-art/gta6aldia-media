@@ -32,7 +32,7 @@ archivo elevenlabs_key.txt (no copiarla nunca a ningún otro sitio, ni al repo p
 
 ## 4. Guiones y montaje (4 candidatos)
 - Seguir "Plan de crecimiento (02/12)" de state/playbook.md: cada spec lleva al menos una frase con "gfx" (tarjeta animada),
-  "outro" no se pone (por defecto sin cierre). Voz: siempre Antonio (prueba cerrada el 14/12). Aplicar también las reglas 9–13 del playbook (revisión semanal del 14/12).
+  "outro" no se pone (por defecto sin cierre). Voz: siempre Antonio (prueba cerrada el 14/12). Aplicar también las reglas 9–20 del playbook (revisiones semanales del 14/12 y del 21/12; mandan las más nuevas: primero el stock, 2 listas de errores al día).
   El render con tarjetas tarda ~1 min por vídeo (Chrome headless + Playwright, ya instalados).
 - Para cada vídeo, un spec en specs/AAAA-MM-DD_x.json (x = a, b, c, d; formato en pipeline/render.py): 4–5 frases,
   **≤ 225 caracteres de voz por vídeo (≈ 900 al día, ~26.000 al mes de 30.000)**. Se renderizan los 4 candidatos.
@@ -82,7 +82,7 @@ Motivo: para monetizar hacen falta 4.000 horas de vídeo largo (las de Shorts no
 - vidiq_social_post_draft_create: un borrador por vídeo con TikTok + Instagram + YouTube (ajustes de playbook.md; poner publishAt
   también en el destino de YouTube). Candidatos 1–3 con las 3 franjas en orden; el candidato 4 sin hora (publishAt omitido).
 - Enviar a Marco (SendUserMessage + notificación push): los 4 vídeos NUMERADOS en orden de preferencia (enlace raw de GitHub, texto,
-  una línea de por qué), las 3 horas y una línea de qué se ha aprendido. Preguntar: "¿Cuáles publico? Responde con 3 números (p. ej. 1, 3, 4) o 'elige tú'."
+  una línea de por qué), las 3 horas y una línea de qué se ha aprendido. Preguntar: "Responde SÍ y publico 1, 2 y 3 (nombre y hora de cada uno), o dime otros 3 números." ("sí" y "elige tú" = candidatos 1, 2 y 3).
 - Sin respuesta de Marco no se publica nada. "elige tú" = publicar los candidatos 1, 2 y 3.
 - Antes de publicar, repetirle los elegidos POR NOMBRE (no solo por número), con su hora (el 25/11 se publicó el de la serpiente y él dice que no lo quería).
 - Cuando elija: con vidiq_social_post_draft_update poner a los 3 elegidos las 3 franjas en el orden en que los dijo (el que no tenga hora

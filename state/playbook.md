@@ -72,8 +72,17 @@ Sin cierre se ve más: coche robado (sin cierre) 87 % visto vs 66–72 % con cie
 9. **Mínimo 1 vídeo al día con gancho de ERROR o PÉRDIDA en lista** ("3 errores que te hacen PERDER dinero": 1,8 K vistas, 49 % retenido, 4,8 h; el mejor del mes).
 10. **Sin numeración "Dinero fácil #N"** en gancho ni título (4 de 8 se ahogaron, < 500 vistas). El dinero sigue primero, con cifra concreta o pérdida en el gancho.
 11. **Sin ganchos "X GRATIS" de objetos** (armas, autos, lanzacohetes: 22–25 % retenido). Recompensa = cifra en $ o error que evitas.
-12. Prueba de la semana 15–21/12: primera tarjeta en la frase 3 o después en 2 de 4 candidatos (la regla 1 se mantiene: mínimo 1 tarjeta).
-13. "Se quedaron viendo" bajó de 42 % a 35 % en una semana: objetivo inmediato **≥ 45 %**.
+12. ~~Prueba de la tarjeta tardía~~ CERRADA el 21/12 sin ganador: decide el formato (lista), no la posición. Mínimo 1 tarjeta; en las listas, siempre en la frase 4.
+13. "Se quedaron viendo" bajó de 42 % a 35 % en una semana: objetivo inmediato **≥ 45 %** (semana 14–20/12: 40,5 % en Studio).
+
+### Reglas de la revisión semanal del 21/12 (mandan sobre las de arriba si chocan)
+14. **Primero el stock.** Sin publicar desde el 15/12 el canal pasó de 3.784 vistas al día a 5. Mientras haya 4 o más vídeos terminados sin publicar, los candidatos salen del stock y no se gasta voz (excepción: parche o noticia útil del día).
+15. **2 listas de errores/pérdidas al día** (candidatos 1 y 3) + 1 de dinero con cifra concreta (candidato 2). Listas: 1.520 vistas y 53 % retenido; el resto, 1.101 y 40 %.
+16. **Prueba 22–28/12: la hora de la lista** (una a las 12:00 y otra a las 20:00 el mismo día). Horas sin cambios: 12:00 · 16:00 · 20:00.
+17. **Plantilla de lista:** "3 errores que te hacen PERDER…", gancho en el rótulo con la frase 1 sin caption, 1 sola tarjeta en la frase 4, Antonio, 16–18 s.
+18. Noticias: solo como candidato 4, salvo parche que cambie algo al jugador.
+19. Mensaje diario a Marco: los 3 vídeos por nombre con su hora y "Responde SÍ y publico estos 3". Sin respuesta no se publica nada (igual que siempre).
+20. "Se quedaron viendo": comparar solo el dato de YouTube Studio; el cociente de vidIQ sale más bajo (48 % frente a 57,1 % en el mismo vídeo).
 
 ### Vídeo largo semanal — EN PAUSA (Marco, 02/12: "lo dejamos en la recámara"; no subir hasta que lo pida)
 Recopilatorio de los Shorts de la semana en horizontal (pipeline/longform.py), 6–7 min, domingo 20:00, solo YouTube. Suma horas de vídeo

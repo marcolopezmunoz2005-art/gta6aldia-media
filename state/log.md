@@ -524,3 +524,5 @@ URLs de los tráileres renovadas: válidas hasta el 26/12 22:14 UTC. YouTube: 0/
 
 Borradores actualizados el 20/12 a las 23:3x (TikTok, IG y YouTube con publishAt; YouTube público, categoría 20). Voz nueva: 0 caracteres. 18/12_b (198cc655-…) queda con la hora del 20/12 ya pasada.
 URLs de los tráileres válidas hasta el 26/12 22:14 UTC. YouTube: 0/3 subidas gastadas el 20/12 (día de Los Ángeles). vidIQ: 140 créditos (5 gastados en la lectura de YouTube).
+
+21/12 18:55: revisión semanal (solo lectura en YouTube, TikTok e Instagram; no se ha publicado, borrado ni cambiado nada). En Studio el último Short publicado sigue siendo el del 15/12. Reglas nuevas 14–20 en playbook.md y sección "Semana 21/12" en learning.md. TikTok Studio e Instagram sin sesión en el navegador integrado. Miniatura del recopilatorio: no aplica (el del 06/12 no está publicado; en pausa).

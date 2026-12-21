@@ -363,3 +363,43 @@ Fuentes: YouTube Studio con sesión (canal, Shorts por vídeo, Audiencia, Ingres
 - Variable: posición de la primera tarjeta. Frase 4: 18/12_a y 17/12_c. Frase 2: 19/12_a y 17/12_b.
 - Orden: 1 "3 errores y la policía te atrapa" · 2 "3 errores que te hacen perder tu auto" (vuelve tras no proponerse desde el 17/12) · 3 "3 cosas que pierdes en el cap. 4" · 4 accidente del Sahara, hasta 37.500 $ (sin hora).
 - Investigado y descartado: truco del beso de Jason y Lucia para perder a la policía y vaciar tiendas sin testigos (VGTimes y PowerUp, 19/12) → lo llaman "exploit/hack" → regla: nada de exploits. Sin parche nuevo (último: 08/12).
+
+## Semana 21/12 (revisión semanal, leído el 21/12 a las 18:55 en YouTube Studio + perfiles públicos)
+Fuentes: YouTube Studio con sesión (canal por día, tabla por vídeo de 28 días, Audiencia, Ingresos). TikTok Studio e Instagram SIN sesión en el navegador integrado: de IG solo las reproducciones públicas; de TikTok solo seguidores y me gusta (el perfil público no carga los vídeos). Números por vídeo en scoreboard.csv (nota "revisión semanal 21/12").
+- **YouTube 7 días (14–20/12): 7,0 K vistas (la semana anterior, 14,2 K: la mitad), 12,9 h, +2 suscriptores.** 28 días: 59,1 K vistas, 114,5 h, +26. Total: **26 suscriptores** (faltan 974). Vídeo largo: **0 de 4.000 h** (en pausa). Vistas válidas de Shorts (90 días, dato del 16/12): 23 K.
+- **El canal se apagó al dejar de publicar.** Vistas por día: 14/12 2.591 · 15/12 3.784 · 16/12 444 · 17/12 167 · 18/12 39 · 19/12 20 · 20/12 5. Los Shorts antiguos no dan vistas: cada día sin publicar es un día a cero.
+- "Se quedaron viendo" del canal: 40,5 % en 7 días y 41,4 % en 28. Los 6 vídeos del 14–15/12 hacen 38,4 % de media (los del 09–12/12, 34,7 %): sube algo, pero solo por la lista de errores.
+- TikTok: 111 seguidores (igual), 4.318 me gusta (+93). IG: 527 seguidores (−5) y 123–166 reproducciones por reel: plano, sin diferencias entre temas.
+- Audiencia (28 días): México 22,9 %, EE. UU. 16,6 %, Argentina 10,4 %, España 8,2 %, Colombia 6,3 %. 99 % espectadores nuevos. TV 30,5 % del tiempo.
+- OJO con la métrica: el "% se quedaron" calculado con vidIQ (vistas con interacción / vistas) NO es el de Studio (3 errores del 15/12: 48 % en vidIQ, **57,1 % en Studio**). Para comparar vídeos entre semanas usar solo el de Studio; el de vidIQ sirve solo como orden aproximado.
+
+### Ganan
+- **"3 errores que te hacen PERDERLO TODO" (15/12, 12:00): 1.922 vistas, 57,1 % se quedaron, 88,7 % visto, 4,7 h, +2 suscriptores** (los únicos de la semana). Récord de vistas del canal.
+- **Lista de errores/pérdidas (5 vídeos en 28 días): 1.520 vistas, 53,3 %, 4,0 h y +9 suscriptores**, frente a 1.101 vistas, 39,6 %, 2,0 h de media en los otros 45. Es el único formato que gana en todo.
+- Dinero con cifra concreta y lugar: fábrica de peluches 1.144 · 42,6 % y cabaña 1.064 · 40,5 % (esta, con 25 me gusta y 3 compartidos, la más compartida de la semana).
+
+### Pierden
+- **Lanzacohetes GRATIS: 799 vistas, 27,2 %.** Los 3 vídeos "X GRATIS" hacen 964 vistas y 25,3 %: el peor formato.
+- "Dinero fácil #8" joyería: 1.009 vistas, 29,3 % (confirma la regla 10).
+- Noticias: suspensiones de Xbox 998 vistas, 33,8 %, 0 suscriptores; las 3 noticias del mes, 984 y 36,9 %.
+
+### Prueba de la tarjeta tardía — CERRADA sin ganador
+- Solo se publicaron 3 vídeos de la prueba (frase 4: 57,1 %; frase 3: 33,8 %; frase 2: 40,5 %).
+- Con todos los del mes con tarjeta: frase 2 = 35,7 % (n = 18), frase 3 o después = 41,2 % (n = 7). Pero la diferencia es el formato: sin contar listas, la tardía hace 32,9 % (n = 3) y la de la frase 2, 35,4 % (n = 17). La posición de la tarjeta no decide; la lista sí.
+
+### Voz (03–15/12)
+- Antonio 1.210 vistas · 39,1 % · +8 suscriptores (n = 13) vs Francisco 1.132 · 35,2 % · +4 (n = 12), sin los ahogados. Se confirma Antonio.
+
+### Horas
+- Vistas · se quedaron (sin ahogados): 12:00–14:59 1.322 · 45,8 % (n = 11); 15:00–18:59 1.120 · 38,5 % (n = 15); 19:00–22:00 1.087 · 39,7 % (n = 21).
+- Ojo: 3 de las 5 listas de errores salieron a las 12:00–12:30. Sin ellas el mediodía baja a 1.173 (solo un 6–8 % más): parte de la ventaja era del formato, no de la hora. Es lo que se prueba esta semana.
+- Audiencia (Madrid): lunes a viernes alta 21:00–01:00; sábado 17:00–02:00; domingo 18:00–01:00; muerta 05:00–14:00.
+- **Horas recomendadas: 12:00 · 16:00 · 20:00** (sin cambios).
+
+### Reglas nuevas (semana del 22/12 al 28/12)
+1. **Publicar es la prioridad n.º 1: primero el stock.** Hay 10 vídeos terminados sin publicar. No gastar voz en vídeos nuevos mientras queden 4 o más en stock (excepción: parche o noticia útil del día). Mensaje diario a Marco más corto: los 3 vídeos por nombre con su hora y "Responde SÍ y publico estos 3" (o los números si quiere cambiar).
+2. **2 listas de errores/pérdidas al día** (candidatos 1 y 3), con un tema de dinero con cifra concreta en medio (candidato 2).
+3. **Prueba de la semana (una sola variable): la hora de la lista.** Una lista a las 12:00 y otra a las 20:00 el mismo día; comparar vistas y "se quedaron viendo" de Studio en la revisión del 28/12.
+4. **Plantilla fija de las listas** (la de los dos récords, 09/12_a y 15/12_a): título "3 errores que te hacen PERDER…", gancho en el rótulo con la frase 1 sin caption, una sola tarjeta y en la frase 4, voz Antonio, 16–18 s. En el resto de vídeos la posición de la tarjeta da igual (mínimo 1).
+5. **Noticias fuera de los 3 primeros candidatos**, salvo parche que cambie algo al jugador. "X GRATIS" y "#N" siguen vetados.
+- Propuesta con el stock: 22/12 → 18/12_a (3 errores y la policía te atrapa) · 17/12_b (accidente, 37.500 $) · 17/12_c (3 errores con tu auto). 23/12 → 19/12_a (3 cosas del cap. 4) · 18/12_b (5.000 $ en casa de Jason) · 17/12_a (3 cosas del cap. 3).
