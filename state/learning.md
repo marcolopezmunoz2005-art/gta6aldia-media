@@ -403,3 +403,12 @@ Fuentes: YouTube Studio con sesión (canal por día, tabla por vídeo de 28 día
 4. **Plantilla fija de las listas** (la de los dos récords, 09/12_a y 15/12_a): título "3 errores que te hacen PERDER…", gancho en el rótulo con la frase 1 sin caption, una sola tarjeta y en la frase 4, voz Antonio, 16–18 s. En el resto de vídeos la posición de la tarjeta da igual (mínimo 1).
 5. **Noticias fuera de los 3 primeros candidatos**, salvo parche que cambie algo al jugador. "X GRATIS" y "#N" siguen vetados.
 - Propuesta con el stock: 22/12 → 18/12_a (3 errores y la policía te atrapa) · 17/12_b (accidente, 37.500 $) · 17/12_c (3 errores con tu auto). 23/12 → 19/12_a (3 cosas del cap. 4) · 18/12_b (5.000 $ en casa de Jason) · 17/12_a (3 cosas del cap. 3).
+
+## Lectura del 21/12 23:2x (sin lectura de pago)
+- Vuelve a publicarse: 18/12_a (19:05), 17/12_c (20:00) y 19/12_a (21:00) salieron bien en las 3 plataformas (vidIQ, gratis). Solo llevan 2–4 h: no se gastan 5 créditos en leerlos ahora; la lectura útil es la de mañana (≈ 27 h). vidIQ: 140 créditos.
+- Repo privado: sigue sin metricas/ ni clips/. URLs de los tráileres OK hasta el 26/12 22:14 UTC. Sin parche ni noticia oficial nueva (último: 08/12).
+
+## Prueba de hoy (22/12, horas 12:00 · 16:00 · 20:00) — semana de la hora de la lista
+- 0 caracteres de voz (regla 14: 7 vídeos en stock). Fotogramas revisados otra vez (8 por vídeo): sin franjas, textos completos, tarjetas legibles, sin rótulos de Rockstar; 18/12_b comparte el cartel de The Keys con 17/12_a (va sin hora).
+- Lista a las 12:00: 17/12_a (pérdidas del cap. 3). Lista a las 20:00: 17/12_d (3 cartas = 9.000 $). Ojo: la de las 20:00 es de dinero, no de errores → la prueba de la hora queda contaminada por el tipo de lista. En el stock ya no quedan listas de errores: para seguir la prueba hacen falta listas nuevas (voz) → preguntado a Marco.
+- Orden: 1 pérdidas del cap. 3 · 2 accidente del Sahara, hasta 37.500 $ · 3 tres cartas, 9.000 $ · 4 los 5.000 $ de casa de Jason (sin hora).

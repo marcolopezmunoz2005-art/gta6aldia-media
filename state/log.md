@@ -538,3 +538,15 @@ URLs de los tráileres válidas hasta el 26/12 22:14 UTC. YouTube: 0/3 subidas g
 
 No elegido: 2026-12-17_b (accidente del Sahara, ff3bbf4f-f211-4d06-bbed-308893129b60), sigue como borrador sin hora. vidIQ avisó de "pacing" (posts muy seguidos) en los de 19:05 y 20:00: se mantienen las horas de Marco.
 Stock sin publicar: 16/12_c, 16/12_d, 17/12_a, 17/12_b, 17/12_d, 18/12_b, 18/12_c.
+
+### Candidatos del 22/12 (horas 12:00 · 16:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-17_a | lista/pérdida: 3 cosas que pierdes al acabar el cap. 3 (Growler + garaje, carrera de Yago 3.800 $, bolsa roja 3.500 $); tarjeta en la frase 4 | Antonio | 12:00 | 75d735b4-74ca-4e8a-b2c2-b6f71fd98123 |
+| 2 | 2026-12-17_b | dinero/pérdida: accidente del camión Sahara, hasta 37.500 $; tarjetas en las frases 2 y 4 | Antonio | 16:00 | ff3bbf4f-f211-4d06-bbed-308893129b60 |
+| 3 | 2026-12-17_d | lista de dinero: 3 cartas doradas = 9.000 $ en el empeño; tarjetas en las frases 2 y 4 | Antonio | 20:00 | 8e5a4e88-3e55-4896-86f4-1c75ae5f7209 |
+| 4 | 2026-12-18_b | dinero/pérdida: los 5.000 $ de la casa de Jason; tarjeta en la frase 3 | Antonio | sin hora | 198cc655-16ff-4134-ad4e-b5c70930275b |
+
+Borradores actualizados el 21/12 a las 23:3x (TikTok, IG y YouTube con publishAt; YouTube público, categoría 20). Voz nueva: 0 caracteres (regla 14: 7 vídeos en stock).
+URLs de los tráileres válidas hasta el 26/12 22:14 UTC. YouTube: 3/3 subidas del 21/12 (Los Ángeles) gastadas a las 18:59 → si Marco elige antes de las 09:00 del 22/12, TikTok e IG en el momento y YouTube a las 09:02. vidIQ: 140 créditos.
+Stock sin publicar tras esta tanda: 16/12_c (3 códigos), 16/12_d (motel 900 $), 18/12_c (estiércol) + el que no se elija.
