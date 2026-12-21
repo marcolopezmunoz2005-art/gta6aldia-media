@@ -550,3 +550,15 @@ Stock sin publicar: 16/12_c, 16/12_d, 17/12_a, 17/12_b, 17/12_d, 18/12_b, 18/12_
 Borradores actualizados el 21/12 a las 23:3x (TikTok, IG y YouTube con publishAt; YouTube público, categoría 20). Voz nueva: 0 caracteres (regla 14: 7 vídeos en stock).
 URLs de los tráileres válidas hasta el 26/12 22:14 UTC. YouTube: 3/3 subidas del 21/12 (Los Ángeles) gastadas a las 18:59 → si Marco elige antes de las 09:00 del 22/12, TikTok e IG en el momento y YouTube a las 09:02. vidIQ: 140 créditos.
 Stock sin publicar tras esta tanda: 16/12_c (3 códigos), 16/12_d (motel 900 $), 18/12_c (estiércol) + el que no se elija.
+
+21/12 23:1x: Marco eligió "1-2-3 a esas horas" → 3 cosas que pierdes en el cap. 3 (12:00) · accidente del Sahara, hasta 37.500 $ (16:00) · 3 cartas que valen 9.000 $ (20:00).
+TikTok e IG programados con vidiq_social_post_publish a las 23:1x. YouTube: 3/3 subidas del 21/12 gastadas → se sube el 22/12 a las 09:02 (send_later trig_01Ky4EGuDcxeDBfUAh9ZBXEf) con su publishAt.
+No elegido: 2026-12-18_b (5.000 $ de casa de Jason, 198cc655-16ff-4134-ad4e-b5c70930275b), sigue como borrador sin hora.
+
+### Publicados el 22/12
+| Fecha | Hora | Vídeo | Tema | Plataformas | Enlace | postId |
+|---|---|---|---|---|---|---|
+| 2026-12-22 | 12:00 | 3 cosas que PIERDES al acabar el capítulo 3 de GTA 6 (2026-12-17_a) | lista/pérdida; tarjeta en la frase 4 (voz Antonio) | TikTok, IG (YT a las 09:02) | pendiente | 75d735b4-74ca-4e8a-b2c2-b6f71fd98123 |
+| 2026-12-22 | 16:00 | Si ves este accidente y te vas, pierdes hasta 37.500 $ (2026-12-17_b) | dinero/pérdida; tarjetas en las frases 2 y 4 (voz Antonio) | TikTok, IG (YT a las 09:02) | pendiente | ff3bbf4f-f211-4d06-bbed-308893129b60 |
+| 2026-12-22 | 20:00 | 3 cartas de GTA 6 que valen 9.000 $ (2026-12-17_d) | lista de dinero; tarjetas en las frases 2 y 4 (voz Antonio) | TikTok, IG (YT a las 09:02) | pendiente | 8e5a4e88-3e55-4896-86f4-1c75ae5f7209 |
+Stock sin publicar: 16/12_c, 16/12_d, 18/12_b, 18/12_c.
