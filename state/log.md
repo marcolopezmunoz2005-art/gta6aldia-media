@@ -526,3 +526,15 @@ Borradores actualizados el 20/12 a las 23:3x (TikTok, IG y YouTube con publishAt
 URLs de los tráileres válidas hasta el 26/12 22:14 UTC. YouTube: 0/3 subidas gastadas el 20/12 (día de Los Ángeles). vidIQ: 140 créditos (5 gastados en la lectura de YouTube).
 
 21/12 18:55: revisión semanal (solo lectura en YouTube, TikTok e Instagram; no se ha publicado, borrado ni cambiado nada). En Studio el último Short publicado sigue siendo el del 15/12. Reglas nuevas 14–20 en playbook.md y sección "Semana 21/12" en learning.md. TikTok Studio e Instagram sin sesión en el navegador integrado. Miniatura del recopilatorio: no aplica (el del 06/12 no está publicado; en pausa).
+
+21/12 18:58: Marco eligió 1, 2 y 3 para HOY a las 19:05 · 20:00 · 21:00 (horas suyas). Publicado con vidiq_social_post_publish a las 18:59 (TikTok e IG programados; YouTube subido al momento con publishAt → 3/3 subidas del 21/12 de Los Ángeles gastadas, se reinician el 22/12 a las 09:00).
+
+### Publicados el 21/12
+| Fecha | Hora | Vídeo | Tema | Plataformas | Enlace | postId |
+|---|---|---|---|---|---|---|
+| 2026-12-21 | 19:05 | 3 errores por los que la policía SIEMPRE te atrapa en GTA 6 (2026-12-18_a) | lista de errores; tarjeta en la frase 4 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=66-y5YR8Fww (TikTok/IG a su hora) | 65b31e24-79f5-481a-b59f-a4da2ae6de1c |
+| 2026-12-21 | 20:00 | 3 errores que te hacen PERDER tu auto en GTA 6 (2026-12-17_c) | lista de errores; tarjeta en la frase 4 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=8PCLJD-t5tw (TikTok/IG a su hora) | 2134de2a-32a8-412d-8cef-9adf42786de4 |
+| 2026-12-21 | 21:00 | 3 cosas que PIERDES si acabas el capítulo 4 de GTA 6 (2026-12-19_a) | lista/pérdida con cifras; tarjeta en la frase 2 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=fq1bPDa7d-Y (TikTok/IG a su hora) | 0b28899d-c491-4ba3-88fb-e950ae75e417 |
+
+No elegido: 2026-12-17_b (accidente del Sahara, ff3bbf4f-f211-4d06-bbed-308893129b60), sigue como borrador sin hora. vidIQ avisó de "pacing" (posts muy seguidos) en los de 19:05 y 20:00: se mantienen las horas de Marco.
+Stock sin publicar: 16/12_c, 16/12_d, 17/12_a, 17/12_b, 17/12_d, 18/12_b, 18/12_c.
