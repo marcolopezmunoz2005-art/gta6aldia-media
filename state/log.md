@@ -563,3 +563,14 @@ No elegido: 2026-12-18_b (5.000 $ de casa de Jason, 198cc655-16ff-4134-ad4e-b5c7
 | 2026-12-22 | 20:00 | 3 cartas de GTA 6 que valen 9.000 $ (2026-12-17_d) | lista de dinero; tarjetas en las frases 2 y 4 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=Z534t20fRHo (TikTok/IG a su hora) | 8e5a4e88-3e55-4896-86f4-1c75ae5f7209 |
 Stock sin publicar: 16/12_c, 16/12_d, 18/12_b, 18/12_c.
 22/12 09:0x: YouTube de los 3 subido con publishAt (vidIQ había vuelto a borrar el publishAt de YouTube: repuesto antes de publicar). 3/3 subidas del 22/12 (Los Ángeles) gastadas; se reinician el 23/12 a las 09:00.
+
+### Candidatos del 23/12 (horas 12:00 · 16:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-18_b | dinero/pérdida: los 5.000 $ de la casa de Jason (cap. 2); tarjeta en la frase 3 | Antonio | 12:00 | 198cc655-16ff-4134-ad4e-b5c70930275b |
+| 2 | 2026-12-16_c | lista de secretos: 3 códigos de cajas fuertes (Watson Bay 1819, La Cascara 6969, Kingpin 0300); tarjetas en las frases 2 y 4 | Antonio | 16:00 | 714d8faf-9d29-4ddc-86f8-8845e4519b54 |
+| 3 | 2026-12-16_d | pérdida: la deuda del motel Starlet (900 $, collar de Lucia), antes de acabar el cap. 2; tarjeta en la frase 3 | Antonio | 20:00 | 33b87c2e-9093-4d27-a24a-8354d728ee12 |
+| 4 | 2026-12-18_c | truco: joyerías con un tractor de estiércol, sin disparar; tarjeta en la frase 2 | Antonio | sin hora | d620f07e-4393-453a-938f-2e063a4dcfd8 |
+
+Borradores actualizados el 22/12 a las 23:3x (TikTok, IG y YouTube con publishAt; YouTube público, categoría 20). Voz nueva: 0 caracteres (regla 14: 4 vídeos en stock; tras esta tanda queda 1 → la rutina del 23/12 hace vídeos nuevos).
+URLs de los tráileres válidas hasta el 26/12 22:14 UTC. YouTube: 3/3 subidas del 22/12 (Los Ángeles) gastadas a las 09:0x → si Marco elige antes de las 09:00 del 23/12, TikTok e IG en el momento y YouTube a las 09:02. vidIQ: 135 créditos (5 gastados en una lectura de YouTube que salió vacía).

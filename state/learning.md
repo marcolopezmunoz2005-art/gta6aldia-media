@@ -412,3 +412,13 @@ Fuentes: YouTube Studio con sesión (canal por día, tabla por vídeo de 28 día
 - 0 caracteres de voz (regla 14: 7 vídeos en stock). Fotogramas revisados otra vez (8 por vídeo): sin franjas, textos completos, tarjetas legibles, sin rótulos de Rockstar; 18/12_b comparte el cartel de The Keys con 17/12_a (va sin hora).
 - Lista a las 12:00: 17/12_a (pérdidas del cap. 3). Lista a las 20:00: 17/12_d (3 cartas = 9.000 $). Ojo: la de las 20:00 es de dinero, no de errores → la prueba de la hora queda contaminada por el tipo de lista. En el stock ya no quedan listas de errores: para seguir la prueba hacen falta listas nuevas (voz) → preguntado a Marco.
 - Orden: 1 pérdidas del cap. 3 · 2 accidente del Sahara, hasta 37.500 $ · 3 tres cartas, 9.000 $ · 4 los 5.000 $ de casa de Jason (sin hora).
+
+## Lectura del 22/12 23:2x (YouTube, vidIQ channel_analytics por vídeo, 5 créditos; SIN datos)
+- La consulta por vídeo de los 6 Shorts publicados el 21/12 (19:05–21:00) y el 22/12 (12:00–20:00) devolvió 0 filas: YouTube Analytics va con ~48 h de retraso. 5 créditos gastados sin dato (vidIQ: 135). Regla: no leer Analytics hasta que el vídeo tenga ≥ 48 h (los del 21/12, desde la rutina del 23/12). vidiq_video_stats también cuesta 5 por vídeo: no usarlo.
+- Las 18 publicaciones del 21–22/12 (TikTok, IG y YouTube) salieron bien (vidIQ, completed). Repo privado: sigue sin metricas/ ni clips/. URLs de los tráileres OK hasta el 26/12 22:14 UTC (no se ha renderizado).
+- Sin parche ni noticia oficial nueva (último: 08/12; facts #135). Sigue valiendo: lista de errores/pérdida > dinero con cifra > secretos.
+
+## Prueba de hoy (23/12, horas 12:00 · 16:00 · 20:00) — semana de la hora de la lista
+- 0 caracteres de voz (regla 14: quedaban exactamente 4 vídeos en stock). Fotogramas revisados otra vez (8 por vídeo): sin franjas, textos completos, tarjetas legibles, sin rótulos de Rockstar.
+- La prueba de la hora de la lista NO se puede hacer hoy: en el stock no queda ninguna lista de errores (solo la lista de 3 códigos, a las 16:00). Se retoma el 24/12 con listas nuevas: tras esta tanda el stock baja a 1 → la rutina del 23/12 hace 3 vídeos nuevos con voz (2 listas de errores para las 12:00 y las 20:00 + 1 de dinero con cifra).
+- Orden: 1 los 5.000 $ de casa de Jason (pérdida + cifra, 12:00) · 2 3 códigos de cajas fuertes (lista, 16:00) · 3 deuda del motel Starlet, 900 $ (pérdida, 20:00) · 4 joyerías con estiércol (sin hora).
