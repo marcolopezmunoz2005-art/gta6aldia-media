@@ -558,7 +558,8 @@ No elegido: 2026-12-18_b (5.000 $ de casa de Jason, 198cc655-16ff-4134-ad4e-b5c7
 ### Publicados el 22/12
 | Fecha | Hora | Vídeo | Tema | Plataformas | Enlace | postId |
 |---|---|---|---|---|---|---|
-| 2026-12-22 | 12:00 | 3 cosas que PIERDES al acabar el capítulo 3 de GTA 6 (2026-12-17_a) | lista/pérdida; tarjeta en la frase 4 (voz Antonio) | TikTok, IG (YT a las 09:02) | pendiente | 75d735b4-74ca-4e8a-b2c2-b6f71fd98123 |
-| 2026-12-22 | 16:00 | Si ves este accidente y te vas, pierdes hasta 37.500 $ (2026-12-17_b) | dinero/pérdida; tarjetas en las frases 2 y 4 (voz Antonio) | TikTok, IG (YT a las 09:02) | pendiente | ff3bbf4f-f211-4d06-bbed-308893129b60 |
-| 2026-12-22 | 20:00 | 3 cartas de GTA 6 que valen 9.000 $ (2026-12-17_d) | lista de dinero; tarjetas en las frases 2 y 4 (voz Antonio) | TikTok, IG (YT a las 09:02) | pendiente | 8e5a4e88-3e55-4896-86f4-1c75ae5f7209 |
+| 2026-12-22 | 12:00 | 3 cosas que PIERDES al acabar el capítulo 3 de GTA 6 (2026-12-17_a) | lista/pérdida; tarjeta en la frase 4 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=kL8fPS-clwY (TikTok/IG a su hora) | 75d735b4-74ca-4e8a-b2c2-b6f71fd98123 |
+| 2026-12-22 | 16:00 | Si ves este accidente y te vas, pierdes hasta 37.500 $ (2026-12-17_b) | dinero/pérdida; tarjetas en las frases 2 y 4 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=kpupHqPIoiA (TikTok/IG a su hora) | ff3bbf4f-f211-4d06-bbed-308893129b60 |
+| 2026-12-22 | 20:00 | 3 cartas de GTA 6 que valen 9.000 $ (2026-12-17_d) | lista de dinero; tarjetas en las frases 2 y 4 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=Z534t20fRHo (TikTok/IG a su hora) | 8e5a4e88-3e55-4896-86f4-1c75ae5f7209 |
 Stock sin publicar: 16/12_c, 16/12_d, 18/12_b, 18/12_c.
+22/12 09:0x: YouTube de los 3 subido con publishAt (vidIQ había vuelto a borrar el publishAt de YouTube: repuesto antes de publicar). 3/3 subidas del 22/12 (Los Ángeles) gastadas; se reinician el 23/12 a las 09:00.
