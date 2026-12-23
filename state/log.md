@@ -574,3 +574,14 @@ Stock sin publicar: 16/12_c, 16/12_d, 18/12_b, 18/12_c.
 
 Borradores actualizados el 22/12 a las 23:3x (TikTok, IG y YouTube con publishAt; YouTube público, categoría 20). Voz nueva: 0 caracteres (regla 14: 4 vídeos en stock; tras esta tanda queda 1 → la rutina del 23/12 hace vídeos nuevos).
 URLs de los tráileres válidas hasta el 26/12 22:14 UTC. YouTube: 3/3 subidas del 22/12 (Los Ángeles) gastadas a las 09:0x → si Marco elige antes de las 09:00 del 23/12, TikTok e IG en el momento y YouTube a las 09:02. vidIQ: 135 créditos (5 gastados en una lectura de YouTube que salió vacía).
+
+23/12 14:4x: Marco eligió "1-2-3" a las 15:00 · 18:00 · 21:00 (horas suyas). Publicado con vidiq_social_post_publish a las 14:4x (TikTok e IG programados; YouTube subido al momento con publishAt → 3/3 subidas del 23/12 de Los Ángeles gastadas, se reinician el 24/12 a las 09:00).
+
+### Publicados el 23/12
+| Fecha | Hora | Vídeo | Tema | Plataformas | Enlace | postId |
+|---|---|---|---|---|---|---|
+| 2026-12-23 | 15:00 | ¿Perdiste tu dinero? Aún hay 5.000 $ en casa de Jason (2026-12-18_b) | dinero/pérdida; tarjeta en la frase 3 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=nWhEckDezFI (TikTok/IG a su hora) | 198cc655-16ff-4134-ad4e-b5c70930275b |
+| 2026-12-23 | 18:00 | Guarda estos 3 códigos de GTA 6 (2026-12-16_c) | lista de secretos (cajas fuertes); tarjetas en las frases 2 y 4 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=WvJkuVUzJhc (TikTok/IG a su hora) | 714d8faf-9d29-4ddc-86f8-8845e4519b54 |
+| 2026-12-23 | 21:00 | Esta deuda de GTA 6 sube si no la pagas: 900 $ (2026-12-16_d) | pérdida; tarjeta en la frase 3 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=znAlTBMASDY (TikTok/IG a su hora) | 33b87c2e-9093-4d27-a24a-8354d728ee12 |
+No elegido: 2026-12-18_c (joyerías con estiércol, d620f07e-4393-453a-938f-2e063a4dcfd8), sigue como borrador sin hora.
+Stock sin publicar: 18/12_c (1 vídeo) → la rutina del 23/12 hace vídeos nuevos con voz.
