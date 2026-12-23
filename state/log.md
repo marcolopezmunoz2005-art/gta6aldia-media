@@ -585,3 +585,15 @@ URLs de los tráileres válidas hasta el 26/12 22:14 UTC. YouTube: 3/3 subidas d
 | 2026-12-23 | 21:00 | Esta deuda de GTA 6 sube si no la pagas: 900 $ (2026-12-16_d) | pérdida; tarjeta en la frase 3 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=znAlTBMASDY (TikTok/IG a su hora) | 33b87c2e-9093-4d27-a24a-8354d728ee12 |
 No elegido: 2026-12-18_c (joyerías con estiércol, d620f07e-4393-453a-938f-2e063a4dcfd8), sigue como borrador sin hora.
 Stock sin publicar: 18/12_c (1 vídeo) → la rutina del 23/12 hace vídeos nuevos con voz.
+
+### Candidatos del 24/12 (horas 12:00 · 16:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-24_a | lista de errores: 3 errores que arruinan tu robo (banco sin inhibidor de tinte, cámara en la nube, huir en tu auto → depósito); tarjeta en la frase 4 | Antonio | 12:00 | e845e4e7-28ac-4214-82bd-8cdbef9abc74 |
+| 2 | 2026-12-24_b | dinero con cifra: cocodrilo legendario, hasta 28.250 $ (isla entre Wetman Bay y Cottonmouth); tarjetas en las frases 2 (mapa) y 4 (recompensa) | Antonio | 16:00 | 29702f8a-09e0-4269-b131-9d9fecaa89cc |
+| 3 | 2026-12-24_c | lista de errores: 3 errores que te hacen perder dinero cazando (2 disparos, rifle grande, acercarte en auto); tarjeta en la frase 4 | Antonio | 20:00 | c194c1d1-add3-4efc-a073-b312a5f2355d |
+| 4 | 2026-12-18_c | truco: joyerías con un tractor de estiércol, sin disparar; tarjeta en la frase 2 | Antonio | sin hora | d620f07e-4393-453a-938f-2e063a4dcfd8 |
+
+Borradores listos el 23/12 a las 23:4x (TikTok, IG y YouTube con publishAt; YouTube público, categoría 20). Voz nueva: 219 + 214 + 211 = 644 caracteres.
+URLs de los tráileres válidas hasta el 26/12 22:14 UTC (la rutina del 24/12 o del 25/12 debe renovarlas antes de renderizar). YouTube: 3/3 subidas del 23/12 (Los Ángeles) gastadas a las 14:4x → si Marco elige antes de las 09:00 del 24/12, TikTok e IG en el momento y YouTube a las 09:02. vidIQ: 130 créditos (5 en la lectura de YouTube).
+Stock sin publicar tras esta tanda: 18/12_c + el que no se elija.

@@ -422,3 +422,13 @@ Fuentes: YouTube Studio con sesión (canal por día, tabla por vídeo de 28 día
 - 0 caracteres de voz (regla 14: quedaban exactamente 4 vídeos en stock). Fotogramas revisados otra vez (8 por vídeo): sin franjas, textos completos, tarjetas legibles, sin rótulos de Rockstar.
 - La prueba de la hora de la lista NO se puede hacer hoy: en el stock no queda ninguna lista de errores (solo la lista de 3 códigos, a las 16:00). Se retoma el 24/12 con listas nuevas: tras esta tanda el stock baja a 1 → la rutina del 23/12 hace 3 vídeos nuevos con voz (2 listas de errores para las 12:00 y las 20:00 + 1 de dinero con cifra).
 - Orden: 1 los 5.000 $ de casa de Jason (pérdida + cifra, 12:00) · 2 3 códigos de cajas fuertes (lista, 16:00) · 3 deuda del motel Starlet, 900 $ (pérdida, 20:00) · 4 joyerías con estiércol (sin hora).
+
+## Lectura del 23/12 23:2x (YouTube, vidIQ channel_analytics por vídeo, 5 créditos; ~50 h)
+- Los 3 del 21/12 (19:05–21:00, horas de Marco): "3 errores y la policía te atrapa" **1.294 vistas**, 46,8 % con interacción (cociente vidIQ), 90,6 % visto de media; "3 errores… perder tu auto" 1.145 · 49,2 % · 81,4 %; "3 cosas que pierdes en el cap. 4" 1.119 · 45,3 % · 79,3 %, **+3 suscriptores** (el único que suma). Vuelven a la media del canal en 2 días tras 6 días sin publicar.
+- Los del 22/12 aún sin datos (Analytics va con ~48 h de retraso): se leen el 24/12. Las 27 publicaciones del 21–23/12 salieron bien (vidIQ, completed). vidIQ: 130 créditos. Repo privado: sigue sin metricas/ ni clips/. URLs de los tráileres OK hasta el 26/12 22:14 UTC.
+- Confirma: la lista de errores gana en vistas (1.294 y 1.145) y la lista con cifras suma suscriptores. Sin parche ni noticia oficial nueva (facts #136).
+
+## Prueba de hoy (24/12, horas 12:00 · 16:00 · 20:00) — semana de la hora de la lista
+- Stock agotado (queda 1: 18/12_c) → 3 vídeos nuevos con voz: 219 + 214 + 211 = **644 caracteres**. Antonio, sin cierre, 16,6–18,9 s.
+- Prueba de la hora de la lista (retomada): lista de errores a las 12:00 (24/12_a, robo: tinte, nube, depósito) y otra a las 20:00 (24/12_c, caza). En medio, dinero con cifra (24/12_b, cocodrilo legendario 28.250 $). Ojo: 24/12_b y 24/12_c son los dos de caza → si Marco quiere variedad, cambiar uno por el 4 (estiércol).
+- Editor: los planos elegidos a mano de < 0,8 s (T_21, T_39, L_05, L_11, T_32, T_24, L_25) los quita la regla del "destello" y mete otros de 18/12_c. En la 2.ª pasada solo planos ≥ 1 s: repetidos entre los 3 solo detrás de tarjetas (T_10, T_08, T_33). Fotogramas revisados (8 por vídeo): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar.
