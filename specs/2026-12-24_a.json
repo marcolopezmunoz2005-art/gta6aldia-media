@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-24_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "3 ERRORES QUE\nARRUINAN TU ROBO",
+ "lines": [
+  {
+   "text": "Tres errores que arruinan tu robo.",
+   "caption": "",
+   "tags": [
+    "robbery",
+    "action"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_24b",
+    "L_28b",
+    "L_13"
+   ]
+  },
+  {
+   "text": "Uno: el banco antes del capítulo tres. El tinte lo estropea.",
+   "caption": "1. BANCO ANTES\nDEL CAPÍTULO 3",
+   "tags": [
+    "interior",
+    "alarm"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_25",
+    "L_10"
+   ]
+  },
+  {
+   "text": "Dos: fiarte de borrar la cámara. La de la nube se queda.",
+   "caption": "2. LA NUBE\nNO SE BORRA",
+   "tags": [
+    "interior",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_12",
+    "T_23",
+    "T_36"
+   ]
+  },
+  {
+   "text": "Tres: huir en tu auto. Si te atrapan, va al depósito.",
+   "caption": "3. TU AUTO\nACABA EN EL DEPÓSITO",
+   "tags": [
+    "police",
+    "cars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_28c",
+    "T_11"
+   ],
+   "gfx": {
+    "type": "list",
+    "pill": "❌ NO LO HAGAS",
+    "title": "Así arruinas el robo",
+    "items": [
+     "Banco sin el inhibidor de tinte",
+     "Cámara: la nube no se borra",
+     "Huir en tu propio auto"
+    ]
+   }
+  },
+  {
+   "text": "¿Banco o tienda?",
+   "caption": "¿BANCO O\nTIENDA?",
+   "tags": [
+    "chars",
+    "cars"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "T_14"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

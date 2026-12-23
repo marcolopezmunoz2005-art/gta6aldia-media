@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-24_c",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "3 ERRORES DE CAZA\nQUE TE HACEN PERDER $",
+ "lines": [
+  {
+   "text": "Tres errores que te hacen perder dinero cazando.",
+   "caption": "",
+   "tags": [
+    "action",
+    "explosion"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_20d",
+    "L_29",
+    "T_33"
+   ]
+  },
+  {
+   "text": "Uno: disparar dos veces. La pieza vale menos.",
+   "caption": "1. DOS DISPAROS\nLA PIEZA VALE MENOS",
+   "tags": [
+    "action",
+    "heights"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_16",
+    "L_20"
+   ]
+  },
+  {
+   "text": "Dos: el rifle grande en animales pequeños. Se estropean.",
+   "caption": "2. RIFLE GRANDE\nEN ANIMALES PEQUEÑOS",
+   "tags": [
+    "action",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_23",
+    "L_04",
+    "T_08"
+   ]
+  },
+  {
+   "text": "Tres: acercarte en auto. El motor los espanta.",
+   "caption": "3. EN AUTO NO:\nEL MOTOR LOS ESPANTA",
+   "tags": [
+    "cars",
+    "map"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_01",
+    "L_08",
+    "T_13"
+   ],
+   "gfx": {
+    "type": "list",
+    "pill": "🦌 PARA COBRAR MÁS",
+    "title": "Caza así",
+    "items": [
+     "Un solo disparo",
+     "Arma pequeña, animal pequeño",
+     "Acércate a pie"
+    ]
+   }
+  },
+  {
+   "text": "¿Caza o atracos?",
+   "caption": "¿CAZA O\nATRACOS?",
+   "tags": [
+    "cars",
+    "plane"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "T_22",
+    "L_15"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-24_b",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "ESTE COCODRILO\nVALE 28.250 $",
+ "lines": [
+  {
+   "text": "Este cocodrilo te paga hasta veintiocho mil dólares.",
+   "caption": "",
+   "tags": [
+    "water",
+    "nature"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_40",
+    "T_20"
+   ]
+  },
+  {
+   "text": "Está en una isla entre Wetman Bay y el lago Cottonmouth.",
+   "caption": "ISLA ENTRE WETMAN BAY\nY EL LAGO COTTONMOUTH",
+   "tags": [
+    "map",
+    "water"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_19",
+    "L_01b"
+   ],
+   "gfx": {
+    "type": "map",
+    "pill": "🐊 COCODRILO LEGENDARIO",
+    "title": "Está en una isla",
+    "place": "Entre Wetman Bay y Cottonmouth",
+    "area": "Leonida",
+    "water": true
+   }
+  },
+  {
+   "text": "Espera el aviso de Bret y ve con Jason.",
+   "caption": "ESPERA EL AVISO\nDE BRET · CON JASON",
+   "tags": [
+    "chars",
+    "phone"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_15",
+    "L_02"
+   ]
+  },
+  {
+   "text": "Lleva el rifle SM-69. Y ojo: solo paga una vez.",
+   "caption": "RIFLE SM-69\nSOLO PAGA UNA VEZ",
+   "tags": [
+    "beach",
+    "water"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_03",
+    "T_01",
+    "T_10"
+   ],
+   "gfx": {
+    "type": "reward",
+    "pill": "🐊 PIEZA PERFECTA",
+    "title": "Cocodrilo legendario",
+    "value": 28250,
+    "prefix": "hasta ",
+    "sub": "Se lo vendes a Bret · paga una sola vez"
+   }
+  },
+  {
+   "text": "¿Cocodrilo o jabalí?",
+   "caption": "¿COCODRILO\nO JABALÍ?",
+   "tags": [
+    "chars",
+    "beach"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "T_27",
+    "L_17"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
