@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-26_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "CARRERAS: 3 ERRORES\nQUE TE HACEN PERDER",
+ "lines": [
+  {
+   "text": "Tres errores que te hacen perder en las carreras.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "driving"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_04"
+   ]
+  },
+  {
+   "text": "Uno: mejorar de más tu auto. No te deja correr.",
+   "caption": "1. MEJORAR DE MÁS\nTU AUTO",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_02",
+    "L_17"
+   ]
+  },
+  {
+   "text": "Dos: alquilar en cada intento. Pagas otra vez.",
+   "caption": "2. ALQUILAR EN\nCADA INTENTO",
+   "tags": [
+    "cars",
+    "highway"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_08",
+    "T_08"
+   ]
+  },
+  {
+   "text": "Tres: quedar cuarto. Solo pagan a tres.",
+   "caption": "3. SOLO PAGAN\nA LOS 3 PRIMEROS",
+   "tags": [
+    "cars",
+    "night"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_33",
+    "L_01"
+   ],
+   "gfx": {
+    "type": "list",
+    "pill": "❌ NO LO HAGAS",
+    "title": "Así pierdes en las carreras",
+    "items": [
+     "Mejorar el auto por encima del límite",
+     "Alquilar en cada intento",
+     "Quedar cuarto: solo cobran 3"
+    ]
+   }
+  },
+  {
+   "text": "¿Tu auto o uno alquilado?",
+   "caption": "¿TU AUTO O UNO\nALQUILADO?",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "L_16"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

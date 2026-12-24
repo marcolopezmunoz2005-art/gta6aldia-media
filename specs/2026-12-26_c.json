@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-26_c",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "UN DISPARO MAL\nTE CUESTA 10.000 $",
+ "lines": [
+  {
+   "text": "Este disparo te puede costar diez mil dólares.",
+   "caption": "",
+   "tags": [
+    "nature",
+    "action"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_09",
+    "L_28"
+   ]
+  },
+  {
+   "text": "Al cazar a Mr. Mangrove con Kirk, eliges a quién disparar.",
+   "caption": "CAZANDO A\nMR. MANGROVE",
+   "tags": [
+    "nature",
+    "water"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_20",
+    "T_40"
+   ]
+  },
+  {
+   "text": "Si disparas a Kirk o a nadie, no cobras.",
+   "caption": "A KIRK O A NADIE:\nNO COBRAS",
+   "tags": [
+    "action",
+    "night"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_20d",
+    "L_26"
+   ],
+   "gfx": {
+    "type": "versus",
+    "pill": "🎯 LA ELECCIÓN",
+    "title": "¿A quién disparas?",
+    "items": [
+     {
+      "label": "Kirk o nadie",
+      "v": 0,
+      "unit": " $"
+     },
+     {
+      "label": "Mr. Mangrove",
+      "v": 10000,
+      "unit": " $"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Habla antes con Kirk: te ofrece diez mil.",
+   "caption": "HABLA ANTES:\nTE OFRECE 10.000 $",
+   "tags": [
+    "chars",
+    "heights"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_15",
+    "T_27"
+   ]
+  },
+  {
+   "text": "¿Kirk o Mr. Mangrove?",
+   "caption": "¿KIRK O\nMR. MANGROVE?",
+   "tags": [
+    "chars"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "T_14"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

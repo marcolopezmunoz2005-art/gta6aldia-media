@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-26_b",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "NO PAGUES 5.000 $\nPOR ESTA FURGONETA",
+ "lines": [
+  {
+   "text": "No pagues cinco mil dólares por esta furgoneta.",
+   "caption": "",
+   "tags": [
+    "nightlife",
+    "street"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_07",
+    "T_37"
+   ]
+  },
+  {
+   "text": "En el encargo de Kyle, te piden cinco mil.",
+   "caption": "KYLE: TE PIDEN\n5.000 $",
+   "tags": [
+    "bar",
+    "nightlife"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_25",
+    "T_18"
+   ]
+  },
+  {
+   "text": "Y Kyle solo te paga unos mil. Pierdes dinero.",
+   "caption": "KYLE PAGA\nUNOS 1.000 $",
+   "tags": [
+    "interior",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_23",
+    "L_23"
+   ],
+   "gfx": {
+    "type": "versus",
+    "pill": "💸 LAS CUENTAS",
+    "title": "Pagas vs cobras",
+    "items": [
+     {
+      "label": "Pagas",
+      "v": 5000,
+      "unit": " $"
+     },
+     {
+      "label": "Kyle te paga",
+      "v": 1000,
+      "unit": " $"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ofrece su avioneta como garantía: no pagas nada.",
+   "caption": "SU AVIONETA COMO\nGARANTÍA: 0 $",
+   "tags": [
+    "plane",
+    "cars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_21",
+    "T_41"
+   ]
+  },
+  {
+   "text": "¿Negocias o la robas?",
+   "caption": "¿NEGOCIAS O\nLA ROBAS?",
+   "tags": [
+    "action",
+    "night"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "L_20"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
