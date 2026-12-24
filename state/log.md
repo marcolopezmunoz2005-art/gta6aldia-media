@@ -609,3 +609,15 @@ Stock sin publicar tras esta tanda: 18/12_c + el que no se elija.
 | 2026-12-25 | 20:00 | Así vacían joyerías en GTA 6 sin disparar (2026-12-18_c) | truco; tarjeta en la frase 2 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=KJq7ygknuAE (TikTok/IG a su hora) | d620f07e-4393-453a-938f-2e063a4dcfd8 |
 No elegido: 2026-12-24_c (3 errores cazando, c194c1d1-add3-4efc-a073-b312a5f2355d), sigue como borrador con la hora vieja (24/12 20:00, ya pasada).
 Stock sin publicar: 24/12_c (1 vídeo).
+
+### Candidatos del 26/12 (horas 12:00 · 16:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-26_a | lista de errores: 3 errores que te hacen perder dinero en las carreras (mejorar de más, alquilar en cada intento, quedar cuarto); tarjeta en la frase 4 | Antonio | 12:00 | c82de2d5-279c-4127-b99a-616de9c5981b |
+| 2 | 2026-12-26_b | dinero/pérdida con cifra: no pagues 5.000 $ por la furgoneta de Kyle (avioneta como garantía = 0 $); tarjeta versus en la frase 3 | Antonio | 16:00 | ac5159c6-8180-4dbe-a7d3-0cfcd68544fc |
+| 3 | 2026-12-24_c | lista de errores: 3 errores que te hacen perder dinero cazando; tarjeta en la frase 4 (stock) | Antonio | 20:00 | c194c1d1-add3-4efc-a073-b312a5f2355d |
+| 4 | 2026-12-26_c | dinero/decisión: un disparo mal te cuesta 10.000 $ (Kirk y Mr. Mangrove); tarjeta versus en la frase 3 | Antonio | sin hora | 41d715e5-26ee-4da7-b2b2-bb94e299e6f0 |
+
+Borradores listos el 24/12 a las 23:5x (TikTok, IG y YouTube con publishAt; YouTube público, categoría 20; 24/12_c movido del 24/12 20:00 al 26/12 20:00). Voz nueva: 206 + 203 + 206 = 615 caracteres.
+URLs de los tráileres válidas hasta el 26/12 22:14 UTC → **la rutina del 25/12 debe renovarlas antes de renderizar** (vidiq_video_upload con los uploadId de config.json). YouTube: 3/3 subidas del 24/12 (Los Ángeles) gastadas a las 23:0x → si Marco elige antes de las 09:00 del 25/12, TikTok e IG en el momento y YouTube a partir de las 09:00 (el 25/12 no hay más subidas de YouTube previstas). vidIQ: 125 créditos.
+Stock sin publicar tras esta tanda: el que no se elija.

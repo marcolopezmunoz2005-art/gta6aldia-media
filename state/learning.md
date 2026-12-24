@@ -432,3 +432,15 @@ Fuentes: YouTube Studio con sesión (canal por día, tabla por vídeo de 28 día
 - Stock agotado (queda 1: 18/12_c) → 3 vídeos nuevos con voz: 219 + 214 + 211 = **644 caracteres**. Antonio, sin cierre, 16,6–18,9 s.
 - Prueba de la hora de la lista (retomada): lista de errores a las 12:00 (24/12_a, robo: tinte, nube, depósito) y otra a las 20:00 (24/12_c, caza). En medio, dinero con cifra (24/12_b, cocodrilo legendario 28.250 $). Ojo: 24/12_b y 24/12_c son los dos de caza → si Marco quiere variedad, cambiar uno por el 4 (estiércol).
 - Editor: los planos elegidos a mano de < 0,8 s (T_21, T_39, L_05, L_11, T_32, T_24, L_25) los quita la regla del "destello" y mete otros de 18/12_c. En la 2.ª pasada solo planos ≥ 1 s: repetidos entre los 3 solo detrás de tarjetas (T_10, T_08, T_33). Fotogramas revisados (8 por vídeo): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar.
+
+## Lectura del 24/12 23:2x (YouTube, vidIQ channel_analytics por vídeo, 5 créditos; datos hasta el 24/12)
+- Los 3 del 21/12 (~75 h): "3 cosas que PIERDES en el cap. 4" **1.819 vistas** (46,0 % con interacción, 84,0 % visto, +3 suscriptores, 22 me gusta: el mejor de la semana); "3 errores y la policía te atrapa" 1.487 · 47,2 % · 89,0 %; "3 errores… perder tu auto" 1.432 · 49,8 % · 78,1 %.
+- Los 3 del 22/12 (~51–59 h): "3 cosas que PIERDES en el cap. 3" (12:00) **1.125** · 44,4 % · **91,6 % visto** · +1; accidente del Sahara, 37.500 $ (16:00) 860 · 38,8 % · 61,4 %; 3 cartas, 9.000 $ (20:00) 850 · 42,9 % · 68,1 % · +1.
+- Prueba de la hora de la lista (22/12): 12:00 → 1.125 vs 20:00 → 850, pero la de las 20:00 era de dinero, no de errores → no concluyente (sigue la prueba).
+- Confirma: las listas de errores/pérdidas sacan ~1.100–1.800 y el resto ~850. "Lo que PIERDES al acabar el capítulo N" es ya el mejor formato (cap. 4 y cap. 3: los dos con más % visto). Los del 23/12 se leen el 25/12 (≥ 48 h). vidIQ: 125 créditos. Repo privado: sigue sin metricas/ ni clips/.
+
+## Prueba de hoy (26/12, horas 12:00 · 16:00 · 20:00) — semana de la hora de la lista
+- Las 3 franjas del 25/12 ya estaban ocupadas (Marco eligió la tanda anterior a las 23:02 del 24/12) → esta tanda es para el **26/12**.
+- 3 vídeos nuevos con voz (Antonio): 206 + 203 + 206 = **615 caracteres** (26/12_a se renderizó 2 veces por los planos vetados; la voz salió de la caché). Stock: 24/12_c (caza) como candidato 3.
+- Prueba de la hora de la lista: lista de errores a las 12:00 (26/12_a, carreras) y otra a las 20:00 (24/12_c, caza). En medio, dinero/pérdida con cifra (26/12_b, 5.000 $ de la furgoneta de Kyle). Candidato 4: Kirk, 10.000 $ (sin hora).
+- Editor: OJO, varios planos del catálogo llevan "skip" (T_06, T_26, T_30, T_42, L_18, L_19, L_24, L_27, T_03, T_05, T_09, T_35, L_22): si se eligen a mano, el editor los ignora y mete otros. Elegir solo planos sin "skip". Fotogramas revisados (8 por vídeo): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar. Repetidos entre candidatos: L_23 (a y b) y L_20d (a y c), no seguidos.
