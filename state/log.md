@@ -597,3 +597,15 @@ Stock sin publicar: 18/12_c (1 vídeo) → la rutina del 23/12 hace vídeos nuev
 Borradores listos el 23/12 a las 23:4x (TikTok, IG y YouTube con publishAt; YouTube público, categoría 20). Voz nueva: 219 + 214 + 211 = 644 caracteres.
 URLs de los tráileres válidas hasta el 26/12 22:14 UTC (la rutina del 24/12 o del 25/12 debe renovarlas antes de renderizar). YouTube: 3/3 subidas del 23/12 (Los Ángeles) gastadas a las 14:4x → si Marco elige antes de las 09:00 del 24/12, TikTok e IG en el momento y YouTube a las 09:02. vidIQ: 130 créditos (5 en la lectura de YouTube).
 Stock sin publicar tras esta tanda: 18/12_c + el que no se elija.
+
+24/12 23:0x: Marco eligió 1, 2 y 4 ("Sube el 1,2,4") a las 23:02 del 24/12, con las 3 horas del 24/12 ya pasadas → eligió (pregunta con opciones) publicarlos el **25/12 a las 12:00 · 16:00 · 20:00**. Publicado con vidiq_social_post_publish a las 23:0x (TikTok e IG programados; YouTube subido al momento con publishAt → 3/3 subidas del 24/12 de Los Ángeles gastadas, se reinician el 25/12 a las 09:00).
+**OJO rutina siguiente: las 3 franjas del 25/12 ya están ocupadas → la tanda de candidatos que se prepare la noche del 24/12 es para el 26/12** (decisión de Marco del 24/12).
+
+### Publicados para el 25/12
+| Fecha | Hora | Vídeo | Tema | Plataformas | Enlace | postId |
+|---|---|---|---|---|---|---|
+| 2026-12-25 | 12:00 | 3 errores que ARRUINAN tu robo en GTA 6 (2026-12-24_a) | lista de errores; tarjeta en la frase 4 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=coksjaCy95Q (TikTok/IG a su hora) | e845e4e7-28ac-4214-82bd-8cdbef9abc74 |
+| 2026-12-25 | 16:00 | Este cocodrilo de GTA 6 vale 28.250 $ (2026-12-24_b) | dinero con cifra; tarjetas en las frases 2 y 4 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=u8WJyGhpQ4o (TikTok/IG a su hora) | 29702f8a-09e0-4269-b131-9d9fecaa89cc |
+| 2026-12-25 | 20:00 | Así vacían joyerías en GTA 6 sin disparar (2026-12-18_c) | truco; tarjeta en la frase 2 (voz Antonio) | TikTok, IG, YT | https://www.youtube.com/watch?v=KJq7ygknuAE (TikTok/IG a su hora) | d620f07e-4393-453a-938f-2e063a4dcfd8 |
+No elegido: 2026-12-24_c (3 errores cazando, c194c1d1-add3-4efc-a073-b312a5f2355d), sigue como borrador con la hora vieja (24/12 20:00, ya pasada).
+Stock sin publicar: 24/12_c (1 vídeo).
