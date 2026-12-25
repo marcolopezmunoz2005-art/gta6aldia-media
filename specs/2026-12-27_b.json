@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-27_b",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "UNA CHICA EN TU AUTO\n= 6.000 $",
+ "lines": [
+  {
+   "text": "Si aparece una chica en tu asiento de atrás, vale seis mil.",
+   "caption": "",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_08",
+    "T_11"
+   ]
+  },
+  {
+   "text": "Llévala a Port Gellhorn, al almacén de los Kolt.",
+   "caption": "LLÉVALA A PORT\nGELLHORN",
+   "tags": [
+    "map",
+    "city"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_08",
+    "L_01b"
+   ],
+   "gfx": {
+    "type": "map",
+    "pill": "🚗 EVENTO ALEATORIO",
+    "title": "Llévala al almacén",
+    "place": "Almacén de los Kolt",
+    "area": "Port Gellhorn",
+    "water": true
+   }
+  },
+  {
+   "text": "Acaba con ellos y abre la caja fuerte.",
+   "caption": "ACABA CON LOS KOLT\nY ABRE LA CAJA",
+   "tags": [
+    "action",
+    "dark"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_26",
+    "L_12"
+   ]
+  },
+  {
+   "text": "Entre la caja y el dinero suelto, unos seis mil dólares.",
+   "caption": "CAJA + DINERO SUELTO\n≈ 6.000 $",
+   "tags": [
+    "money",
+    "robbery"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_37",
+    "T_07"
+   ],
+   "gfx": {
+    "type": "reward",
+    "pill": "💰 CAJA FUERTE",
+    "title": "Chica del asiento de atrás",
+    "value": 6000,
+    "prefix": "≈ ",
+    "sub": "Caja fuerte + dinero suelto del almacén"
+   }
+  },
+  {
+   "text": "¿La ayudas o la echas?",
+   "caption": "¿LA AYUDAS\nO LA ECHAS?",
+   "tags": [
+    "cars",
+    "chars"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "L_17"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

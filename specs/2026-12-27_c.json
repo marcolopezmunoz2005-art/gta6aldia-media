@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-27_c",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "3 ERRORES QUE TE HACEN\nPERDER 20.000 $",
+ "lines": [
+  {
+   "text": "Tres errores que te hacen perder veinte mil con Pete.",
+   "caption": "",
+   "tags": [
+    "action",
+    "plane"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_41",
+    "L_16"
+   ]
+  },
+  {
+   "text": "Uno: llegar tarde. Te quedas sin nada.",
+   "caption": "1. LLEGAR TARDE\n= 0 $",
+   "tags": [
+    "plane",
+    "beach"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_21"
+   ]
+  },
+  {
+   "text": "Dos: los círculos rojos. Te dan estrellas.",
+   "caption": "2. LOS CÍRCULOS ROJOS\nTE DAN ESTRELLAS",
+   "tags": [
+    "police",
+    "night"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_33",
+    "L_28c"
+   ]
+  },
+  {
+   "text": "Tres: ir con Lucia. Solo trabaja con Jason.",
+   "caption": "3. SOLO TRABAJA\nCON JASON",
+   "tags": [
+    "chars",
+    "phone"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_04",
+    "T_02"
+   ],
+   "gfx": {
+    "type": "list",
+    "pill": "❌ NO LO HAGAS",
+    "title": "Así pierdes 20.000 $ con Pete",
+    "items": [
+     "Llegar tarde: 7 paquetes o 0 $",
+     "Cruzar los círculos rojos",
+     "Ir con Lucia: solo Jason"
+    ]
+   }
+  },
+  {
+   "text": "¿Pilotas o conduces?",
+   "caption": "¿PILOTAS\nO CONDUCES?",
+   "tags": [
+    "chars",
+    "boat"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "L_02"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}

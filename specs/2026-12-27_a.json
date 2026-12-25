@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-27_a",
+ "voice_id": "9iaRiYAiGlZImkI1Ruyh",
+ "hook": "3 COSAS QUE PIERDES\nAL ACABAR EL CAP. 2",
+ "lines": [
+  {
+   "text": "Tres cosas que pierdes al acabar el capítulo dos.",
+   "caption": "",
+   "tags": [
+    "interior",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_23"
+   ]
+  },
+  {
+   "text": "Uno: la escopeta de la cama del motel.",
+   "caption": "1. LA ESCOPETA DE\nLA CAMA DEL MOTEL",
+   "tags": [
+    "interior",
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "L_23",
+    "T_36"
+   ]
+  },
+  {
+   "text": "Dos: tres cartas y dos revistas del motel.",
+   "caption": "2. 3 CARTAS Y 2\nREVISTAS DEL MOTEL",
+   "tags": [
+    "interior",
+    "bar"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_25",
+    "T_13"
+   ]
+  },
+  {
+   "text": "Tres: el collar de Lucia. Paga novecientos en recepción.",
+   "caption": "3. EL COLLAR DE LUCIA\nPAGA 900 $",
+   "tags": [
+    "chars"
+   ],
+   "color": "#FFFFFF",
+   "shots": [
+    "T_15",
+    "T_14"
+   ],
+   "gfx": {
+    "type": "list",
+    "pill": "⏳ ANTES DE ACABAR EL CAP. 2",
+    "title": "Lo que pierdes en el motel",
+    "items": [
+     "La escopeta de la cama",
+     "3 cartas y 2 revistas",
+     "El collar de Lucia: 900 $"
+    ]
+   }
+  },
+  {
+   "text": "¿Escopeta o collar?",
+   "caption": "¿ESCOPETA\nO COLLAR?",
+   "tags": [
+    "chars",
+    "beach"
+   ],
+   "color": "#FFD23F",
+   "shots": [
+    "T_27"
+   ]
+  }
+ ],
+ "outro_caption": "",
+ "outro": false
+}
