@@ -621,3 +621,16 @@ Stock sin publicar: 24/12_c (1 vídeo).
 Borradores listos el 24/12 a las 23:5x (TikTok, IG y YouTube con publishAt; YouTube público, categoría 20; 24/12_c movido del 24/12 20:00 al 26/12 20:00). Voz nueva: 206 + 203 + 206 = 615 caracteres.
 URLs de los tráileres válidas hasta el 26/12 22:14 UTC → **la rutina del 25/12 debe renovarlas antes de renderizar** (vidiq_video_upload con los uploadId de config.json). YouTube: 3/3 subidas del 24/12 (Los Ángeles) gastadas a las 23:0x → si Marco elige antes de las 09:00 del 25/12, TikTok e IG en el momento y YouTube a partir de las 09:00 (el 25/12 no hay más subidas de YouTube previstas). vidIQ: 125 créditos.
 Stock sin publicar tras esta tanda: el que no se elija.
+
+25/12 23:1x: Marco aún no ha elegido los candidatos del 26/12 (los 4 siguen como borrador; 26/12_a, 26/12_b y 24/12_c con hora del 26/12). Como el 26/12 ya tiene tanda propia, esta rutina prepara la del **27/12**.
+
+### Candidatos del 27/12 (horas 12:00 · 16:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-27_a | lista de pérdidas: 3 cosas que pierdes al acabar el cap. 2 (escopeta de la cama del motel, 3 cartas y 2 revistas, collar de Lucia 900 $); tarjeta en la frase 4 | Antonio | 12:00 | aea5f9f1-32cf-4dd0-bf5e-ead730fde4cd |
+| 2 | 2026-12-27_b | dinero con cifra: evento de la chica en el asiento de atrás, unos 6.000 $ (almacén de los Kolt, Port Gellhorn); tarjetas en las frases 2 (mapa) y 4 (recompensa) | Antonio | 16:00 | 4c47f37a-79f8-4c1f-a471-6bc65de82210 |
+| 3 | 2026-12-27_c | lista de errores: 3 errores que te hacen perder 20.000 $ con Pete (llegar tarde, círculos rojos, ir con Lucia); tarjeta en la frase 4 | Antonio | 20:00 | 507c4440-6fbf-4c5e-bab3-2bdfd58ae1f0 |
+| 4 | 2026-12-26_c | dinero/decisión: Kirk y Mr. Mangrove, 10.000 $ (stock; solo si no sale el 26/12) | Antonio | sin hora | 41d715e5-26ee-4da7-b2b2-bb94e299e6f0 |
+
+Borradores listos el 25/12 a las 23:3x (TikTok, IG y YouTube con publishAt; YouTube público, categoría 20). Voz nueva: 204 + 223 + 222 + 196 = **845 caracteres** (27/12_c se rehízo con frases más cortas: salía de 21,7 s).
+URLs de los tráileres renovadas el 25/12: válidas hasta el 01/01 22:13 UTC. YouTube: 0 subidas el 25/12 (Los Ángeles) → si Marco elige el 26/12 antes de las 09:00, YouTube del 26/12 se sube al momento; los del 27/12, a partir de las 09:00 del 26/12 si ya se gastaron 3. vidIQ: 120 créditos.

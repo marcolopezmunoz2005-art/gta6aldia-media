@@ -444,3 +444,14 @@ Fuentes: YouTube Studio con sesión (canal por día, tabla por vídeo de 28 día
 - 3 vídeos nuevos con voz (Antonio): 206 + 203 + 206 = **615 caracteres** (26/12_a se renderizó 2 veces por los planos vetados; la voz salió de la caché). Stock: 24/12_c (caza) como candidato 3.
 - Prueba de la hora de la lista: lista de errores a las 12:00 (26/12_a, carreras) y otra a las 20:00 (24/12_c, caza). En medio, dinero/pérdida con cifra (26/12_b, 5.000 $ de la furgoneta de Kyle). Candidato 4: Kirk, 10.000 $ (sin hora).
 - Editor: OJO, varios planos del catálogo llevan "skip" (T_06, T_26, T_30, T_42, L_18, L_19, L_24, L_27, T_03, T_05, T_09, T_35, L_22): si se eligen a mano, el editor los ignora y mete otros. Elegir solo planos sin "skip". Fotogramas revisados (8 por vídeo): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar. Repetidos entre candidatos: L_23 (a y b) y L_20d (a y c), no seguidos.
+
+## Lectura del 25/12 23:2x (YouTube, vidIQ channel_analytics por vídeo, 5 créditos; datos 21–25/12)
+- Los 3 del 23/12 (~50–56 h, horas de Marco 15:00 · 18:00 · 21:00): deuda del motel, 900 $ (21:00) **1.096 vistas** · 44,0 % con interacción · 75,3 % visto · **+3 suscriptores**; 5.000 $ en casa de Jason (15:00) 1.038 · 45,8 % · 70,7 %; 3 códigos de cajas fuertes (18:00) 865 · 44,0 % · 57,5 % · 19 me gusta (lista de secretos, el que menos retiene).
+- Los del 21/12 ya a ~5 días: cap. 4 1.843 (+3), policía 1.530, auto 1.439. Los del 22/12: cap. 3 1.132 (91,4 % visto).
+- Confirma: pérdida con cifra (900 $, 5.000 $) ≈ 1.050–1.100; la lista de secretos sin pérdida baja a 865 y 57 % visto. "Lo que PIERDES al acabar el capítulo N" sigue siendo el mejor (1.132–1.843). Los del 25/12 se leen el 27/12.
+- Marco no ha elegido aún los del 26/12 (borradores intactos a las 23:1x). Sin metricas/ ni clips/ en el repo privado. Sin parche ni noticia oficial (facts #145).
+
+## Prueba de hoy (27/12, horas 12:00 · 16:00 · 20:00) — semana de la hora de la lista
+- 3 vídeos nuevos con voz (Antonio): 204 + 223 + 196 = 623 en los finales (+222 de una primera versión de 27/12_c que salía de 21,7 s → **845 caracteres** hoy). Ojo: la voz de ElevenLabs puede traer ~2 s de silencio al final; si un vídeo pasa de 20 s, acortar frases y borrar voice.mp3 y voice_alignment.json de --work (si no, reutiliza la voz vieja con el texto nuevo).
+- Prueba de la hora de la lista: lista de pérdidas a las 12:00 (27/12_a, cap. 2) y lista de errores a las 20:00 (27/12_c, Pete, 20.000 $). En medio, dinero con cifra (27/12_b, chica del asiento de atrás, ~6.000 $). Candidato 4: Kirk (26/12_c), si no sale el 26/12.
+- Editor: en las tarjetas "list", el texto entre paréntesis se dibuja como botón ("(900 $)" salía como tecla) → nada de paréntesis en items de tarjetas. Fotogramas revisados (8 por vídeo): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar.
