@@ -634,3 +634,16 @@ Stock sin publicar tras esta tanda: el que no se elija.
 
 Borradores listos el 25/12 a las 23:3x (TikTok, IG y YouTube con publishAt; YouTube público, categoría 20). Voz nueva: 204 + 223 + 222 + 196 = **845 caracteres** (27/12_c se rehízo con frases más cortas: salía de 21,7 s).
 URLs de los tráileres renovadas el 25/12: válidas hasta el 01/01 22:13 UTC. YouTube: 0 subidas el 25/12 (Los Ángeles) → si Marco elige el 26/12 antes de las 09:00, YouTube del 26/12 se sube al momento; los del 27/12, a partir de las 09:00 del 26/12 si ya se gastaron 3. vidIQ: 120 créditos.
+
+26/12 23:2x: Marco no eligió los candidatos del 26/12 (sus 3 horas pasaron; **el 26/12 no se publicó nada**). Los del 27/12 (27/12_a, 27/12_b, 27/12_c + 26/12_c) siguen pendientes, sin cambios. Stock sin publicar: 7 vídeos (26/12_a, 26/12_b, 26/12_c, 24/12_c, 27/12_a, 27/12_b, 27/12_c) → regla 14: esta rutina prepara el **28/12 con el stock** y no gasta voz. Sin parche ni noticia oficial nueva (facts #150).
+
+### Candidatos del 28/12 (horas 12:00 · 16:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-26_a | lista de errores: 3 errores que te hacen perder dinero en las carreras; tarjeta en la frase 4 (stock) | Antonio | 12:00 | c82de2d5-279c-4127-b99a-616de9c5981b |
+| 2 | 2026-12-26_b | dinero/pérdida con cifra: no pagues 5.000 $ por la furgoneta de Kyle; tarjeta versus en la frase 3 (stock) | Antonio | 16:00 | ac5159c6-8180-4dbe-a7d3-0cfcd68544fc |
+| 3 | 2026-12-24_c | lista de errores: 3 errores que te hacen perder dinero cazando; tarjeta en la frase 4 (stock) | Antonio | 20:00 | c194c1d1-add3-4efc-a073-b312a5f2355d |
+| 4 | 2026-12-26_c | dinero/decisión: Kirk y Mr. Mangrove, 10.000 $ (stock; también es el 4 del 27/12) | Antonio | sin hora | 41d715e5-26ee-4da7-b2b2-bb94e299e6f0 |
+
+Borradores movidos el 26/12 a las 23:2x (TikTok, IG y YouTube con publishAt del 28/12; YouTube público, categoría 20). Voz nueva: **0 caracteres**. Fotogramas revisados otra vez (8 por vídeo): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar. Repetidos entre candidatos del mismo día (no dentro de un vídeo): cartel de la autopista con la camioneta roja (26/12_a y 24/12_c) y salto en bici (26/12_b y 24/12_c).
+URLs de los tráileres válidas hasta el 01/01 22:13 UTC (no se ha renderizado). YouTube: 0 subidas el 26/12 (Los Ángeles). vidIQ: 120 créditos (0 gastados hoy).

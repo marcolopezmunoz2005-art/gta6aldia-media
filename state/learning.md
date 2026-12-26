@@ -455,3 +455,13 @@ Fuentes: YouTube Studio con sesión (canal por día, tabla por vídeo de 28 día
 - 3 vídeos nuevos con voz (Antonio): 204 + 223 + 196 = 623 en los finales (+222 de una primera versión de 27/12_c que salía de 21,7 s → **845 caracteres** hoy). Ojo: la voz de ElevenLabs puede traer ~2 s de silencio al final; si un vídeo pasa de 20 s, acortar frases y borrar voice.mp3 y voice_alignment.json de --work (si no, reutiliza la voz vieja con el texto nuevo).
 - Prueba de la hora de la lista: lista de pérdidas a las 12:00 (27/12_a, cap. 2) y lista de errores a las 20:00 (27/12_c, Pete, 20.000 $). En medio, dinero con cifra (27/12_b, chica del asiento de atrás, ~6.000 $). Candidato 4: Kirk (26/12_c), si no sale el 26/12.
 - Editor: en las tarjetas "list", el texto entre paréntesis se dibuja como botón ("(900 $)" salía como tecla) → nada de paréntesis en items de tarjetas. Fotogramas revisados (8 por vídeo): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar.
+
+## Lectura del 26/12 23:2x (sin lectura de pago)
+- Los 9 posts del 25/12 (robo 12:00, cocodrilo 16:00, estiércol 20:00) salieron bien en TikTok, IG y YouTube (vidIQ, completed). Solo llevan 27–35 h: no se leen hasta el 27/12 (regla de ≥ 48 h; no gastar 5 créditos en una lectura vacía). vidIQ: 120 créditos.
+- **El 26/12 no se publicó nada** (Marco no eligió). Recordatorio: 6 días parados (15–21/12) hundieron el canal a 5 vistas/día. Prioridad n.º 1 sigue siendo publicar.
+- Repo privado: sigue sin metricas/ ni clips/. Sin parche ni noticia oficial (facts #150).
+
+## Prueba de hoy (28/12, horas 12:00 · 16:00 · 20:00) — semana de la hora de la lista
+- 0 caracteres de voz (regla 14: 7 vídeos en stock). El 27/12 sigue con su tanda pendiente; esta es para el **28/12**.
+- Prueba de la hora de la lista, limpia: las dos son listas de ERRORES (26/12_a carreras a las 12:00 y 24/12_c caza a las 20:00). En medio, pérdida con cifra (26/12_b, 5.000 $). Candidato 4: Kirk, 10.000 $ (sin hora; también 4 del 27/12).
+- La revisión semanal del lunes 28/12 tendrá pocos datos de la prueba: solo el 22/12 (contaminado) y el 25/12 (lista a las 12:00, truco a las 20:00). Si el 27/12 y 28/12 salen, alargar la prueba a la semana siguiente.
