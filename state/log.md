@@ -647,3 +647,16 @@ URLs de los tráileres renovadas el 25/12: válidas hasta el 01/01 22:13 UTC. Yo
 
 Borradores movidos el 26/12 a las 23:2x (TikTok, IG y YouTube con publishAt del 28/12; YouTube público, categoría 20). Voz nueva: **0 caracteres**. Fotogramas revisados otra vez (8 por vídeo): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar. Repetidos entre candidatos del mismo día (no dentro de un vídeo): cartel de la autopista con la camioneta roja (26/12_a y 24/12_c) y salto en bici (26/12_b y 24/12_c).
 URLs de los tráileres válidas hasta el 01/01 22:13 UTC (no se ha renderizado). YouTube: 0 subidas el 26/12 (Los Ángeles). vidIQ: 120 créditos (0 gastados hoy).
+
+27/12 23:2x: Marco no eligió los candidatos del 27/12 (sus 3 horas pasaron; **el 27/12 no se publicó nada**). Stock: 7 vídeos. En vez de abrir tanda para el 29/12, se rehace la del **28/12** con lo mejor del stock (voz nueva: 0).
+
+### Candidatos del 28/12 (rehechos; horas 12:00 · 16:00 · 20:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-27_a | lista de pérdidas: 3 cosas que pierdes al acabar el cap. 2; tarjeta en la frase 4 (stock) | Antonio | 12:00 | aea5f9f1-32cf-4dd0-bf5e-ead730fde4cd |
+| 2 | 2026-12-27_b | dinero con cifra: chica del asiento de atrás, unos 6.000 $; tarjetas en las frases 2 y 4 (stock) | Antonio | 16:00 | 4c47f37a-79f8-4c1f-a471-6bc65de82210 |
+| 3 | 2026-12-27_c | lista de errores: 3 errores que te hacen perder 20.000 $ con Pete; tarjeta en la frase 4 (stock) | Antonio | 20:00 | 507c4440-6fbf-4c5e-bab3-2bdfd58ae1f0 |
+| 4 | 2026-12-26_a | lista de errores: 3 errores en las carreras; tarjeta en la frase 4 (stock) | Antonio | sin hora | c82de2d5-279c-4127-b99a-616de9c5981b |
+
+Borradores actualizados el 27/12 a las 23:2x (TikTok, IG y YouTube con publishAt del 28/12; YouTube público, categoría 20). 26/12_b (ac5159c6), 26/12_c (41d715e5) y 24/12_c (c194c1d1) quedan como borradores sin hora (stock).
+URLs de los tráileres válidas hasta el 01/01 22:13 UTC. YouTube: 0 subidas el 27/12 (Los Ángeles). vidIQ: 115 créditos (5 en la lectura de YouTube).

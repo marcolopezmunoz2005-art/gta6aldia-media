@@ -465,3 +465,14 @@ Fuentes: YouTube Studio con sesión (canal por día, tabla por vídeo de 28 día
 - 0 caracteres de voz (regla 14: 7 vídeos en stock). El 27/12 sigue con su tanda pendiente; esta es para el **28/12**.
 - Prueba de la hora de la lista, limpia: las dos son listas de ERRORES (26/12_a carreras a las 12:00 y 24/12_c caza a las 20:00). En medio, pérdida con cifra (26/12_b, 5.000 $). Candidato 4: Kirk, 10.000 $ (sin hora; también 4 del 27/12).
 - La revisión semanal del lunes 28/12 tendrá pocos datos de la prueba: solo el 22/12 (contaminado) y el 25/12 (lista a las 12:00, truco a las 20:00). Si el 27/12 y 28/12 salen, alargar la prueba a la semana siguiente.
+
+## Lectura del 27/12 23:2x (YouTube, vidIQ channel_analytics por vídeo, 5 créditos; datos 21–27/12)
+- Los 3 del 25/12 (~51–59 h): cocodrilo legendario, 28.250 $ (16:00) **1.312 vistas** · 46,5 % con interacción · 76,1 % visto · 12 me gusta; "3 errores que ARRUINAN tu robo" (12:00) 1.108 · 35,7 % · **86,3 % visto** · +1; joyerías con estiércol (20:00) 948 · 41,5 % · 65,7 % · 0 subs.
+- Prueba de la hora de la lista (25/12): lista a las 12:00 → 1.108 vs truco a las 20:00 → 948, pero no son el mismo formato → no concluyente. Esta vez el dinero con cifra grande (28.250 $) ganó en vistas a la lista; la lista sigue ganando en % visto.
+- Acumulados (21–27/12): deuda del motel 1.194 (+3 subs), cap. 3 1.134 (91,3 % visto), 5.000 $ de Jason 1.059, códigos 1.049 (+2), 3 cartas 1.012, accidente 973.
+- **27/12: tampoco se publicó nada** (2.º día seguido; último post el 25/12 20:00). Marco no ha respondido a los candidatos del 26/12 ni del 27/12. vidIQ: 115 créditos. Sin metricas/ ni clips/ en el repo privado. Sin parche ni noticia oficial (facts #151).
+
+## Prueba de hoy (28/12, horas 12:00 · 16:00 · 20:00) — semana de la hora de la lista
+- 0 caracteres de voz (regla 14: 7 vídeos en stock). En vez de abrir otra tanda para el 29/12, se rehace la del 28/12 con lo mejor del stock: los 3 del 27/12 (no salieron) pasan al 28/12 y 26/12_a queda como 4 sin hora. 26/12_b, 26/12_c y 24/12_c quedan como borradores sin hora (stock para el 29/12).
+- Prueba de la hora: lista de pérdidas a las 12:00 (27/12_a, cap. 2) y lista de errores a las 20:00 (27/12_c, Pete). En medio, dinero con cifra (27/12_b, ~6.000 $).
+- Fotogramas revisados otra vez (8 por vídeo, 27/12_a/b/c y 26/12_a): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar. Los 2 primeros planos de 27/12_a son oscuros (se lee bien el rótulo).
