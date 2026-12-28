@@ -476,3 +476,15 @@ Fuentes: YouTube Studio con sesión (canal por día, tabla por vídeo de 28 día
 - 0 caracteres de voz (regla 14: 7 vídeos en stock). En vez de abrir otra tanda para el 29/12, se rehace la del 28/12 con lo mejor del stock: los 3 del 27/12 (no salieron) pasan al 28/12 y 26/12_a queda como 4 sin hora. 26/12_b, 26/12_c y 24/12_c quedan como borradores sin hora (stock para el 29/12).
 - Prueba de la hora: lista de pérdidas a las 12:00 (27/12_a, cap. 2) y lista de errores a las 20:00 (27/12_c, Pete). En medio, dinero con cifra (27/12_b, ~6.000 $).
 - Fotogramas revisados otra vez (8 por vídeo, 27/12_a/b/c y 26/12_a): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar. Los 2 primeros planos de 27/12_a son oscuros (se lee bien el rótulo).
+
+## Lectura del 28/12 23:2x (lunes; YouTube, vidIQ channel_analytics, 2 × 5 créditos; vídeos 21–28/12 y vistas por día 14–26/12)
+- Sin revisión semanal de Studio hoy en el repo: esta lectura hace de resumen de la semana 21–27/12.
+- **Vistas por día del canal:** días con 3 posts 3.196–4.015 (21/12 3.564 · 22/12 4.015 · 23/12 3.196 · 25/12 3.404); días sin post 5–508 (16–20/12: 444 → 5; 24/12 508; 26/12 385). Cada día sin publicar cuesta ~3.000–3.500 vistas: el canal no tiene cola, vive del día.
+- **Acumulado de los 12 Shorts (21–28/12):** cap. 4 1.872 (+3 subs) · policía 1.553 (89,3 % visto) · perder tu auto 1.451 · cocodrilo 28.250 $ 1.437 · deuda 900 $ 1.219 (+3) · robo 1.210 (85,3 %) · cap. 3 1.134 (91,3 %) · casa de Jason 1.069 · joyerías 1.053 · códigos 1.049 (+2) · 3 cartas 1.014 · accidente 974.
+- Listas de errores/pérdidas (5): media **1.444** vistas y 85,6 % visto; el resto (7): media 1.116 y 69,8 %. Se confirma la regla 15. Excepción: dinero con cifra muy grande (28.250 $) rinde como una lista.
+- **Prueba de la hora de la lista:** listas a las 12:00 → 1.134 y 1.210 (media 1.172); listas a las 19:05–21:00 (21/12) → 1.553, 1.451, 1.872 (media 1.625). Pinta mejor la noche, pero el 21/12 fue la vuelta tras 6 días parados y solo hay 2 listas a las 12:00 → **no concluyente; la prueba sigue** (lista a las 12:00 y lista a las 20:00 el mismo día).
+- **26/12, 27/12 y 28/12 sin publicar** (Marco no eligió). Último post: 25/12 20:00. 0 comentarios en los 12 Shorts. vidIQ: 105 créditos. Sin metricas/ ni clips/ en el repo privado. Sin parche ni noticia oficial (facts #152).
+
+## Prueba de hoy (29/12, horas 12:00 · 16:00 · 20:00) — semana de la hora de la lista (prorrogada)
+- 0 caracteres de voz (regla 14: 7 vídeos en stock). La tanda del 28/12 (no salió) pasa entera al 29/12: lista de pérdidas a las 12:00 (27/12_a, cap. 2), dinero con cifra a las 16:00 (27/12_b, ~6.000 $), lista de errores a las 20:00 (27/12_c, Pete). Candidato 4: 26/12_a (carreras, sin hora).
+- Fotogramas revisados otra vez (8 por vídeo): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar.
