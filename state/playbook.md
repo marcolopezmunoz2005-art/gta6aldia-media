@@ -12,7 +12,7 @@ Página fan sin cara de GTA 6. Todo en **español de España**. Zona horaria **E
 TikTok (elegido por Marco): privacyLevel PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true. YouTube: público, categoryId 20 (Gaming).
 
 ## Ritmo
-- 3 vídeos al día, elegidos por Marco entre **4 candidatos**. Horas por defecto **12:00 · 16:00 · 20:00** desde el 15/12 (revisión semanal del 14/12: el mediodía rinde más en YouTube y TikTok; ver "Horarios" en ROUTINE.md).
+- 3 vídeos al día, elegidos por Marco entre **4 candidatos**. Horas por defecto **16:00 · 20:00 · 22:00** desde el 30/12 (revisión semanal del 28/12: la audiencia está en YouTube sobre todo de 20:00 a 22:59 y "muy pocos" de 07:00 a 12:59; las listas de noche hicieron 1.637 vistas · 58,7 % frente a 1.176 · 44,3 % a las 12:00). Antes: 12:00 · 16:00 · 20:00 (15–29/12). Ver "Horarios" en ROUTINE.md.
 - Duración 14–20 s, **sin cierre** (final en bucle). Gancho visual + promesa en el primer segundo.
 
 ## Voz y presupuesto
@@ -83,6 +83,13 @@ Sin cierre se ve más: coche robado (sin cierre) 87 % visto vs 66–72 % con cie
 18. Noticias: solo como candidato 4, salvo parche que cambie algo al jugador.
 19. Mensaje diario a Marco: los 3 vídeos por nombre con su hora y "Responde SÍ y publico estos 3". Sin respuesta no se publica nada (igual que siempre).
 20. "Se quedaron viendo": comparar solo el dato de YouTube Studio; el cociente de vidIQ sale más bajo (48 % frente a 57,1 % en el mismo vídeo).
+
+### Reglas de la revisión semanal del 28/12 (mandan sobre las de arriba si chocan)
+21. **Horas 16:00 · 20:00 · 22:00** (sustituye a la regla 16 y a las 12:00 · 16:00 · 20:00). Las 2 listas a las 20:00 y a las 22:00; el dinero con cifra a las 16:00.
+22. **Gancho de lista con la cosa concreta que pierdes** (policía, auto, "al acabar el cap. N"): 1.505–1.518 vistas y 53–60 % se quedaron. Nada de verbos abstractos sin objeto ("3 errores que ARRUINAN tu robo": 38,9 %).
+23. **Candidato 2 = dinero con cifra grande (≥ 20.000 $) en un sitio fijo** (cocodrilo 28.250 $: 1.508 · 54,2 %). Fuera eventos aleatorios sin sitio fijo (accidente: 974 · 35,4 %) y listas de códigos/secretos sin pérdida (39,1 %).
+24. **Recordatorio**: si a las 13:00 Marco no ha elegido, la rutina diaria (que ya programa ella misma con send_later) le manda UN recordatorio corto con los 3 nombres y horas. Sigue sin publicarse nada sin su "sí".
+25. **Prueba 29/12–04/01: lista a las 20:00 vs lista a las 22:00** (mismo formato; alternar). La prueba de la hora de la lista (22–28/12) se cerró: gana la noche.
 
 ### Vídeo largo semanal — EN PAUSA (Marco, 02/12: "lo dejamos en la recámara"; no subir hasta que lo pida)
 Recopilatorio de los Shorts de la semana en horizontal (pipeline/longform.py), 6–7 min, domingo 20:00, solo YouTube. Suma horas de vídeo

@@ -32,7 +32,7 @@ archivo elevenlabs_key.txt (no copiarla nunca a ningún otro sitio, ni al repo p
 
 ## 4. Guiones y montaje (4 candidatos)
 - Seguir "Plan de crecimiento (02/12)" de state/playbook.md: cada spec lleva al menos una frase con "gfx" (tarjeta animada),
-  "outro" no se pone (por defecto sin cierre). Voz: siempre Antonio (prueba cerrada el 14/12). Aplicar también las reglas 9–20 del playbook (revisiones semanales del 14/12 y del 21/12; mandan las más nuevas: primero el stock, 2 listas de errores al día).
+  "outro" no se pone (por defecto sin cierre). Voz: siempre Antonio (prueba cerrada el 14/12). Aplicar también las reglas 9–25 del playbook (revisiones semanales del 14/12, 21/12 y 28/12; mandan las más nuevas: primero el stock, 2 listas de errores al día).
   El render con tarjetas tarda ~1 min por vídeo (Chrome headless + Playwright, ya instalados).
 - Para cada vídeo, un spec en specs/AAAA-MM-DD_x.json (x = a, b, c, d; formato en pipeline/render.py): 4–5 frases,
   **≤ 225 caracteres de voz por vídeo (≈ 900 al día, ~26.000 al mes de 30.000)**. Se renderizan los 4 candidatos.
@@ -50,7 +50,8 @@ archivo elevenlabs_key.txt (no copiarla nunca a ningún otro sitio, ni al repo p
 - Horas por defecto desde el 03/12: **19:00 · 22:00 · 00:30** (Marco pidió el 02/12 ajustar las horas a las métricas: el pico de
   la audiencia de YouTube es 22:00–02:00 hora de Madrid porque 2/3 están en América; 06:00–13:00 está muerto).
   Antes: 13:00 · 17:00 · 21:00 (decisión del 26/11).
-- Desde el 15/12 se proponen **12:00 · 16:00 · 20:00** (revisión semanal del 14/12; son las que eligió Marco el 11/12 y el 14/12).
+- **Desde el 30/12 se proponen 16:00 · 20:00 · 22:00** (revisión semanal del 28/12: pico de la audiencia 20:00–22:59, muerta 07:00–12:59; listas a las 20:00 y 22:00, dinero con cifra a las 16:00). Si a las 13:00 Marco no ha elegido, un único recordatorio (send_later) con los 3 nombres y horas.
+- Antes, desde el 15/12: **12:00 · 16:00 · 20:00** (revisión semanal del 14/12; son las que eligió Marco el 11/12 y el 14/12).
 - Antes: desde el 04/12 Marco eligió **12:00 · 15:00 · 20:00** ("las de 19:00 · 22:00 · 00:30 no han funcionado") y con esas eligió el 09/12: son las que se proponen ahora mientras él no diga otra cosa.
 - Excepción: si en el mensaje de disparo o en el chat se dan horas concretas, usar esas.
 - Marco decide las horas al elegir: las de arriba son la propuesta para los borradores. Si en su respuesta da horas, mandan las suyas.

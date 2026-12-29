@@ -488,3 +488,40 @@ Fuentes: YouTube Studio con sesión (canal por día, tabla por vídeo de 28 día
 ## Prueba de hoy (29/12, horas 12:00 · 16:00 · 20:00) — semana de la hora de la lista (prorrogada)
 - 0 caracteres de voz (regla 14: 7 vídeos en stock). La tanda del 28/12 (no salió) pasa entera al 29/12: lista de pérdidas a las 12:00 (27/12_a, cap. 2), dinero con cifra a las 16:00 (27/12_b, ~6.000 $), lista de errores a las 20:00 (27/12_c, Pete). Candidato 4: 26/12_a (carreras, sin hora).
 - Fotogramas revisados otra vez (8 por vídeo): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar.
+
+## Semana 28/12 (revisión semanal, leído el 29/12 a las 12:0x en YouTube Studio)
+Fuentes: YouTube Studio con sesión (canal 7 y 28 días, Shorts por vídeo: Vista general + Interacción, Audiencia, Ingresos). **TikTok Studio e Instagram SIN sesión** en el navegador integrado: de TikTok solo el perfil público, de IG solo los seguidores. Números por vídeo en scoreboard.csv (nota "revisión semanal 29/12"). Datos de Studio, no de vidIQ (regla 20).
+- **YouTube 7 días (22–28/12): 11,6 K vistas, 23,4 h, +6 suscriptores** (semana anterior: 7,0 K · 12,9 h · +2). 28 días: 50,9 K · 96,4 h · +21. Total: **35 suscriptores (faltan 965 para 1.000)**. Vídeo largo: **0 de 4.000 h** (en pausa). Vistas válidas de Shorts (90 días): 29 K.
+- Publicado: 21, 22, 23 y 25/12 (12 Shorts). **24, 26, 27 y 28/12 a cero** (Marco no eligió): esos días el canal hace 385–508 vistas frente a 3.200–4.000 con 3 posts.
+- "Se quedaron viendo" de los 12 Shorts: **47,8 % de media** (14–15/12: 38,4 %). Canal 28 días: 41,4 %.
+- TikTok: 115 seguidores (+4), 4.863 me gusta (+545). IG: 527 seguidores (=).
+- Audiencia (28 días): México 24,6 %, EE. UU. 14,1 %, Argentina 10,4 %, España 9,7 %, Colombia 7,2 %. 98,6 % nuevos. Móvil 56 %, TV 36 %. 71 % hombres, 25–34 años 40 %.
+- Horas de actividad (Madrid, 28 días): **"la mayoría" 20:00–22:59 todos los días** (sábado y domingo desde las 17:00–18:00); "muchos" 15:00–19:59 y 00:00–03:00; **"muy pocos" 07:00–12:59**, "pocos" a las 13:00. Las 12:00 caen antes de que se conecte la audiencia.
+
+### Por grupo (vistas · se quedaron viendo, YouTube Studio)
+- Tipo: **listas de errores/pérdidas (n = 5) 1.453 · 53,0 %**; dinero con cifra (cocodrilo, cartas; n = 2) 1.262 · 47,3 %; pérdida con cifra (accidente, casa de Jason, deuda; n = 3) 1.088 · 44,4 %; secretos/trucos (códigos, joyerías; n = 2) 1.054 · 40,6 %. Resto sin listas (n = 7): 1.128 · 44,2 %.
+- Gancho: "3 cosas que PIERDES al acabar el cap. N" (n = 2) 1.518 · 53,0 %; "3 errores… + cosa concreta" (policía, auto; n = 2) 1.505 · 60,0 %; "3 errores que ARRUINAN tu robo" 1.218 · **38,9 %** (85 % visto: el que entra se queda, pero el gancho abstracto no para el dedo).
+- Hora: 12:00 (n = 2) 1.176 · 44,3 %; 15:00–16:00 (n = 3) 1.184 · 45,9 %; 18:00–20:00 (n = 5) 1.226 · 48,3 %; **21:00 (n = 2) 1.562 · 53,0 %**.
+- Voz y tarjeta: sin variación (los 12 con Antonio y con tarjeta) → nada que comparar. La prueba de voz (03–09/12) sigue cerrada: Antonio.
+
+### Prueba de la hora de la lista — CERRADA: gana la noche
+- Listas a las 12:00 (cap. 3, robo): 1.176 · 44,3 %. Listas a las 19:05–21:00 (policía, auto, cap. 4): **1.637 · 58,7 %**. Con el mapa de actividad (12:00 = "muy pocos") se cierra a favor de la noche, aunque el 21/12 fue día de vuelta tras 6 días parados.
+
+### Ganan
+- **"3 cosas que PIERDES si acabas el capítulo 4" (21/12, 21:00): 1.902 vistas, 56,3 %, 84 % visto, 4,2 h, +3 suscriptores, 22 me gusta.** El mejor de la semana.
+- **"3 errores y la POLICÍA siempre te atrapa" (21/12, 19:05): 1.558 · 63,5 % (récord del canal) · 89 % visto · 4,5 h.**
+- Cocodrilo 28.250 $ (25/12, 16:00): 1.508 · 54,2 %: el dinero con cifra grande y sitio fijo rinde como una lista.
+- Deuda del motel 900 $ (23/12, 21:00): 1.221 · 49,7 % · +3 suscriptores.
+
+### Pierden
+- **Accidente del Sahara, "pierdes 37.500 $" (22/12, 16:00): 974 · 35,4 % · 63 % visto · 0 subs.** Evento aleatorio sin sitio fijo: el peor.
+- "3 errores que ARRUINAN tu robo" (25/12, 12:00): 38,9 % (gancho abstracto + mediodía).
+- Lista de 3 códigos (23/12, 18:00): 1.049 · 39,1 % (22 me gusta, pero no retiene: secretos sin pérdida).
+
+### Reglas nuevas (semana del 29/12 al 04/01)
+1. **Horas: 16:00 · 20:00 · 22:00** (fuera las 12:00: "muy pocos" usuarios hasta las 13:00). Las 2 listas a las 20:00 y a las 22:00; el dinero con cifra a las 16:00.
+2. **Ganchos de lista con la cosa concreta que pierdes** ("3 errores y la POLICÍA te atrapa", "3 errores que te hacen PERDER tu auto", "3 cosas que PIERDES al acabar el cap. N"). Nada de verbos abstractos sin objeto ("arruinan tu robo").
+3. **Candidato 2 = dinero con cifra grande (≥ 20.000 $) en un sitio fijo** (cocodrilo: 54 %). Nada de eventos aleatorios sin sitio fijo (accidente: 35 %) ni listas de códigos/secretos sin pérdida (39 %).
+4. **Publicar sigue siendo lo n.º 1** (4 días a cero esta semana = ~12.000 vistas perdidas). Con la primera franja a las 16:00 Marco tiene hasta las 15:30 para elegir; la rutina diaria deja un único recordatorio (send_later) a las 13:00 si a esa hora no ha respondido.
+5. Prueba nueva (una variable): **lista a las 20:00 frente a lista a las 22:00** (mismo formato los dos días; alternar cuál va en cada hora). Se lee el lunes 04/01 con Studio.
+- **Horas recomendadas: 16:00 · 20:00 · 22:00.**
