@@ -525,3 +525,12 @@ Fuentes: YouTube Studio con sesión (canal 7 y 28 días, Shorts por vídeo: Vist
 4. **Publicar sigue siendo lo n.º 1** (4 días a cero esta semana = ~12.000 vistas perdidas). Con la primera franja a las 16:00 Marco tiene hasta las 15:30 para elegir; la rutina diaria deja un único recordatorio (send_later) a las 13:00 si a esa hora no ha respondido.
 5. Prueba nueva (una variable): **lista a las 20:00 frente a lista a las 22:00** (mismo formato los dos días; alternar cuál va en cada hora). Se lee el lunes 04/01 con Studio.
 - **Horas recomendadas: 16:00 · 20:00 · 22:00.**
+
+## Lectura del 29/12 23:1x (sin lectura de pago)
+- Sin posts nuevos desde el 25/12 (vidIQ social_post_list: 6 completed del 25/12 en TikTok/IG, 0 fallos) → nada nuevo que medir; la revisión semanal de Studio de hoy a las 12:0x ya cubre la semana. No se gastan 5 créditos. vidIQ: 105.
+- **29/12 tampoco se publicó** (4.º día seguido a cero ≈ 12.000–14.000 vistas perdidas según la media de 3.200–4.000 al día con 3 posts). Sin metricas/ ni clips/ en el repo privado. Sin parche ni noticia oficial (facts #153).
+
+## Prueba de hoy (30/12, horas 16:00 · 20:00 · 22:00) — prueba lista a las 20:00 vs lista a las 22:00 (día 1)
+- 0 caracteres de voz (regla 14: 7 vídeos en stock). 20:00 = lista de pérdidas cap. 2 (27/12_a); 22:00 = lista de errores Pete 20.000 $ (27/12_c). Mañana se alterna el tipo de lista entre las dos horas.
+- 16:00 = dinero con cifra: Kirk 10.000 $ (26/12_c, misión fija). Ningún vídeo del stock cumple del todo la regla 23 (≥ 20.000 $ en sitio fijo); 27/12_b (6.000 $, evento aleatorio) sale de la tanda. Cuando se acabe el stock, el primer vídeo nuevo es un dinero ≥ 20.000 $ en sitio fijo.
+- Fotogramas revisados otra vez (8 por vídeo): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar. La tarjeta versus de Kirk cuenta hacia arriba (4.955 → 9.876 → 10.000 $): termina bien.
