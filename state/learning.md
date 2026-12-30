@@ -534,3 +534,11 @@ Fuentes: YouTube Studio con sesión (canal 7 y 28 días, Shorts por vídeo: Vist
 - 0 caracteres de voz (regla 14: 7 vídeos en stock). 20:00 = lista de pérdidas cap. 2 (27/12_a); 22:00 = lista de errores Pete 20.000 $ (27/12_c). Mañana se alterna el tipo de lista entre las dos horas.
 - 16:00 = dinero con cifra: Kirk 10.000 $ (26/12_c, misión fija). Ningún vídeo del stock cumple del todo la regla 23 (≥ 20.000 $ en sitio fijo); 27/12_b (6.000 $, evento aleatorio) sale de la tanda. Cuando se acabe el stock, el primer vídeo nuevo es un dinero ≥ 20.000 $ en sitio fijo.
 - Fotogramas revisados otra vez (8 por vídeo): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar. La tarjeta versus de Kirk cuenta hacia arriba (4.955 → 9.876 → 10.000 $): termina bien.
+
+## Lectura del 30/12 23:1x (sin lectura de pago)
+- Sin posts nuevos desde el 25/12 (vidIQ social_post_list: 6 completed del 25/12 en TikTok/IG, 0 fallos) → nada nuevo que medir. No se gastan créditos. vidIQ: 105.
+- **30/12 tampoco se publicó** (5.º día seguido a cero ≈ 15.000–17.000 vistas perdidas). Sin metricas/ ni clips/ en el repo privado. Sin parche ni noticia oficial (facts #154).
+
+## Prueba de hoy (31/12, horas 16:00 · 20:00 · 22:00) — lista a las 20:00 vs lista a las 22:00 (día 1, repetido)
+- Misma tanda que el 30/12 (no salió): 20:00 = cap. 2 (27/12_a); 22:00 = Pete (27/12_c); 16:00 = Kirk 10.000 $ (26/12_c). 0 caracteres de voz.
+- Ojo: 31/12 es Nochevieja; en España las 22:00 coinciden con la cena, pero el grueso de la audiencia es de América (22:00 Madrid = 15:00 en México), así que se mantienen las horas.
