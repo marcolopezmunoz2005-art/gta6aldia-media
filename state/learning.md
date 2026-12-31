@@ -542,3 +542,11 @@ Fuentes: YouTube Studio con sesión (canal 7 y 28 días, Shorts por vídeo: Vist
 ## Prueba de hoy (31/12, horas 16:00 · 20:00 · 22:00) — lista a las 20:00 vs lista a las 22:00 (día 1, repetido)
 - Misma tanda que el 30/12 (no salió): 20:00 = cap. 2 (27/12_a); 22:00 = Pete (27/12_c); 16:00 = Kirk 10.000 $ (26/12_c). 0 caracteres de voz.
 - Ojo: 31/12 es Nochevieja; en España las 22:00 coinciden con la cena, pero el grueso de la audiencia es de América (22:00 Madrid = 15:00 en México), así que se mantienen las horas.
+
+## Lectura del 31/12 23:1x (sin lectura de pago)
+- Sin posts nuevos desde el 25/12 (vidIQ social_post_list: 9 completed del 24–25/12, 0 fallos) → nada nuevo que medir. No se gastan créditos. vidIQ: 105.
+- **31/12 tampoco se publicó** (6.º día seguido a cero ≈ 18.000–21.000 vistas perdidas). Sin metricas/ ni clips/ en el repo privado. Sin parche ni noticia oficial (facts #155).
+
+## Prueba de hoy (01/01, horas 16:00 · 20:00 · 22:00) — lista a las 20:00 vs lista a las 22:00 (día 1, repetido)
+- Misma tanda (no salió): 20:00 = cap. 2 (27/12_a); 22:00 = Pete (27/12_c); 16:00 = Kirk 10.000 $ (26/12_c). 0 caracteres de voz.
+- 01/01 es festivo: la audiencia (2/3 en América) está en casa por la tarde; se mantienen las horas.
