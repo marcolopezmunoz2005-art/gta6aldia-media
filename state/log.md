@@ -714,3 +714,17 @@ URLs de los tráileres válidas hasta el 01/01 22:13 UTC (**la rutina del 31/12 
 
 Borradores actualizados el 31/12 a las 23:1x (TikTok, IG y YouTube con publishAt del 01/01; YouTube público, categoría 20). Fotogramas revisados otra vez (8 por vídeo): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar.
 **URLs de los tráileres renovadas el 31/12 (gratis, por uploadId): válidas hasta el 07/01 22:15 UTC** (comprobadas: 206). YouTube: 0 subidas el 31/12 (Los Ángeles). vidIQ: 105 créditos (0 gastados hoy).
+
+01/01 23:1x: Marco no eligió los candidatos del 01/01 (sus 3 horas pasaron; **el 01/01 no se publicó nada**, 7.º día seguido; último post el 25/12 20:00). Stock: 7 vídeos → la tanda pasa entera al **02/01** (voz nueva: 0). Sin parche ni noticia oficial (facts #156).
+
+### Candidatos del 02/01 (horas 16:00 · 20:00 · 22:00; pendientes de que elija Marco)
+| # | Vídeo | Tema | Voz | Hora en borrador | postId |
+|---|---|---|---|---|---|
+| 1 | 2026-12-27_a | lista de pérdidas: 3 cosas que pierdes al acabar el cap. 2; tarjeta en la frase 4 (stock) | Antonio | 20:00 | aea5f9f1-32cf-4dd0-bf5e-ead730fde4cd |
+| 2 | 2026-12-27_c | lista de errores: 3 errores que te hacen perder 20.000 $ con Pete; tarjeta en la frase 4 (stock) | Antonio | 22:00 | 507c4440-6fbf-4c5e-bab3-2bdfd58ae1f0 |
+| 3 | 2026-12-26_c | dinero/decisión: un disparo mal te cuesta 10.000 $ (Kirk y Mr. Mangrove); tarjeta versus en la frase 3 (stock) | Antonio | 16:00 | 41d715e5-26ee-4da7-b2b2-bb94e299e6f0 |
+| 4 | 2026-12-26_a | lista de errores: 3 errores en las carreras; tarjeta en la frase 4 (stock) | Antonio | sin hora | c82de2d5-279c-4127-b99a-616de9c5981b |
+
+Borradores actualizados el 01/01 a las 23:1x (TikTok, IG y YouTube con publishAt del 02/01; YouTube público, categoría 20; el destino de YouTube volvía a estar sin hora y se le ha puesto). Fotogramas revisados otra vez.
+Recordatorio único programado (send_later, trig_01NTmMcQ3qZeHyyFJUHgDD3H) para el 02/01 a las 13:00 si Marco no ha elegido (regla 24).
+URLs de los tráileres válidas hasta el 07/01 22:15 UTC (no se ha renderizado). vidIQ: 0 créditos gastados hoy.

@@ -550,3 +550,11 @@ Fuentes: YouTube Studio con sesión (canal 7 y 28 días, Shorts por vídeo: Vist
 ## Prueba de hoy (01/01, horas 16:00 · 20:00 · 22:00) — lista a las 20:00 vs lista a las 22:00 (día 1, repetido)
 - Misma tanda (no salió): 20:00 = cap. 2 (27/12_a); 22:00 = Pete (27/12_c); 16:00 = Kirk 10.000 $ (26/12_c). 0 caracteres de voz.
 - 01/01 es festivo: la audiencia (2/3 en América) está en casa por la tarde; se mantienen las horas.
+
+## Lectura del 01/01 23:1x (sin lectura de pago)
+- Sin posts nuevos desde el 25/12 (vidIQ social_post_list: 6 completed del 25/12 en TikTok/IG, 0 fallos) → nada nuevo que medir. No se gastan créditos.
+- **01/01 tampoco se publicó** (7.º día seguido a cero ≈ 21.000–25.000 vistas perdidas). Sin metricas/ ni clips/ en el repo privado. Sin parche ni noticia oficial (facts #156).
+
+## Prueba de hoy (02/01, sábado, horas 16:00 · 20:00 · 22:00) — lista a las 20:00 vs lista a las 22:00 (día 1, repetido)
+- Misma tanda (no salió): 20:00 = cap. 2 (27/12_a); 22:00 = Pete (27/12_c); 16:00 = Kirk 10.000 $ (26/12_c). 0 caracteres de voz.
+- Fotogramas revisados otra vez (8 por vídeo): textos completos, sin franjas, tarjetas legibles, sin rótulos de Rockstar.
